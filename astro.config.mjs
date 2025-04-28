@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import tailwind from "@astrojs/tailwind";
 import robotsTxt from "astro-robots-txt";
 import astroI18next from "astro-i18next";
-import vercel from '@astrojs/vercel/server'; // <- asegúrate de que esté '/server'
+import vercel from '@astrojs/vercel'; // <- asegúrate de que esté '/server'
 import react from "@astrojs/react";
 
 export default defineConfig({
