@@ -9,6 +9,8 @@ import react from "@astrojs/react";
 
 // https://astro.build/config
 export default defineConfig({
+  output:"server",
+  adapter:vercel(),
   integrations: [tailwind(), astroI18next(), robotsTxt(), react({
     include: ['**/react/*'],
 
@@ -20,6 +22,4 @@ export default defineConfig({
       prefixDefaultLocale: false
     }
   },
-  output:"server",
-  adapter:vercel()
 });
