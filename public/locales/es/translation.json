@@ -1,0 +1,50 @@
+{
+    "site": {
+        "title": "Portafolio de Toffy Caluga",
+        "description": "Contrata para esta temporada al divertido Toffy Cauga",
+        "name": "Toffy Caluga"
+    },
+    "home": {
+        "title": "Welcome to my awesome website!",
+        "subtitle": "This is a <0>more complex</0> string to translate, mixed with <1>html elements</1>, such as a <2>a cool link</2>!"
+    },
+    "hero": {
+        "name": "Toffy Caluga",
+        "state": "Diponible desde Diciembre-2024",
+        "title": "hey, soy Toffy Caluga",
+        "exp": "+16 años de experiencia ",
+        "profession": "Payaso y actor fisico",
+        "currently": "en Chile",
+        "esp": "encargado de brindar alegria y momentos memorables al publico",
+        "contact": "Contáctame"
+    },
+    "images": {
+        "title": "Imagenes"
+    },
+    "work_experience": {
+        "title": "Experiencia Laboral",
+        "back": "volver",
+        "more": "ver mas"
+    },
+    "about": {
+        "title": "Sobre mí",
+        "txt1": "Me llamo Toffy Caluga, y mi pasión por el circo ha sido una constante en mi vida. Empecé mi carrera como payaso a una edad temprana, y",
+        "txy1": "he dedicado muchos años a perfeccionar mi arte y a llevar alegría a diversas audiencias.",
+        "txt2": "He tenido el honor de liderar y participar en numerosas actuaciones, siempre buscando innovar y conectar con el público de una manera única. Uno de mis mayores logros ",
+        "txy2": "ha sido ganar el prestigioso Festival Online de los Payatips de Tintin,",
+        "txt3": "un reconocimiento que destaca la creatividad y el talento en el mundo del circo.",
+        "txy3": "Mi objetivo es seguir llevando sonrisas y momentos inolvidables a personas de todas las edades",
+        "txt4": ", mientras continúo creciendo y desarrollándome en el fascinante mundo del circo"
+    },
+    "videos": {
+        "preview": "Ver en  Youtube"
+    },
+    "footer": {
+        "about": "Sobre mí",
+        "contact": "Contacto",
+        "href": "github.com/toffycaluga",
+        "title": "Toffy Caluga",
+        "law": "todos los derechos reservado",
+        "mail": "mailto:abraham.lillol@gmail.com"
+    }
+}

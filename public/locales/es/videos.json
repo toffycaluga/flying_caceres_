@@ -1,0 +1,42 @@
+[
+    {
+        "id": "mCymhFw4K_4",
+        "title": "El Tenis",
+        "description": "Una divertida y emocionante parodia de un partido de tenis.",
+        "link": "https://www.youtube.com/mCymhFw4K_4",
+        "url": "https://www.youtube.com/embed/mCymhFw4K_4",
+        "image": "/projects/svgl.webp"
+    },
+    {
+        "id": "Pb9sqeY5E7Q",
+        "title": "Cupido, El payaso del amor",
+        "description": "En este video, interpreto a Cupido, el ángel del amor, en una divertida comedia circense.",
+        "link": "https://youtu.be/Pb9sqeY5E7Q",
+        "github": "https://www.youtube.com/embed/Pb9sqeY5E7Q",
+        "image": "/projects/svgl.webp"
+    },
+    {
+        "id": "hBKd-B2m22M",
+        "title": "Basquetball",
+        "description": "jugando basquetball con el publico",
+        "link": "https://www.youtube.com/hBKd-B2m22M",
+        "url": "https://www.youtube.com/embed/hBKd-B2m22M",
+        "image": "/projects/svgl.webp"
+    },
+    {
+        "id": "ua7JYsGJMWg",
+        "title": "La Camara",
+        "description": "Cada imagen garantiza risas y recuerdos inolvidables.",
+        "link": "https://www.youtube.com/ua7JYsGJMWg",
+        "url": "https://www.youtube.com/embed/ua7JYsGJMWg",
+        "image": "/projects/svgl.webp"
+    },
+    {
+        "id": "jQ8A1N1rYSg",
+        "title": "Musicales",
+        "description": "Un divertido momento musical.",
+        "link": "https://www.youtube.com/jQ8A1N1rYSg",
+        "url": "https://www.youtube.com/embed/jQ8A1N1rYSg",
+        "image": "/projects/svgl.webp"
+    }
+]

@@ -1,0 +1,96 @@
+---
+import ExperienceItem from "@/components/ExperienceItem.astro";
+// import i18next, { t } from "i18next";
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+
+const lang = getLangFromUrl(Astro.url);
+
+// Obteniendo el objeto i18n basado en el idioma actual
+const i18n = getI18N({ currentLocale: lang });
+// console.log("Loaded experiences: ", experiences);
+---
+
+<div>
+    <ol id="experience-list" class="relative mt-16">
+        {
+            i18n.work_experience.work_experience_data
+                .slice(0, 2)
+                .map((experience) => (
+                    <li class="">
+                        <ExperienceItem {...experience} />
+                    </li>
+                ))
+        }
+        {
+            i18n.work_experience.work_experience_data
+                .slice(2, 3)
+                .map((experience) => (
+                    <li
+                        id="third-experience"
+                        class="half-visible experience-item hidden"
+                    >
+                        <ExperienceItem {...experience} />
+                    </li>
+                ))
+        }
+        {
+            i18n.work_experience.work_experience_data
+                .slice(3)
+                .map((experience) => (
+                    <li class="experience-item hidden">
+                        <ExperienceItem {...experience} />
+                    </li>
+                ))
+        }
+    </ol>
+    <button
+        id="show-more-btn"
+        class="inline-flex items-center text-lg font-medium text-yellow-500 dark:text-yellow-200 dark:hover:text-yellow-300 hover:text-yellow-700"
+    >
+        {i18n.work_experience.more}
+    </button>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const showMoreBtn = document.getElementById("show-more-btn");
+        const experienceList = document.getElementById("experience-list");
+        const thirdExperience = document.getElementById("third-experience");
+
+        showMoreBtn.addEventListener("click", function () {
+            const hiddenItems = experienceList.querySelectorAll(".hidden");
+            hiddenItems.forEach((item) => {
+                item.classList.remove("hidden");
+            });
+            thirdExperience.classList.remove("half-visible");
+            showMoreBtn.style.display = "none";
+        });
+    });
+</script>
+<style>
+    /* src/styles/global.css */
+    .half-visible {
+        overflow: hidden;
+        max-height: 50px; /* Ajusta esta altura según sea necesario */
+        position: relative;
+    }
+
+    .half-visible::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 20px; /* Ajusta esta altura según sea necesario */
+        background: linear-gradient(transparent, white);
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .experience-item-content {
+        /* Tus estilos para los elementos de experiencia */
+    }
+</style>

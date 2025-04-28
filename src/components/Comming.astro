@@ -1,0 +1,29 @@
+---
+// import { t } from "i18next";
+import Badge from "@/components/Badge.astro";
+import InstagramIcon from "@/components/icons/LinkedIn.astro";
+import MailIcon from "@/components/icons/Mail.astro";
+import SocialPill from "@/components/SocialPill.astro";
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+import Languages from "./Languages.astro";
+
+const lang = getLangFromUrl(Astro.url);
+
+// Obteniendo el objeto i18n basado en el idioma actual
+const i18n = getI18N({ currentLocale: lang });
+
+// const personalImageAlt = i18n.hero.name;
+---
+
+<div class="container items-center justify-center mt-40">
+  <h1
+    class="text-4xl text-center font-bold tracking-tight text-white sm:text-5xl dark:text-white"
+  >
+    {i18n.comming.title}
+  </h1>
+  <div class="flex justify-center">
+    <p class="text-white text-4xl mt-4">{i18n.comming.description}</p>
+    <Languages class="font-bold text-4xl" />
+  </div>
+</div>

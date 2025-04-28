@@ -1,0 +1,192 @@
+{
+    "site": {
+        "title": "Portafolio de Toffy Caluga",
+        "description": "Contrata para esta temporada al divertido Toffy Cauga",
+        "name": "Toffy Caluga"
+    },
+    "home": {
+        "title": "Welcome to my awesome website!",
+        "subtitle": "This is a <0>more complex</0> string to translate, mixed with <1>html elements</1>, such as a <2>a cool link</2>!"
+    },
+    "hero": {
+        "name": "Toffy Caluga",
+        "state": "Diponible desde Diciembre-2024",
+        "title": "hey, soy Toffy Caluga",
+        "exp": "+16 años de experiencia ",
+        "profession": "Payaso y actor fisico",
+        "currently": "en Chile",
+        "esp": "encargado de brindar alegria y momentos memorables al publico",
+        "contact": "Contáctame"
+    },
+    "images": {
+        "title": "Imagenes"
+    },
+    "work_experience": {
+        "title": "Experiencia Laboral",
+        "back": "volver",
+        "more": "ver mas",
+        "work_experience_data": [
+            {
+                "date": "Junio-2024 / Actualmente",
+                "title": "Payaso",
+                "company": "Circo Gigante de Mexico",
+                "country": "Chile",
+                "description": ""
+            },
+            {
+                "date": "Mayo-2024",
+                "title": "Payaso",
+                "company": "Extraoridnario circo - Patrimonio",
+                "country": "Chile",
+                "description": "."
+            },
+            {
+                "date": "Noviembre-2023/Enero-2024",
+                "title": "Payaso/actor fisico",
+                "company": "Circo Wonderland",
+                "country": "España",
+                "description": "."
+            },
+            {
+                "date": "Marzo-2023/Agosto-2023",
+                "title": "Payaso",
+                "company": "Le Cirque On Ice",
+                "country": "Brasil",
+                "description": "."
+            },
+            {
+                "date": "Noviembre-2022/Enero-2023",
+                "title": "Payaso/actor fisico",
+                "company": "Circo Wonderland",
+                "country": "España",
+                "description": "."
+            },
+            {
+                "date": "Septiembre-2022/Noviembre-2022",
+                "title": "Payaso",
+                "company": "Circo Hnos. Souza",
+                "country": "Chile",
+                "description": "."
+            },
+            {
+                "date": "Julio-2022",
+                "title": "actor fisico",
+                "company": "Extraoridnario circo - Tarzan",
+                "country": "Chile",
+                "description": "."
+            },
+            {
+                "date": "Diciembre-2021/Marzo-2022",
+                "title": "Payaso/actor fisico",
+                "company": "Flying Star Circus",
+                "country": "Chile",
+                "description": "."
+            },
+            {
+                "date": "Enero-2020/Marzo-2020",
+                "title": "Payaso",
+                "company": "Circo Tony Caluga",
+                "country": "España",
+                "description": "."
+            },
+            {
+                "date": "Diciembre-2019",
+                "title": "Payaso",
+                "company": "Circ Nadal de Girona",
+                "country": "España",
+                "description": "."
+            },
+            {
+                "date": "Octubre-2020/Diciembre-2020",
+                "title": "Payaso",
+                "company": "Circo Tony Caluga",
+                "country": "España",
+                "description": "."
+            },
+            {
+                "date": "Septiembre-2020/Octubre-2020",
+                "title": "Payaso/actor fisico",
+                "company": "Circo Atlantis",
+                "country": "Chile",
+                "description": "."
+            },
+            {
+                "date": "Julio-2020/Agosto-2020",
+                "title": "Payaso/actor fisico",
+                "company": "Circo Chino Risas",
+                "country": "Perú",
+                "description": "."
+            },
+            {
+                "date": "Enero-2020/Julio-2020",
+                "title": "Payaso",
+                "company": "Circo Americano ",
+                "country": "Brasil",
+                "description": "."
+            }
+        ]
+    },
+    "about": {
+        "title": "Sobre mí",
+        "txt1": "Me llamo Toffy Caluga, y mi pasión por el circo ha sido una constante en mi vida. Empecé mi carrera como payaso a una edad temprana, y",
+        "txy1": "he dedicado muchos años a perfeccionar mi arte y a llevar alegría a diversas audiencias.",
+        "txt2": "He tenido el honor de liderar y participar en numerosas actuaciones, siempre buscando innovar y conectar con el público de una manera única. Uno de mis mayores logros ",
+        "txy2": "ha sido ganar el prestigioso Festival Online de los Payatips de Tintin,",
+        "txt3": "un reconocimiento que destaca la creatividad y el talento en el mundo del circo.",
+        "txy3": "Mi objetivo es seguir llevando sonrisas y momentos inolvidables a personas de todas las edades",
+        "txt4": ", mientras continúo creciendo y desarrollándome en el fascinante mundo del circo"
+    },
+    "videos": {
+        "preview": "Ver en  Youtube",
+        "data_videos": [
+            {
+                "id": "mCymhFw4K_4",
+                "title": "El Tenis",
+                "description": "Una divertida y emocionante parodia de un partido de tenis.",
+                "link": "https://www.youtube.com/mCymhFw4K_4",
+                "url": "https://www.youtube.com/embed/mCymhFw4K_4",
+                "image": "/projects/svgl.webp"
+            },
+            {
+                "id": "Pb9sqeY5E7Q",
+                "title": "Cupido, El payaso del amor",
+                "description": "En este video, interpreto a Cupido, el ángel del amor, en una divertida comedia circense.",
+                "link": "https://youtu.be/Pb9sqeY5E7Q",
+                "github": "https://www.youtube.com/embed/Pb9sqeY5E7Q",
+                "image": "/projects/svgl.webp"
+            },
+            {
+                "id": "hBKd-B2m22M",
+                "title": "Basquetball",
+                "description": "jugando basquetball con el publico",
+                "link": "https://www.youtube.com/hBKd-B2m22M",
+                "url": "https://www.youtube.com/embed/hBKd-B2m22M",
+                "image": "/projects/svgl.webp"
+            },
+            {
+                "id": "ua7JYsGJMWg",
+                "title": "La Camara",
+                "description": "Cada imagen garantiza risas y recuerdos inolvidables.",
+                "link": "https://www.youtube.com/ua7JYsGJMWg",
+                "url": "https://www.youtube.com/embed/ua7JYsGJMWg",
+                "image": "/projects/svgl.webp"
+            },
+            {
+                "id": "jQ8A1N1rYSg",
+                "title": "Musicales",
+                "description": "Un divertido momento musical.",
+                "link": "https://www.youtube.com/jQ8A1N1rYSg",
+                "url": "https://www.youtube.com/embed/jQ8A1N1rYSg",
+                "image": "/projects/svgl.webp"
+            }
+        ]
+    },
+    "footer": {
+        "about": "Sobre mí",
+        "contact": "Contacto",
+        "href": "github.com/toffycaluga",
+        "title": "Toffy Caluga",
+        "law": "todos los derechos reservado",
+        "mail": "mailto:abraham.lillol@gmail.com"
+    }
+}

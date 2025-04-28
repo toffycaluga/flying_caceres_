@@ -1,0 +1,50 @@
+{
+    "site": {
+        "title": "Portfolio de Toffy Caluga",
+        "description": "Engagez le divertissant Toffy Caluga pour cette saison",
+        "name": "Toffy Caluga"
+    },
+    "home": {
+        "title": "Bienvenue sur mon site incroyable!",
+        "subtitle": "Ceci est une chaîne <0>plus complexe</0> à traduire, mélangée avec des <1>éléments html</1>, comme un <2>lien sympa</2>!"
+    },
+    "hero": {
+        "name": "Toffy Caluga",
+        "state": "Disponible à partir de décembre 2024",
+        "title": "hey, je suis Toffy Caluga",
+        "exp": "+16 ans d'expérience",
+        "profession": "Clown et acteur physique",
+        "currently": "au Chili",
+        "esp": "responsable d'apporter de la joie et des moments mémorables au public",
+        "contact": "Contactez-moi"
+    },
+    "images": {
+        "title": "Images"
+    },
+    "work_experience": {
+        "title": "Expérience professionnelle",
+        "back": "retour",
+        "more": "voir plus"
+    },
+    "about": {
+        "title": "À propos de moi",
+        "txt1": "Je m'appelle Toffy Caluga, et ma passion pour le cirque a été une constante dans ma vie. J'ai commencé ma carrière de clown à un jeune âge, et",
+        "txy1": "j'ai consacré de nombreuses années à perfectionner mon art et à apporter de la joie à divers publics.",
+        "txt2": "J'ai eu l'honneur de diriger et de participer à de nombreuses représentations, cherchant toujours à innover et à me connecter avec le public de manière unique. L'une de mes plus grandes réussites",
+        "txy2": "a été de remporter le prestigieux Festival en ligne des Payatips de Tintin,",
+        "txt3": "une reconnaissance qui souligne la créativité et le talent dans le monde du cirque.",
+        "txy3": "Mon objectif est de continuer à apporter des sourires et des moments inoubliables aux personnes de tous âges",
+        "txt4": ", tout en continuant à grandir et à me développer dans le monde fascinant du cirque"
+    },
+    "videos": {
+        "preview": "Regarder sur YouTube"
+    },
+    "footer": {
+        "about": "À propos de moi",
+        "contact": "Contact",
+        "href": "github.com/toffycaluga",
+        "title": "Toffy Caluga",
+        "law": "tous droits réservés",
+        "mail": "mailto:abraham.lillol@gmail.com"
+    }
+}

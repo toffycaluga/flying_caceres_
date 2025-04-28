@@ -1,0 +1,45 @@
+---
+import GitHub from "./icons/GitHub.astro";
+
+import Link from "./icons/Link.astro";
+import LinkButton from "./LinkButton.astro";
+import Youtube from "./Youtube.astro";
+import { loadVideos } from "../helpers/loadVideos.js";
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+
+const lang = getLangFromUrl(Astro.url);
+
+// Obteniendo el objeto i18n basado en el idioma actual
+const i18n = getI18N({ currentLocale: lang });
+---
+
+<div class="flex flex-col gap-y-16">
+  {
+    i18n.videos.data_videos.map((video) => (
+      <article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0">
+        <div class="w-full md:w-1/2">
+          <h3 class="text-2xl font-bold text-gray-800 dark:text-gray-100 text-center">
+            {video.title}
+          </h3>
+          <div class="relative flex flex-col items-center col-span-6 row-span-5 gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl sm:rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
+            <Youtube id={video.id} href={video.link} title={video.title} />
+          </div>
+        </div>
+
+        <div class="w-full md:w-2/3 md:max-w-lg">
+          <div class="flex flex-wrap mt-2">
+            <footer class="flex items-end justify-start ml-10 mt-4 gap-x-4">
+              {video.link && (
+                <LinkButton href={video.link}>
+                  <Link class="size-4" />
+                  {i18n.videos.preview}
+                </LinkButton>
+              )}
+            </footer>
+          </div>
+        </div>
+      </article>
+    ))
+  }
+</div>

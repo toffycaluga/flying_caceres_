@@ -1,0 +1,14 @@
+---
+interface Props {
+    alt: string;
+    src: string;
+}
+
+const { alt, src } = Astro.props;
+---
+
+<img
+    alt={alt}
+    class="block h-full w-full rounded-lg object-cover object-center"
+    src={src}
+/>
