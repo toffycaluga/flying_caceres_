@@ -6,6 +6,9 @@ import portuguese from '@/i18n/locales/pt.json';
 import german from '@/i18n/locales/de.json';
 import italian from '@/i18n/locales/it.json';
 import catalan from '@/i18n/locales/ca.json';
+import chinese from '@/i18n/locales/zh.json';
+import turkish from '@/i18n/locales/tr.json';
+import arabic from '@/i18n/locales/ar.json';
 
 const LANG = {
     FRENCH: 'fr',
@@ -16,6 +19,9 @@ const LANG = {
     GERMAN: 'de',
     ITALIAN: 'it',
     CATALAN: 'ca',
+    CHINESE: 'zh',  // Nuevo idioma
+    TURKISH: 'tr',  // Nuevo idioma
+    ARABIC: 'ar', 
 };
 
 const i18nData = {
@@ -27,6 +33,9 @@ const i18nData = {
     [LANG.GERMAN]: german,
     [LANG.ITALIAN]: italian,
     [LANG.CATALAN]: catalan,
+    [LANG.CHINESE]: chinese,  // Nueva traducción
+    [LANG.TURKISH]: turkish,  // Nueva traducción
+    [LANG.ARABIC]: arabic, 
 };
 
 export const getI18N = ({ currentLocale = 'es' }) => {

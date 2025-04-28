@@ -145,6 +145,34 @@ export const ui = {
         'nav.legal': 'Avviso Legale',
         'nav.privacidad': 'Privacy',
         'nav.cookies': 'Cookies',
+    }, zh: {
+        'nav.inicio': '首页', // Inicio
+        'nav.vota': '投票', // Vota
+        'nav.info': '信息', // Info
+        'nav.archivo': '档案', // Archivo
+        'nav.legal': '法律声明', // Aviso Legal
+        'nav.privacidad': '隐私', // Privacidad
+        'nav.cookies': '曲奇', // Cookies (también se puede usar "Cookies")
+    },
+
+    ar: {
+        'nav.inicio': 'الصفحة الرئيسية', // Inicio
+        'nav.vota': 'صوت', // Vota
+        'nav.info': 'معلومات', // Info
+        'nav.archivo': 'ملف', // Archivo
+        'nav.legal': 'إشعار قانوني', // Aviso Legal
+        'nav.privacidad': 'الخصوصية', // Privacidad
+        'nav.cookies': 'ملفات تعريف الارتباط', // Cookies
+    },
+
+    tr: {
+        'nav.inicio': 'Başlangıç', // Inicio
+        'nav.vota': 'Oy Ver', // Vota
+        'nav.info': 'Bilgi', // Info
+        'nav.archivo': 'Arşiv', // Archivo
+        'nav.legal': 'Yasal Bildirim', // Aviso Legal
+        'nav.privacidad': 'Gizlilik', // Privacidad
+        'nav.cookies': 'Çerezler', // Cookies
     },
 } as const;
 
