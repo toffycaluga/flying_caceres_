@@ -6,12 +6,12 @@ import vercel from '@astrojs/vercel'; // <- asegúrate de que esté '/server'
 import react from "@astrojs/react";
 
 export default defineConfig({
-  output: "server",
-  adapter: vercel({
-    webAnalytics: {
-      enabled: true,
-    },
-  }),
+  output: "static",
+  // adapter: vercel({
+  //   webAnalytics: {
+  //     enabled: true,
+  //   },
+  // }),
   integrations: [
     tailwind(),
     astroI18next(),
