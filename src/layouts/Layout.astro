@@ -27,11 +27,15 @@ const i18n = getI18N({ currentLocale: lang });
   </head>
 
   <body class="relative text-black dark:text-white">
-    <div
-      class="absolute top-0 bottom-0 z-[-2] min-h-screen w-full bg-gray-50 dark:bg-gray-950
-      bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(00,16,55,0.9),rgba(0,180,25,0.9))]
-      "
-    >
+    
+  <!-- VIDEO DE FONDO -->
+  <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover opacity-40">
+    <source src="/videos/magnesio.mp4" type="video/mp4" />
+    Tu navegador no soporta video.
+  </video>
+   <!-- GRADIENTE COMO CAPA SUPERIOR (opcional si quieres seguir usando el esmeralda) -->
+   <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(80,200,120,0.5),rgba(0,77,38,0.5))] z-[-1]"></div>
+  </div>
     <!-- <Header /> -->
   </div>
     <slot />

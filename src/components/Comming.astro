@@ -15,15 +15,16 @@ const i18n = getI18N({ currentLocale: lang });
 
 // const personalImageAlt = i18n.hero.name;
 ---
-
-<div class="container items-center justify-center mt-40">
-  <h1
-    class="text-4xl text-center font-bold tracking-tight text-white sm:text-5xl dark:text-white"
-  >
+<div class="container mx-auto flex flex-col items-center justify-center mt-10 px-4">
+  <h1 class="text-center font-bold tracking-tight text-white text-4xl sm:text-5xl md:text-6xl dark:text-white">
     {i18n.comming.title}
   </h1>
-  <div class="flex justify-center">
-    <p class="text-white text-4xl mt-4">{i18n.comming.description}</p>
-    <Languages class="font-bold text-4xl" />
+
+  <div class="flex flex-col md:flex-row items-center justify-center gap-8 mt-8">
+    <p class="text-white font-bold text-7xl sm:text-7xl md:text-8xl animate-pulse animate-infinite animate-duration-[4000ms] animate-ease-in-out">
+      {i18n.comming.description}
+    </p>
+
+    <Languages class="font-bold text-3xl sm:text-4xl md:text-5xl text-end" />
   </div>
 </div>
