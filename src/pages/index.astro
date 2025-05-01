@@ -1,22 +1,16 @@
 ---
 import Layout from "@/layouts/Layout.astro";
-
-import AboutMe from "@/components/AboutMe.astro";
-import Briefcase from "@/components/icons/Briefcase.astro";
-import CodeIcon from "@/components/icons/Code.astro";
-import ExperienceList from "@/components/ExperienceList.astro";
-import ProfileCheck from "@/components/icons/ProfileCheck.astro";
-import Projects from "@/components/Projects.astro";
-import SectionContainer from "@/components/SectionContainer.astro";
-import Hero from "@/components/Hero.astro";
+import Hero from "@/components/home/Hero.astro";
 // import { t } from "i18next";
-import Galery from "@/components/Galery.astro";
-import LinkInline from "@/components/LinkInline.astro";
-import Languages from "@/components/Languages.astro";
 // import { Trans, HeadHrefLangs } from "astro-i18next/components";
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
-import Comming from "@/components/Comming.astro";
+import Founder from "@/components/home/Founder.astro";
+import Team from "@/components/home/Team.astro";
+import Cta from "@/components/home/Cta.astro";
+import Costumes from "@/components/home/Costumes.astro";
+import CambioInferior from "@/components/CambioInferior.astro";
+import CambioSuperion from "@/components/CambioSuperion.astro";
 
 const lang = getLangFromUrl(Astro.url);
 
@@ -25,15 +19,15 @@ const i18n = getI18N({ currentLocale: lang });
 ---
 
 <Layout>
-  
-  <main class="px-4">
-    <SectionContainer class="py-16 md:py-36">
-      <Comming />
-    </SectionContainer>
+  <Hero/>
+  <CambioInferior/>
+  <main class="">
+    <Founder/>
+    <CambioSuperion/>
+    <Team/>
+    <CambioInferior/>
+    <Costumes/>
   </main>
-  <div class="space-y-24">
-    <SectionContainer id="experiencia" class="p-20">
-      
-    </SectionContainer>
-  </div>
+  <Cta/>
+
 </Layout>

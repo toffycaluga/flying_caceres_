@@ -2,6 +2,7 @@
 import ThemeToggle from "./ThemeToggle.astro";
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
+import Languages from "@/components/Languages.astro"
 
 const lang = getLangFromUrl(Astro.url);
 
@@ -10,22 +11,22 @@ const i18n = getI18N({ currentLocale: lang });
 
 const navItems = [
   {
-    title: i18n.nav.experience,
+    title: i18n.nav.home,
     label: "experiencia",
     url: "/#experiencia",
   },
   {
-    title: i18n.nav.videos,
+    title: i18n.nav.team,
     label: "proyectos",
     url: "/#proyectos",
   },
   {
-    title: i18n.nav.images,
+    title: i18n.nav.props,
     label: "imagenes",
     url: "/#imagenes",
   },
   {
-    title: i18n.nav.about,
+    title: i18n.nav.costumes,
     label: "sobre-mi",
     url: "/#sobre-mi",
   },
@@ -35,27 +36,58 @@ const navItems = [
     url: "mailto:abraham.lillol@gmail.com",
   },
 ];
----
+--- 
 
-<header
-  class="fixed top-0 z-10 flex items-center justify-center w-full mx-auto mt-2"
->
-  <nav
-    class="flex px-3 text-sm font-medium rounded-full text-gray-600 dark:text-gray-200 justify-center items-center"
-  >
-    {
-      navItems.map((link) => (
-        <a
-          class="relative block px-2 py-2 transition hover:text-yellow-500 dark:hover:text-yellow-400"
-          aria-label={link.label}
-          href={link.url}
-        >
-          {link.title}
-        </a>
-      ))
-    }
-    <ThemeToggle />
+<header id="header" class="fixed w-full z-30 top-0 text-white">
+  <nav class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 py-2">
+    
+    <!-- logo nav -->
+    <div class="pl-4 flex items-center">
+      <a class="toggleColour text-white no-underline hover:no-underline font-bold text-2xl lg:text-xl" href="#">
+        <img class="rounded-full shadow-lg size-16 border" src="/logo.png" alt="logo" />
+      </a>
+    </div>
+    <!-- fin logo nav -->
+
+    <!-- idioma móvil y escritorio -->
+    <div class="order-3 lg:order-none flex items-center gap-2 pr-4 lg:pr-0">
+      <!-- Idioma (siempre visible) -->
+      <div class="block">
+        <Languages />
+      </div>
+
+      <!-- Menú hamburguesa (solo móvil) -->
+      <div class="block lg:hidden">
+        <button id="nav-toggle" class="flex items-center p-1 text-pink-800 hover:text-gray-900 focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
+          <svg class="fill-current h-6 w-6" viewBox="0 0 20 20">
+            <title>Menu</title>
+            <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- menú de navegación (escritorio) -->
+    <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto hidden mt-2 lg:mt-0 bg-white lg:bg-transparent text-black p-4 lg:p-0 z-20" id="nav-content">
+      <ul class="list-reset lg:flex justify-end flex-1 items-center">
+        {
+          navItems.map((link) => (
+            <li class="mr-3">
+              <a
+                class="relative block px-2 py-2 transition hover:text-yellow-500 dark:hover:text-yellow-400"
+                aria-label={link.label}
+                href={link.url}
+              >
+                {link.title}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
   </nav>
+  <hr class="border-b border-gray-100 opacity-25 my-0 py-0" />
 </header>
 
 <script>

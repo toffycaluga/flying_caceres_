@@ -2,11 +2,14 @@
 import "@fontsource-variable/onest";
 
 // import Header from "../components/Header.astro";
+// import Header2 from "../components/Header2.astro";
+
 import Footer from "../components/Footer.astro";
+import NavMenu from "@/components/NavMenu.astro"
 import { ViewTransitions } from "astro:transitions";
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
-// import Languages from "@/components/Languages.astro";
+import Languages from "@/components/Languages.astro";
 
 const lang = getLangFromUrl(Astro.url);
 
@@ -24,122 +27,104 @@ const i18n = getI18N({ currentLocale: lang });
     <meta name="generator" content={Astro.generator} />
     <title>{i18n.site.title}</title>
     <ViewTransitions />
+    <style>
+        .gradient {
+          background: linear-gradient(90deg, rgba(20, 23, 21, 0.5) 0%, rgba(23, 39, 5, 0.5) 100%);
+        }
+      </style>
   </head>
 
-  <body class="relative text-black dark:text-white">
-    
-  <!-- VIDEO DE FONDO -->
-  <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover opacity-40">
-    <source src="/videos/magnesio.mp4" type="video/mp4" />
-    Tu navegador no soporta video.
-  </video>
-   <!-- GRADIENTE COMO CAPA SUPERIOR (opcional si quieres seguir usando el esmeralda) -->
-   <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(80,200,120,0.5),rgba(0,77,38,0.5))] z-[-1]"></div>
-  </div>
-    <!-- <Header /> -->
-  </div>
-    <slot />
-  <Footer />
-    <style is:global>
-      :root {
-        color-scheme: light dark;
-      }
+  <body class="leading-normal tracking-normal text-white gradient" style="font-family: 'Source Sans Pro', sans-serif;">
+    <!--Nav-->
+        <NavMenu />
+    <!--Hero-->
+    <slot/>
 
-      html {
-        font-family: "Onest Variable", system-ui, sans-serif;
-        scroll-behavior: smooth;
-      }
 
-      body {
-        color: rgba(17, 17, 17, 0.9);
-        display: flex;
-        flex-direction: column;
-        min-height: 100vh;
-        overscroll-behavior: none;
-      }
 
-      @media (prefers-reduced-motion: reduce) {
-        html {
-          scroll-behavior: auto;
-        }
-      }
+    <!--Footer-->
+    <Footer/>
 
-      @media (prefers-color-scheme: dark) {
-        body {
-          color: rgba(255, 255, 255, 0.9);
-        }
-      }
-
-      #header-nav {
-        animation: blur linear both 0.5s;
-        animation-timeline: scroll();
-        animation-range: 0 500px;
-      }
-
-      @keyframes blur {
-        to {
-          backdrop-filter: blur(20px);
-          border-width: 1px;
-          border-color: rgba(0, 0, 0);
-          padding: 0.25rem 0.75rem;
-          display: flex;
-          flex-direction: row;
-          align-items: center;
-          background-color: rgb(229, 229, 229);
-          border-radius: 9999px;
-        }
-      }
-
-      @media (prefers-color-scheme: dark) {
-        @keyframes blur {
-          from {
-            border: 0px;
-          }
-          to {
-            box-shadow:
-              0px 5px 50px -5px rgba(0, 0, 0, 0.1),
-              0px 0px 0 1px rgba(0, 0, 0, 0.3);
-            background: rgba(0, 0, 0, 0.3);
-            backdrop-filter: blur(20px);
-            border-width: 1px;
-            border-color: rgba(0, 0, 0);
-            padding-left: 0.75rem;
-            padding-right: 0.75rem;
-            padding-top: 0.25rem;
-            padding-bottom: 0.25rem;
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-            background-color: rgba(0, 0, 0, 0.3);
-            border-radius: 9999px;
-          }
-        }
-      }
-    </style>
     <script>
-      const matchMedia = window.matchMedia("(prefers-color-scheme: dark)");
+      var scrollpos = window.scrollY;
+      var header = document.getElementById("header");
+      var navcontent = document.getElementById("nav-content");
+      var navaction = document.getElementById("navAction");
+      var brandname = document.getElementById("brandname");
+      var toToggle = document.querySelectorAll(".toggleColour");
+
+      document.addEventListener("scroll", function () {
+        /*Apply classes for slide in bar*/
+        scrollpos = window.scrollY;
+
+        if (scrollpos > 10) {
+          header.classList.add("bg-white");
+          navaction.classList.remove("bg-white");
+          navaction.classList.add("gradient");  
+          navaction.classList.remove("text-gray-800");
+          navaction.classList.add("text-white");
+          //Use to switch toggleColour colours
+          for (var i = 0; i < toToggle.length; i++) {
+            toToggle[i].classList.add("text-gray-800");
+            toToggle[i].classList.remove("text-white");
+          }
+          header.classList.add("shadow");
+          navcontent.classList.remove("bg-gray-100");
+          navcontent.classList.add("bg-white");
+        } else {
+          header.classList.remove("bg-white");
+          navaction.classList.remove("gradient");
+          navaction.classList.add("bg-white");
+          navaction.classList.remove("text-white");
+          navaction.classList.add("text-gray-800");
+          //Use to switch toggleColour colours
+          for (var i = 0; i < toToggle.length; i++) {
+            toToggle[i].classList.add("text-white");
+            toToggle[i].classList.remove("text-gray-800");
+          }
+
+          header.classList.remove("shadow");
+          navcontent.classList.remove("bg-white");
+          navcontent.classList.add("bg-gray-100");
+        }
+      });
     </script>
-    <script type="module">
-      import i18n from "@/i18n";
-      import detectBrowserLanguage from "detect-browser-language";
+    <script>
+      /*Toggle dropdown list*/
+      /*https://gist.github.com/slavapas/593e8e50cf4cc16ac972afcbad4f70c8*/
 
-      window.onload = function () {
-        const userLang = "es";
-        console.log("System language: ", userLang);
+      var navMenuDiv = document.getElementById("nav-content");
+      var navMenu = document.getElementById("nav-toggle");
 
-        i18n.changeLanguage(userLang.split("-")[0], () => {
-          document.documentElement.lang = i18n.language;
-          document.title = i18n.t("site.title");
-          updateContent();
-        });
-      };
+      document.onclick = check;
+      function check(e) {
+        var target = (e && e.target) || (event && event.srcElement);
 
-      const updateContent = () => {
-        document
-          .querySelector('meta[name="description"]')
-          .setAttribute("content", i18n.t("site.description"));
-        document.title = i18n.t("site.title");
-      };
+        //Nav Menu
+        if (!checkParent(target, navMenuDiv)) {
+          // click NOT on the menu
+          if (checkParent(target, navMenu)) {
+            // click on the link
+            if (navMenuDiv.classList.contains("hidden")) {
+              navMenuDiv.classList.remove("hidden");
+            } else {
+              navMenuDiv.classList.add("hidden");
+            }
+          } else {
+            // click both outside link and outside menu, hide menu
+            navMenuDiv.classList.add("hidden");
+          }
+        }
+      }
+      function checkParent(t, elm) {
+        while (t.parentNode) {
+          if (t == elm) {
+            return true;
+          }
+          t = t.parentNode;
+        }
+        return false;
+      }
     </script>
   </body>
 </html>
