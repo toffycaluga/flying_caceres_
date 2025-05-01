@@ -2,58 +2,48 @@
 import ChevronIcon from "@/components/icons/Chevron.astro";
 import { LANGUAGES } from "../i18n/ui";
 import {
-    getRouteFromUrl,
-    useTranslatedPath,
-    getLangFromUrl,
+  getRouteFromUrl,
+  useTranslatedPath,
+  getLangFromUrl,
 } from "../i18n/utils";
 
-const route = getRouteFromUrl(Astro.url);
 const lang = getLangFromUrl(Astro.url);
+const route = getRouteFromUrl(Astro.url);
 const translatePath = useTranslatedPath(lang);
 
-const currentLocaleData = LANGUAGES[lang];
+const currentLocale = LANGUAGES[lang];
 const otherLocales = Object.values(LANGUAGES).filter(
-    (locale) => locale.code !== lang,
+  (locale) => locale.code !== lang
 );
 ---
-<div>
 
+<button
+  id="navAction"
+  class="group relative mx-auto lg:mx-0 mt-4 lg:mt-0 rounded-full bg-white text-gray-800 font-semibold px-6 py-3 shadow-lg ring-1 ring-gray-300 transition-transform duration-300 hover:scale-105 focus:outline-none"
+  aria-haspopup="true"
+  aria-expanded="false"
+>
+  <!-- Contenido principal -->
+  <div class="inline-flex items-center justify-center gap-2 text-sm">
+    <currentLocale.flag />
+    <span>{currentLocale.name}</span>
+    <ChevronIcon />
+  </div>
 
-    <div class="relative z-20 inline-block text-center mt-20">
-        <div
-        class="group text-white text-center rounded-md text-xs font-semibold bg-black/50 hover:bg-black/90 transition-all"
+  <!-- Dropdown -->
+  <ul
+    class="absolute left-0 top-full mt-2 hidden w-full min-w-max rounded-md bg-white shadow-lg ring-1 ring-black/10 group-hover:block"
+  >
+    {otherLocales.map((locale) => (
+      <li key={locale.code}>
+        <a
+          href={translatePath(`/${route ?? ""}`, locale.code)}
+          class="flex items-center gap-2 px-4 py-2 text-sm text-gray-800 hover:bg-gray-100 transition-colors duration-200"
         >
-        <button
-        type="button"
-        class="inline-flex justify-center items-center w-full gap-x-2 px-3 py-2"
-        aria-expanded="true"
-        aria-haspopup="true"
-        >
-        <currentLocaleData.flag />
-        {currentLocaleData.name}
-        <ChevronIcon />
-    </button>
-    <ul
-            class="group-hover:block group-hover:animate-fade-down group-hover:animate-duration-200 hidden pt-0.5 absolute w-full"
-        >
-        {
-                otherLocales.map((locale) => (
-                    <li class="py-[2px]">
-                        <a
-                            class="rounded-md bg-black/70 hover:bg-black whitespace-no-wrap inline-flex justify-center  items-center w-full gap-x-2 px-3 py-2"
-                            href={translatePath(
-                                `/${route ? route : ""}`,
-                                locale.code,
-                            )}
-                        >
-                            <locale.flag />
-                            {locale.name}
-                        </a>
-                    </li>
-                ))
-                }
-            </ul>
-        </div>
-    </div>
-
-</div>
+          <locale.flag />
+          {locale.name}
+        </a>
+      </li>
+    ))}
+  </ul>
+</button>

@@ -1,39 +1,73 @@
 ---
-const currentYear = new Date().getFullYear();
+// const currentYear = new Date().getFullYear();
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
+
+import Contact from "@/components/footer/Contact.astro"
+import Social from "@/components/footer/Social.astro"
 
 const lang = getLangFromUrl(Astro.url);
 
 // Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
----
 
-<footer
-  class="text-white opacity-80 m-4 p-5 mt-16 w-full mx-auto container lg:max-w-4xl md:max-w-2xl mb-10 flex justify-center"
->
-  <div
-    class="rounded-lg w-full max-w-screen-xl mx-auto md:flex md:items-center md:justify-between py-4"
-  >
-    <span class="text-md sm:text-center textwhite dark:text-zinc-200/90"
-      >© {currentYear}
-      <a href="#" class="hover:underline">{i18n.footer.title}</a
-      >.
-      {i18n.footer.law}
-    </span>
-    <ul
-      class="flex flex-wrap items-center mt-3 text-sm font-medium dark:text-white/90 sm:mt-0"
-    >
-      <li>
-        <a href={i18n.footer.href} class="hover:underline me-4 md:me-6"
-          >{i18n.footer.dev} Cirxoft</a
-        >
-      </li>
-      <!-- <li>
-        <a id="contacto" href={i18n.footer.mail} class="hover:underline"
-          >{i18n.footer.contact}</a
-        >
-      </li> -->
-    </ul>
+// Dentro de tu archivo .astro
+const startYear = 2025;
+const currentYear = new Date().getFullYear();
+const yearDisplay = currentYear === startYear ? `${startYear}` : `${startYear}–${currentYear}`;
+
+
+
+---
+<footer class="bg-white">
+  <div class="container mx-auto px-8">
+    <div class="w-full flex flex-col md:flex-row py-6">
+      <div class="flex-1 mb-6 text-black ">
+        <img class="size-16 " src="logo_b.png" alt="logo">
+        <p class="text-gray-600 no-underline hover:no-underline font-bold text-s" href="#">
+          <!--Icon from: http://www.potlabicons.com/ -->
+         {i18n.footer.description}
+        </p>
+        
+      </div>
+      <!-- links
+      <div class="flex-1">
+        <p class="uppercase text-gray-500 md:mb-6">Links</p>
+        <ul class="list-reset mb-6">
+          <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+            <a href="#" class="no-underline hover:underline text-gray-800 hover:text-pink-500">FAQ</a>
+          </li>
+          <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+            <a href="#" class="no-underline hover:underline text-gray-800 hover:text-pink-500">Help</a>
+          </li>
+          <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+            <a href="#" class="no-underline hover:underline text-gray-800 hover:text-pink-500">Support</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- legal -->
+      <!-- <div class="flex-1">
+        <p class="uppercase text-gray-500 md:mb-6">Legal</p>
+        <ul class="list-reset mb-6">
+          <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+            <a href="#" class="no-underline hover:underline text-gray-800 hover:text-pink-500">Terms</a>
+          </li>
+          <li class="mt-2 inline-block mr-2 md:block md:mr-0">
+            <a href="#" class="no-underline hover:underline text-gray-800 hover:text-pink-500">Privacy</a>
+          </li>
+        </ul>
+      </div> --> -->
+  
+      <Contact/>
+
+      <Social/>
+      
+   
+  </div>
+  <div class="container text-gray-600 text-center pb-10">
+    <p>  © {yearDisplay} Flying Cáceres {i18n.footer.law}</p>
+    <a href={i18n.footer.href} class="text-gray-500 text-center">{i18n.footer.dev}<span class="text-pink-600">Cirxoft</span></a>
   </div>
 </footer>
+

@@ -1,0 +1,62 @@
+---
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+
+const lang = getLangFromUrl(Astro.url);
+const i18n = getI18N({ currentLocale: lang });
+---
+
+<section  class="bg-white border-b py-8">
+  <div id="costumes-section" class="container max-w-5xl mx-auto m-8">
+    <h1 class="w-full my-2 text-5xl font-bold leading-tight text-center text-gray-800">
+      {i18n.costumes.title}
+    </h1>
+    <div class="w-full mb-4">
+      <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+    </div>
+    <div class="flex flex-wrap">
+      <div class="w-5/6 sm:w-1/2 p-6">
+        <h3 class="text-3xl text-gray-800 font-bold leading-none mb-3">
+          {i18n.costumes.name}
+        </h3>
+        <p class="text-gray-600 mb-8">
+          {i18n.costumes.description}
+          <br /><br />
+          <i class="text-pink-500">{i18n.founder.phrase}</i>
+        </p>
+      </div>
+
+      <!-- Imagen con animación controlada por IntersectionObserver -->
+      <div class="w-full h-200 sm:w-1/2 p-6">
+        <div
+          id="costume-img"
+          class="w-64 aspect-square bg-cover bg-center rounded shadow-lg "
+          style="background-image: url('/images/costumes.jpg'); background-size: 100%; background-position: 40% 10%;"
+        ></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    const el = document.getElementById("costumes-section");
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          el.classList.add(
+            "animate-fade-left",
+            "animate-once",
+            "animate-duration-[3000ms]",
+            "animate-delay-[100ms]",
+            "animate-ease-out"
+          );
+          el.classList.remove("opacity-0");
+          observer.disconnect(); // solo una vez
+        }
+      },
+      { threshold: 0.4 }
+    );
+
+    observer.observe(el);
+  </script>
+</section>

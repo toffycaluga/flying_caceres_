@@ -1,0 +1,91 @@
+---
+import ThemeToggle from "./ThemeToggle.astro";
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+import Languages from "@/components/Languages.astro"
+
+const lang = getLangFromUrl(Astro.url);
+
+// Obteniendo el objeto i18n basado en el idioma actual
+const i18n = getI18N({ currentLocale: lang });
+
+const navItems = [
+  {
+    title: i18n.nav.home,
+    label: "experiencia",
+    url: "/#experiencia",
+  },
+  {
+    title: i18n.nav.team,
+    label: "proyectos",
+    url: "/#proyectos",
+  },
+  {
+    title: i18n.nav.props,
+    label: "imagenes",
+    url: "/#imagenes",
+  },
+  {
+    title: i18n.nav.costumes,
+    label: "sobre-mi",
+    url: "/#sobre-mi",
+  },
+  {
+    title: i18n.nav.contact,
+    label: "contacto",
+    url: "mailto:abraham.lillol@gmail.com",
+  },
+];
+---
+
+<!--Nav-->
+<nav id="header" class="fixed w-full z-30 top-0 text-white">
+  <div class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 py-2">
+    
+    <!-- Logo + Título -->
+    <div class="pl-4 flex items-center">
+      <a class="toggleColour text-white no-underline hover:no-underline font-bold text-2xl lg:text-4xl" href="#">
+        <!-- logo  -->
+         <a href="/">
+            <img class="size-16 " src="/logo.png" alt="logo" />
+        </a>
+      </a>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="block lg:hidden pr-4">
+      <button id="nav-toggle" class="flex items-center p-1 text-pink-800 hover:text-gray-900 focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
+        <svg class="fill-current h-6 w-6" viewBox="0 0 20 20">
+          <title>Menu</title>
+          <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menú de navegación -->
+    <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto hidden mt-2 lg:mt-0 bg-white lg:bg-transparent text-black p-4 lg:p-0 z-20" id="nav-content">
+      <ul class="list-reset lg:flex justify-end flex-1 items-center">
+        {
+          navItems.map((link) => (
+            <li class="mr-3">
+              <a
+                class="inline-block text-black no-underline hover:text-gray-800 hover:text-underline py-2 px-4"
+                aria-label={link.label}
+                href={link.url}
+              >
+                {link.title}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+
+      <!-- Componente Languages -->
+      <div class="mx-2 my-2 lg:my-0">
+        <Languages />
+      </div>
+
+    </div>
+  </div>
+  <hr class="border-b border-gray-100 opacity-25 my-0 py-0" />
+</nav>
