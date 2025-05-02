@@ -7,7 +7,7 @@ const lang = getLangFromUrl(Astro.url);
 // Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
 ---
-<section class="bg-white border-b py-8">
+<section class="bg-white  py-8">
     <div class="container max-w-5xl mx-auto m-8">
       <h1 class="w-full my-2 text-5xl font-bold leading-tight text-center text-gray-800">
         {i18n.founder.title}
@@ -64,7 +64,7 @@ const i18n = getI18N({ currentLocale: lang });
               <br />
               Images from:
 
-              <a href="https://instagram.com/marlon_caceres" target="_blank"
+              <a href="https://www.instagram.com/marlonjoeltrapeze/" target="_blank"
                 class="mt-2 inline-block bg-emerald-600 text-white px-4 py-2 rounded-full hover:bg-emerald-700 transition">
                 {i18n.founder.insta}
                 </a>
