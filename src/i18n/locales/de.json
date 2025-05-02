@@ -1,18 +1,67 @@
 {
     "comming": {
-        "title": "The flying Marlon Caceres",
-        "description": "Demnächst"
+      "title": "The Flying Marlon Caceres",
+      "description": "Demnächst"
+    },
+    "nav": {
+      "home": "Startseite",
+      "team": "Team",
+      "props": "Requisiten",
+      "costumes": "Kostüme",
+      "contact": "Kontakt"
     },
     "site": {
-        "title": "The Flying Marlon Caceres",
-        "description": "Kunst, Präzision und Vertrauen in der Höhe",
-        "name": "The Flying Marlon Caceres"
+      "title": "The Flying Marlon Caceres",
+      "description": "Kunst, Präzision und Vertrauen in luftiger Höhe",
+      "name": "The Flying Marlon Caceres"
+    },
+    "hero": {
+      "name": "The Flying Marlon Caceres",
+      "description": "Kunst, Präzision und Vertrauen in luftiger Höhe",
+      "fail": "Dein Browser unterstützt keine Videos."
+    },
+    "founder": {
+      "title": "Unser Direktor",
+      "name": "Marlon Joel Caceres",
+      "description": "Mit nur 28 Jahren ist er das kreative Herz der Truppe. Als Direktor und Trapezkünstler bringt er diese Kunst auf ein neues Niveau und vereint visuelle Innovation mit künstlerischem Wagemut.",
+      "more": "mehr über ihn",
+      "logros": [
+        "Direktor und Gründer des Teams und der Requisiten 'The Flying Marlon Caceres'",
+        "🌍 Auftritte in über 25 Ländern",
+        "🏆 ..."
+      ],
+      "phrase": "„Fliegen ist keine Handlung, sondern eine Kunst, die die Angst überwindet.“",
+      "insta": "Instagram ansehen"
+    },
+    "team": {
+      "title": "The Flying Marlon Caceres",
+      "description": "Hochkarätige Truppen, die makellose Technik und Bühnenästhetik vereinen. Trapezkunst als bewegende Performance – gemacht, um auf den größten Bühnen der Welt zu glänzen."
+    },
+    "costumes": {
+      "title": "Kostüme",
+      "description": "Jedes Kostüm von Flying Cáceres wird von unserer hauseigenen Designerin entworfen – mit dem Ziel, Bewegung, Identität und den einzigartigen Glanz jeder Nummer zu unterstreichen. Wir fertigen auch maßgeschneidert an und passen uns den Visionen von Shows weltweit an."
+    },
+    "cta": {
+      "title": "Kontaktiere uns",
+      "description": "Du brauchst Trapezkünstler auf höchstem Niveau? Kontaktiere uns jetzt",
+      "btn": "Kontakt"
     },
     "footer": {
-        "dev": "Entwickelt von:",
-        "href": "https://cirxoft.com",
-        "title": "The flying Marlon Caceres",
-        "law": "Alle Rechte vorbehalten",
-        "mail": "#"
+      "dev": "Entwickelt von:",
+      "href": "https://cirxoft.com",
+      "description": "Kunst, Präzision und Vertrauen in luftiger Höhe",
+      "title": "© 2025 Flying Cáceres",
+      "law": "®Alle Rechte vorbehalten",
+      "mail": "#",
+      "contact": {
+        "title": "Kontakt",
+        "phone": 4915216880781,
+        "mail": "marlonceresgonzalez@gmail.com",
+        "wsp": "WhatsApp"
+      },
+      "social": {
+        "title": "Unsere Netzwerke"
+      }
     }
-}
+  }
+  

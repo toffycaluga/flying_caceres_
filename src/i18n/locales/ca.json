@@ -1,18 +1,67 @@
 {
     "comming": {
-        "title": "The flying Marlon Caceres",
-        "description": "Properament"
+      "title": "The Flying Marlon Caceres",
+      "description": "Properament"
+    },
+    "nav": {
+      "home": "inici",
+      "team": "Equip",
+      "props": "Utileria",
+      "costumes": "Vestuari",
+      "contact": "Contacte"
     },
     "site": {
-        "title": "The Flying Marlon Caceres",
-        "description": "Art, precisió i confiança a les altures",
-        "name": "The Flying Marlon Caceres"
+      "title": "The Flying Marlon Caceres",
+      "description": "Art, precisió i confiança a les altures",
+      "name": "The Flying Marlon Caceres"
+    },
+    "hero": {
+      "name": "The Flying Marlon Caceres",
+      "description": "Art, precisió i confiança a les altures",
+      "fail": "El teu navegador no suporta vídeo."
+    },
+    "founder": {
+      "title": "El nostre Director",
+      "name": "Marlon Joel Caceres",
+      "description": "Amb només 28 anys, és el cor creatiu de la troupe. Director i trapezista, la seva visió porta l’art del trapezi a noves altures, combinant innovació visual i audàcia artística.",
+      "more": "més sobre ell",
+      "logros": [
+        "Director i fundador de l’equip i utileria 'The Flying Marlon Caceres'",
+        "🌍 Ha actuat a més de 25 països",
+        "🏆 ..."
+      ],
+      "phrase": "“Volar no és un acte, és un art que desafia la por.”",
+      "insta": "veure instagram"
+    },
+    "team": {
+      "title": "The Flying Marlon Caceres",
+      "description": "Troupes d'alt nivell que combinen tècnica impecable i bellesa escènica. El trapezi com a art en moviment, dissenyat per enlluernar als grans escenaris del món."
+    },
+    "costumes": {
+      "title": "Vestuari",
+      "description": "Cada vestit de Flying Cáceres és dissenyat per la nostra creadora resident, pensat per realçar el moviment, la identitat i el brillantor únic de cada número. També confeccionem a mida, adaptant-nos a la visió d’espectacles d’arreu del món."
+    },
+    "cta": {
+      "title": "Contacta’ns",
+      "description": "Necessites trapezistes d’alt nivell? Contacta ara",
+      "btn": "Contactar"
     },
     "footer": {
-        "dev": "Desenvolupat per:",
-        "href": "https://cirxoft.com",
-        "title": "The flying Marlon Caceres",
-        "law": "Tots els drets reservats",
-        "mail": "#"
+      "dev": "Desenvolupat per:",
+      "href": "https://cirxoft.com",
+      "description": "Art, precisió i confiança a les altures",
+      "title": "© 2025 Flying Cáceres",
+      "law": "®Tots els drets reservats",
+      "mail": "#",
+      "contact": {
+        "title": "Contacte",
+        "phone": 4915216880781,
+        "mail": "marlonceresgonzalez@gmail.com",
+        "wsp": "Whatsapp"
+      },
+      "social": {
+        "title": "Les nostres xarxes"
+      }
     }
-}
+  }
+  
