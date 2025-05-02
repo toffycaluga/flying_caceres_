@@ -5,7 +5,7 @@ import "@fontsource-variable/onest";
 // import Header2 from "../components/Header2.astro";
 
 import Footer from "../components/Footer.astro";
-import NavMenu from "@/components/NavMenu.astro"
+import NavMenu from "@/components/NavMenu.astro";
 import { ViewTransitions } from "astro:transitions";
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
@@ -28,22 +28,27 @@ const i18n = getI18N({ currentLocale: lang });
     <title>{i18n.site.title}</title>
     <ViewTransitions />
     <style>
-        .gradient {
-          background: linear-gradient(90deg, rgba(20, 23, 21, 0.5) 0%, rgba(23, 39, 5, 0.5) 100%);
-        }
-      </style>
+      .gradient {
+        background: linear-gradient(
+          90deg,
+          rgba(20, 23, 21, 0.5) 0%,
+          rgba(23, 39, 5, 0.5) 100%
+        );
+      }
+    </style>
   </head>
 
-  <body class="leading-normal tracking-normal text-white gradient" style="font-family: 'Source Sans Pro', sans-serif;">
+  <body
+    class="leading-normal tracking-normal text-white gradient"
+    style="font-family: 'Source Sans Pro', sans-serif;"
+  >
     <!--Nav-->
-        <NavMenu />
+    <NavMenu />
     <!--Hero-->
-    <slot/>
-
-
+    <slot />
 
     <!--Footer-->
-    <Footer/>
+    <Footer />
 
     <script>
       var scrollpos = window.scrollY;
@@ -52,17 +57,22 @@ const i18n = getI18N({ currentLocale: lang });
       var navaction = document.getElementById("navAction");
       var brandname = document.getElementById("brandname");
       var toToggle = document.querySelectorAll(".toggleColour");
-
+      const logo = document.querySelector("#logonav");
+      const navLink = document.querySelectorAll(".nav-link");
       document.addEventListener("scroll", function () {
         /*Apply classes for slide in bar*/
         scrollpos = window.scrollY;
-
         if (scrollpos > 10) {
           header.classList.add("bg-white");
           navaction.classList.remove("bg-white");
-          navaction.classList.add("gradient");  
+          navaction.classList.add("gradient");
           navaction.classList.remove("text-gray-800");
-          navaction.classList.add("text-white");
+          logo.src = "/logo_b.png";
+          navLink.forEach((link) => {
+            link.classList.add("text-black");
+            link.classList.remove("text-white");
+          });
+
           //Use to switch toggleColour colours
           for (var i = 0; i < toToggle.length; i++) {
             toToggle[i].classList.add("text-gray-800");
@@ -77,6 +87,12 @@ const i18n = getI18N({ currentLocale: lang });
           navaction.classList.add("bg-white");
           navaction.classList.remove("text-white");
           navaction.classList.add("text-gray-800");
+          logo.src = "/logo.png";
+          navLink.forEach((link) => {
+            link.classList.remove("text-black");
+            link.classList.add("text-white");
+          });
+
           //Use to switch toggleColour colours
           for (var i = 0; i < toToggle.length; i++) {
             toToggle[i].classList.add("text-white");
