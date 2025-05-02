@@ -34,15 +34,27 @@ export default {
 						transform: 'translateX(0)'
 					},
 				}
-			}, animation: {
-				'fade-left': 'fade-left 1s ease-out forwards',
-				wiggle: 'wiggle 1s ease-in-out infinite',
+			},
+			 animation: {
+				'fade-left': 'fade-left 2s ease-out forwards',
+				wiggle: 'wiggle .5s ease-in-out infinite',
 				fadeInLeft: 'fadeInLeft 1s ease-out forwards',
 				'fade-down': 'fade-down 5s ease-out infinite',
 				wave: 'wave 4s ease-in-out infinite',
 			}
 		},
-		plugins: [],
+		plugins: [
+			function ({ addUtilities }) {
+				addUtilities({
+				  '.text-outline-black': {
+					textShadow: '-1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000'
+				  },
+				  '.text-outline-white': {
+					textShadow: '-1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff'
+				  }
+				})
+			  }
+		],
 
 	}
 }
