@@ -23,7 +23,7 @@ const i18n = getI18N({ currentLocale: lang });
     <meta charset="UTF-8" />
     <meta name="description" content={i18n.site.description} />
     <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="generator" content={Astro.generator} />
     <title>{i18n.site.title}</title>
     <ViewTransitions />
@@ -35,11 +35,19 @@ const i18n = getI18N({ currentLocale: lang });
           rgba(23, 39, 5, 0.5) 100%
         );
       }
+      .gradient-color {
+        background: linear-gradient(
+          90deg,
+          rgba(0, 0, 0, 0.8) 0%,/* negro profundo */ 
+          rgba(0, 100, 70, 0.6) 50%,/* esmeralda oscuro translúcido */ 
+          rgba(212, 175, 55, 0.4) 100%
+        );
+      }
     </style>
   </head>
 
   <body
-    class="leading-normal tracking-normal text-white gradient"
+    class="leading-normal tracking-normal text-white gradient-color"
     style="font-family: 'Source Sans Pro', sans-serif;"
   >
     <!--Nav-->
