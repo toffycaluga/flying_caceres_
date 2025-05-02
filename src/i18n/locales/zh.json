@@ -1,18 +1,67 @@
 {
     "comming": {
-        "title": "The flying Marlon Caceres",
-        "description": "即将推出"
+      "title": "The Flying Marlon Caceres",
+      "description": "即将推出"
+    },
+    "nav": {
+      "home": "首页",
+      "team": "团队",
+      "props": "道具",
+      "costumes": "服装",
+      "contact": "联系"
     },
     "site": {
-        "title": "The Flying Marlon Caceres",
-        "description": "高空中的艺术、精准与信任",
-        "name": "The Flying Marlon Caceres"
+      "title": "The Flying Marlon Caceres",
+      "description": "高空中的艺术、精准与信任",
+      "name": "The Flying Marlon Caceres"
+    },
+    "hero": {
+      "name": "The Flying Marlon Caceres",
+      "description": "高空中的艺术、精准与信任",
+      "fail": "您的浏览器不支持视频。"
+    },
+    "founder": {
+      "title": "我们的导演",
+      "name": "Marlon Joel Caceres",
+      "description": "年仅28岁，他是这支团队的创意核心。作为导演和空中飞人，他的愿景将高空飞艺带向新高峰，融合视觉创新与艺术胆识。",
+      "more": "了解更多",
+      "logros": [
+        "“The Flying Marlon Caceres”团队及道具创始人兼导演",
+        "🌍 曾在25个以上国家演出",
+        "🏆 ..."
+      ],
+      "phrase": "“飞行不是行为，而是一种挑战恐惧的艺术。”",
+      "insta": "查看 Instagram"
+    },
+    "team": {
+      "title": "The Flying Marlon Caceres",
+      "description": "高水平团队，结合完美技术与舞台美感。飞艺作为动态艺术，旨在全球最大舞台上令人惊艳。"
+    },
+    "costumes": {
+      "title": "服装",
+      "description": "Flying Cáceres 的每一套服装均由我们的常驻设计师设计，旨在突出动作、身份和每个节目独有的光彩。我们还提供定制服装，服务于世界各地的演出愿景。"
+    },
+    "cta": {
+      "title": "联系我们",
+      "description": "需要顶级空中飞人？立即联系我们",
+      "btn": "联系"
     },
     "footer": {
-        "dev": "开发者：",
-        "href": "https://cirxoft.com",
-        "title": "The flying Marlon Caceres",
-        "law": "版权所有",
-        "mail": "#"
+      "dev": "开发者：",
+      "href": "https://cirxoft.com",
+      "description": "高空中的艺术、精准与信任",
+      "title": "© 2025 Flying Cáceres",
+      "law": "®版权所有",
+      "mail": "#",
+      "contact": {
+        "title": "联系",
+        "phone": 4915216880781,
+        "mail": "marlonceresgonzalez@gmail.com",
+        "wsp": "WhatsApp"
+      },
+      "social": {
+        "title": "我们的社交媒体"
+      }
     }
-}
+  }
+  

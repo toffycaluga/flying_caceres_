@@ -1,18 +1,67 @@
 {
     "comming": {
-        "title": "The flying Marlon Caceres",
-        "description": "Yakında"
+      "title": "The Flying Marlon Caceres",
+      "description": "Çok yakında"
+    },
+    "nav": {
+      "home": "ana sayfa",
+      "team": "Ekip",
+      "props": "Aksesuarlar",
+      "costumes": "Kostümler",
+      "contact": "İletişim"
     },
     "site": {
-        "title": "The Flying Marlon Caceres",
-        "description": "Yükseklerde sanat, hassasiyet ve güven",
-        "name": "The Flying Marlon Caceres"
+      "title": "The Flying Marlon Caceres",
+      "description": "Yükseklikte sanat, hassasiyet ve güven",
+      "name": "The Flying Marlon Caceres"
+    },
+    "hero": {
+      "name": "The Flying Marlon Caceres",
+      "description": "Yükseklikte sanat, hassasiyet ve güven",
+      "fail": "Tarayıcınız video desteklemiyor."
+    },
+    "founder": {
+      "title": "Yönetmenimiz",
+      "name": "Marlon Joel Caceres",
+      "description": "Sadece 28 yaşında olmasına rağmen, ekibin yaratıcı kalbidir. Yönetmen ve trapez sanatçısı olarak vizyonu, görsel yenilik ve sanatsal cesaretle trapez sanatını yeni zirvelere taşıyor.",
+      "more": "onun hakkında daha fazlası",
+      "logros": [
+        "'The Flying Marlon Caceres' ekibi ve aksesuarlarının kurucusu ve yöneticisi",
+        "🌍 25'ten fazla ülkede sahne aldı",
+        "🏆 ..."
+      ],
+      "phrase": "“Uçmak bir eylem değil, korkuyu aşan bir sanattır.”",
+      "insta": "Instagram'ı gör"
+    },
+    "team": {
+      "title": "The Flying Marlon Caceres",
+      "description": "Mükemmel teknik ve sahne estetiğini birleştiren üst düzey topluluklar. Hareketli bir sanat olarak trapez, dünyanın en büyük sahnelerinde büyülemek için tasarlandı."
+    },
+    "costumes": {
+      "title": "Kostümler",
+      "description": "Flying Cáceres'in her kostümü, yerleşik tasarımcımız tarafından tasarlanır; hareketi, kimliği ve her gösterinin benzersiz ışıltısını vurgulamak için düşünülür. Ayrıca dünyanın dört bir yanındaki gösterilere uyum sağlayacak şekilde özel sipariş kostümler de hazırlıyoruz."
+    },
+    "cta": {
+      "title": "Bize ulaşın",
+      "description": "Üst düzey trapez sanatçılarına mı ihtiyacınız var? Hemen bizimle iletişime geçin",
+      "btn": "İletişime geç"
     },
     "footer": {
-        "dev": "Geliştirici:",
-        "href": "https://cirxoft.com",
-        "title": "The flying Marlon Caceres",
-        "law": "Tüm hakları saklıdır",
-        "mail": "#"
+      "dev": "Geliştiren:",
+      "href": "https://cirxoft.com",
+      "description": "Yükseklikte sanat, hassasiyet ve güven",
+      "title": "© 2025 Flying Cáceres",
+      "law": "®Tüm hakları saklıdır",
+      "mail": "#",
+      "contact": {
+        "title": "İletişim",
+        "phone": 4915216880781,
+        "mail": "marlonceresgonzalez@gmail.com",
+        "wsp": "WhatsApp"
+      },
+      "social": {
+        "title": "Sosyal Medya Hesaplarımız"
+      }
     }
-}
+  }
+  
