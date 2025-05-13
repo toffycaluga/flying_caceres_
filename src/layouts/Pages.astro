@@ -1,20 +1,19 @@
 ---
-import CambioInferior from "@/components/CambioInferior.astro"
-import Layout from "./Layout.astro"
+import CambioInferior from "@/components/CambioInferior.astro";
+import Layout from "./Layout.astro";
 import CustomGallery from "@/components/gallery/CustomGallery.astro";
 
-const {title,galery,gallery_title}=Astro.props;
+const { title, galery, gallery_title } = Astro.props;
 ---
 
 <Layout title={title}>
-    <div class="flex  w-full py-20 justify-center">
+    <div class="flex w-full py-20 justify-center">
         <h2 class="font-bold text-4xl py-20">
             {title}
-        </h2> 
+        </h2>
     </div>
-    <CambioInferior/>
-    <slot/>
+    <CambioInferior />
+    <slot />
     <CustomGallery folder={galery} gallery_title={gallery_title} />
-
-
+    <br />
 </Layout>

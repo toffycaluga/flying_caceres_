@@ -43,6 +43,11 @@
         "description":"Cada traje de Flying Cáceres es diseñado por nuestra creadora residente, pensado para realzar el movimiento, la identidad y el brillo único de cada número. También confeccionamos a pedido, adaptándonos a la visión de espectáculos de todo el mundo.",
         "back":"volver al inicio"
     },
+    "props":{
+        "title":"Utilería y Aparatos Escénico Certificados",
+        "description":"Cada sistema de aparato y pieza de utilería de Flying Cáceres es diseñado y fabricado por nuestro equipo, bajo la dirección técnica de Marlon Cáceres. Nos comprometemos con los más altos estándares de calidad y seguridad, cumpliendo con certificaciones internacionales. Desde estructuras de suspensión hasta elementos escénicos, todo está pensado para responder a las exigencias del espectáculo contemporáneo, combinando precisión técnica y una estética cuidada",
+        "gallery_title":"Detrás del Vuelo: Nuestra Utilería"
+    },
     "cta":{
         "title":"Contactanos",
         "description":"Necesitas trapecitas de alto nivel , contacta ahora ",
