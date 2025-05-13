@@ -35,11 +35,13 @@
     },
     "team":{
         "title":"The Flying Marlon Caceres",
-        "description":"Toupes de alto nivel que combinan técnica impecable y belleza ecénica. El trapecio como arte en movimiento, diseñado para deslumbrar en los grandes escenarios del mundo."
+        "description":"Cada traje de Flying Cáceres lleva el sello de Limonta, nuestra diseñadora y costurera residente. Cada pieza es concebida para realzar el movimiento, reflejar la identidad del artista y aportar un brillo único a cada número. También confeccionamos vestuarios a pedido, adaptándonos a la estética y visión de espectáculos de todo el mundo."
     },
     "costumes":{
         "title":"Vestuario",
-        "description":"Cada traje de Flying Cáceres es diseñado por nuestra creadora residente, pensado para realzar el movimiento, la identidad y el brillo único de cada número. También confeccionamos a pedido, adaptándonos a la visión de espectáculos de todo el mundo."
+        "gallery_title":"Nuestros Vestuarios",
+        "description":"Cada traje de Flying Cáceres es diseñado por nuestra creadora residente, pensado para realzar el movimiento, la identidad y el brillo único de cada número. También confeccionamos a pedido, adaptándonos a la visión de espectáculos de todo el mundo.",
+        "back":"volver al inicio"
     },
     "cta":{
         "title":"Contactanos",

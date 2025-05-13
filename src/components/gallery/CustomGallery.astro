@@ -1,0 +1,83 @@
+---
+import "photoswipe/style.css";
+
+const { folder,gallery_title } = Astro.props;
+
+// Importa TODAS las imágenes desde cualquier subcarpeta
+const allImages = import.meta.glob(
+    "src/img/galleries/*/*.{jpg,jpeg,png,webp,PNG,JPEG,JPG,WEBP,HEIC}",
+    {
+        eager: true,
+        as: "url",
+    },
+);
+
+// Filtra solo las imágenes que pertenecen a la carpeta actual
+const images = Object.entries(allImages)
+    .filter(([path]) => path.includes(`src/img/galleries/${folder}/`))
+    .map(([_, url]) => ({ url }));
+---
+
+<div>
+    <h3
+        class="w-full text-white mt-10 text-2xl lg:text-5xl font-bold leading-tight text-center text-gray-800"
+    >
+        {gallery_title}
+    </h3>
+    <div
+        class="pswp-gallery grid grid-cols-2 md:grid-cols-5 gap-4 pt-40 px-20"
+        id="gallery"
+    >
+        {
+            images.map((img) => (
+                <a
+                    href={img.url}
+                    data-pswp-width="1200"
+                    data-pswp-height="800"
+                    target="_blank"
+                >
+                    <img
+                        src={img.url}
+                        alt=""
+                        class="w-full aspect-[8/7] object-cover rounded shadow hover:opacity-80 transition"
+                    />
+                </a>
+            ))
+        }
+    </div>
+</div>
+<script>
+    import PhotoSwipeLightbox from "photoswipe/lightbox";
+    // const lightbox = new PhotoSwipeLightbox({
+    //     gallery: "#gallery",
+    //     children: "a",
+    //     pswpModule: () => import("photoswipe"),
+    // });
+
+    window.addEventListener("load", () => {
+        const galleryItems = document.querySelectorAll("#gallery a");
+        let loadedCount = 0;
+
+        galleryItems.forEach((a) => {
+            const img = a.querySelector("img");
+            const preImg = new Image();
+            preImg.src = img.src;
+
+            preImg.onload = () => {
+                a.setAttribute("data-pswp-width", preImg.naturalWidth);
+                a.setAttribute("data-pswp-height", preImg.naturalHeight);
+
+                loadedCount++;
+                if (loadedCount === galleryItems.length) {
+                    const lightbox = new PhotoSwipeLightbox({
+                        gallery: "#gallery",
+                        children: "a",
+                        pswpModule: () => import("photoswipe"),
+                    });
+                    lightbox.init();
+                }
+            };
+        });
+    });
+    // lightbox.init();
+</script>
