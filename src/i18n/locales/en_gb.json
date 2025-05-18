@@ -1,67 +1,78 @@
 {
-    "comming": {
-      "title": "The Flying Marlon Caceres",
-      "description": "Coming soon"
+  "comming": {
+    "title": "The Flying Marlon Caceres",
+    "description": "Coming soon"
+  },
+  "nav": {
+    "home": "Home",
+    "team": "Team",
+    "props": "Props",
+    "costumes": "Costumes",
+    "contact": "Contact"
+  },
+  "site": {
+    "title": "The Flying Marlon Caceres",
+    "description": "Art, precision, and trust in the heights",
+    "name": "The Flying Marlon Caceres"
+  },
+  "hero": {
+    "name": "The Flying Marlon Caceres",
+    "description": "Art, precision, and trust in the heights",
+    "fail": "Your browser does not support video."
+  },
+  "founder": {
+    "title": "Our Director",
+    "name": "Marlon Joel Caceres",
+    "description": "At only 28 years old, he is the creative heart of the troupe. As director and trapeze artist, his vision takes the art of the trapeze to new heights, combining visual innovation with artistic boldness.",
+    "more": "more about him",
+    "logros": [
+      "Director and founder of the team and props division 'The Flying Marlon Caceres'",
+      "🌍 Performed in over 25 countries",
+      "🏆 ..."
+    ],
+    "phrase": "“Flying is not an act, it’s an art that defies fear.”",
+    "insta": "view instagram"
+  },
+  "team": {
+    "title": "Our Teams",
+    "subtitle": "The Flying Marlon Caceres",
+    "description": "Each trapeze troupe from Flying Cáceres is the result of years of dedication, rigorous training, and passion for flying. Composed of international-level artists, our formations are designed to perform high-risk routines with precision, synchronicity, and an elegance that thrills audiences in every show.",
+    "gallery_title": "Teams of Excellence"
+  },
+  "costumes": {
+    "title": "Costumes",
+    "gallery_title": "Our Costumes",
+    "description": "Each costume from Flying Cáceres is designed by our resident creator, aimed at enhancing movement, identity, and the unique brilliance of every performance. We also create bespoke costumes, adapting to show visions from around the world.",
+    "back": "back to home"
+  },
+  "insta": {
+    "title": "Visit our Instagram"
+  },
+  "props": {
+    "title": "Certified Stage Props and Equipment",
+    "description": "Every piece of equipment and prop at Flying Cáceres is designed and manufactured by our team under the technical direction of Marlon Cáceres. We commit to the highest standards of quality and safety, complying with international certifications. From suspension structures to scenic elements, everything is crafted to meet the demands of modern performances, combining technical precision with refined aesthetics.",
+    "gallery_title": "Behind the Flight: Our Props"
+  },
+  "cta": {
+    "title": "Get in Touch",
+    "description": "Need top-level trapeze artists? Get in touch now",
+    "btn": "Contact"
+  },
+  "footer": {
+    "dev": "Developed by:",
+    "href": "https://cirxoft.com",
+    "description": "Art, precision, and trust in the heights",
+    "title": "© 2025 Flying Cáceres",
+    "law": "® All rights reserved",
+    "mail": "#",
+    "contact": {
+      "title": "Contact",
+      "phone": 4915216880781,
+      "mail": "marlonceresgonzalez@gmail.com",
+      "wsp": "WhatsApp"
     },
-    "nav": {
-      "home": "home",
-      "team": "Team",
-      "props": "Props",
-      "costumes": "Costumes",
-      "contact": "Contact"
-    },
-    "site": {
-      "title": "The Flying Marlon Caceres",
-      "description": "Art, precision and trust at great heights",
-      "name": "The Flying Marlon Caceres"
-    },
-    "hero": {
-      "name": "The Flying Marlon Caceres",
-      "description": "Art, precision and trust at great heights",
-      "fail": "Your browser does not support video."
-    },
-    "founder": {
-      "title": "Our Director",
-      "name": "Marlon Joel Caceres",
-      "description": "At just 28 years old, he is the creative heart of the troupe. As director and trapeze artist, his vision takes the art of trapeze to new heights, combining visual innovation and artistic daring.",
-      "more": "more about him",
-      "logros": [
-        "Director and founder of the team and props 'The Flying Marlon Caceres'",
-        "🌍 Has performed in over 25 countries",
-        "🏆 ..."
-      ],
-      "phrase": "“Flying is not an act, it’s an art that defies fear.”",
-      "insta": "see Instagram"
-    },
-    "team": {
-      "title": "The Flying Marlon Caceres",
-      "description": "High-level troupes that combine flawless technique and stage beauty. Trapeze as a moving art, designed to dazzle on the world’s grandest stages."
-    },
-    "costumes": {
-      "title": "Costumes",
-      "description": "Each Flying Cáceres costume is designed by our in-house creator to enhance the movement, identity and unique sparkle of each act. We also create custom designs tailored to shows worldwide."
-    },
-    "cta": {
-      "title": "Contact Us",
-      "description": "Need top-level trapeze artists? Contact us now",
-      "btn": "Contact"
-    },
-    "footer": {
-      "dev": "Developed by:",
-      "href": "https://cirxoft.com",
-      "description": "Art, precision and trust at great heights",
-      "title": "© 2025 Flying Cáceres",
-      "law": "®All rights reserved",
-      "mail": "#",
-      "contact": {
-        "title": "Contact",
-        "phone": 4915216880781,
-        "mail": "marlonceresgonzalez@gmail.com",
-        "wsp": "WhatsApp"
-      },
-      "social": {
-        "title": "Our Social Media"
-      }
+    "social": {
+      "title": "Our Social Media"
     }
   }
-  
+}

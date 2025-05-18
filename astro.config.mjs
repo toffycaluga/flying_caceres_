@@ -27,4 +27,9 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
+  vite: {
+    define: {
+      'import.meta.env.GOOGLE_DRIVE_API_KEY': JSON.stringify(process.env.GOOGLE_DRIVE_API_KEY),
+    },
+  },
 });

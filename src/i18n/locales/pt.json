@@ -1,67 +1,78 @@
 {
-    "comming": {
-      "title": "The Flying Marlon Caceres",
-      "description": "Em breve"
+  "comming": {
+    "title": "The Flying Marlon Caceres",
+    "description": "Em breve"
+  },
+  "nav": {
+    "home": "Início",
+    "team": "Equipe",
+    "props": "Cenografia",
+    "costumes": "Figurino",
+    "contact": "Contato"
+  },
+  "site": {
+    "title": "The Flying Marlon Caceres",
+    "description": "Arte, precisão e confiança nas alturas",
+    "name": "The Flying Marlon Caceres"
+  },
+  "hero": {
+    "name": "The Flying Marlon Caceres",
+    "description": "Arte, precisão e confiança nas alturas",
+    "fail": "Seu navegador não suporta vídeo."
+  },
+  "founder": {
+    "title": "Nosso Diretor",
+    "name": "Marlon Joel Caceres",
+    "description": "Com apenas 28 anos, ele é o coração criativo da trupe. Diretor e trapezista, sua visão leva a arte do trapézio a novos patamares, combinando inovação visual e ousadia artística.",
+    "more": "mais sobre ele",
+    "logros": [
+      "Diretor e fundador da equipe e da cenografia 'The Flying Marlon Caceres'",
+      "🌍 Apresentações em mais de 25 países",
+      "🏆 ..."
+    ],
+    "phrase": "“Voar não é um ato, é uma arte que desafia o medo.”",
+    "insta": "ver instagram"
+  },
+  "team": {
+    "title": "Nossas Equipes",
+    "subtitle": "The Flying Marlon Caceres",
+    "description": "Cada trupe de trapézio da Flying Cáceres é resultado de anos de dedicação, treinamento rigoroso e paixão pelo voo. Composta por artistas de nível internacional, nossas formações são desenhadas para executar rotinas de alto risco com precisão, sincronia e uma elegância que emociona o público a cada apresentação.",
+    "gallery_title": "Equipes de Excelência"
+  },
+  "costumes": {
+    "title": "Figurino",
+    "gallery_title": "Nossos Figurinos",
+    "description": "Cada figurino da Flying Cáceres é criado por nossa designer residente, pensado para valorizar o movimento, a identidade e o brilho único de cada número. Também confeccionamos sob medida, adaptando-nos à visão de espetáculos ao redor do mundo.",
+    "back": "voltar ao início"
+  },
+  "insta": {
+    "title": "Visite nosso Instagram"
+  },
+  "props": {
+    "title": "Cenografia e Equipamentos Cênicos Certificados",
+    "description": "Cada sistema e peça cenográfica da Flying Cáceres é projetado e fabricado pela nossa equipe sob direção técnica de Marlon Cáceres. Comprometemo-nos com os mais altos padrões de qualidade e segurança, cumprindo certificações internacionais. Desde estruturas de suspensão até elementos cênicos, tudo é pensado para atender às exigências do espetáculo contemporâneo, aliando precisão técnica e estética refinada.",
+    "gallery_title": "Por Trás do Voo: Nossa Cenografia"
+  },
+  "cta": {
+    "title": "Entre em Contato",
+    "description": "Precisa de trapezistas de alto nível? Fale conosco agora",
+    "btn": "Contato"
+  },
+  "footer": {
+    "dev": "Desenvolvido por:",
+    "href": "https://cirxoft.com",
+    "description": "Arte, precisão e confiança nas alturas",
+    "title": "© 2025 Flying Cáceres",
+    "law": "® Todos os direitos reservados",
+    "mail": "#",
+    "contact": {
+      "title": "Contato",
+      "phone": 4915216880781,
+      "mail": "marlonceresgonzalez@gmail.com",
+      "wsp": "WhatsApp"
     },
-    "nav": {
-      "home": "início",
-      "team": "Equipe",
-      "props": "Acessórios",
-      "costumes": "Figurinos",
-      "contact": "Contato"
-    },
-    "site": {
-      "title": "The Flying Marlon Caceres",
-      "description": "Arte, precisão e confiança nas alturas",
-      "name": "The Flying Marlon Caceres"
-    },
-    "hero": {
-      "name": "The Flying Marlon Caceres",
-      "description": "Arte, precisão e confiança nas alturas",
-      "fail": "Seu navegador não suporta vídeo."
-    },
-    "founder": {
-      "title": "Nosso Diretor",
-      "name": "Marlon Joel Caceres",
-      "description": "Com apenas 28 anos, é o coração criativo da trupe. Diretor e trapezista, sua visão leva a arte do trapézio a novos patamares, combinando inovação visual e ousadia artística.",
-      "more": "mais sobre ele",
-      "logros": [
-        "Diretor e fundador da equipe e dos acessórios 'The Flying Marlon Caceres'",
-        "🌍 Já se apresentou em mais de 25 países",
-        "🏆 ..."
-      ],
-      "phrase": "“Voar não é um ato, é uma arte que desafia o medo.”",
-      "insta": "ver Instagram"
-    },
-    "team": {
-      "title": "The Flying Marlon Caceres",
-      "description": "Trupes de alto nível que combinam técnica impecável e beleza cênica. O trapézio como arte em movimento, feito para brilhar nos maiores palcos do mundo."
-    },
-    "costumes": {
-      "title": "Figurinos",
-      "description": "Cada figurino dos Flying Cáceres é criado por nossa designer residente, pensado para destacar o movimento, a identidade e o brilho único de cada número. Também fazemos sob medida, adaptando-nos à visão de espetáculos do mundo inteiro."
-    },
-    "cta": {
-      "title": "Fale conosco",
-      "description": "Precisa de trapezistas de alto nível? Entre em contato agora",
-      "btn": "Contato"
-    },
-    "footer": {
-      "dev": "Desenvolvido por:",
-      "href": "https://cirxoft.com",
-      "description": "Arte, precisão e confiança nas alturas",
-      "title": "© 2025 Flying Cáceres",
-      "law": "®Todos os direitos reservados",
-      "mail": "#",
-      "contact": {
-        "title": "Contato",
-        "phone": 4915216880781,
-        "mail": "marlonceresgonzalez@gmail.com",
-        "wsp": "WhatsApp"
-      },
-      "social": {
-        "title": "Nossas redes sociais"
-      }
+    "social": {
+      "title": "Nossas Redes"
     }
   }
-  
+}
