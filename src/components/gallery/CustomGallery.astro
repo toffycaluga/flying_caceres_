@@ -1,21 +1,13 @@
 ---
 import "photoswipe/style.css";
+// import galleryIndex from "./index.json";
+const { folder, gallery_title } = Astro.props;
 
-const { folder,gallery_title } = Astro.props;
+// src/components/CustomGallery.astro
+import { getImagesFromS3 } from "@/utils/getImagesFromS3";
+import "photoswipe/style.css";
+const images = (await getImagesFromS3(folder)).map((url) => ({ url }));
 
-// Importa TODAS las imágenes desde cualquier subcarpeta
-const allImages = import.meta.glob(
-    "src/img/galleries/*/*.{jpg,jpeg,png,webp,PNG,JPEG,JPG,WEBP,HEIC}",
-    {
-        eager: true,
-        as: "url",
-    },
-);
-
-// Filtra solo las imágenes que pertenecen a la carpeta actual
-const images = Object.entries(allImages)
-    .filter(([path]) => path.includes(`src/img/galleries/${folder}/`))
-    .map(([_, url]) => ({ url }));
 ---
 
 <div>
