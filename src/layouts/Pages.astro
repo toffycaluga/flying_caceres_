@@ -2,8 +2,9 @@
 import CambioInferior from "@/components/CambioInferior.astro";
 import Layout from "./Layout.astro";
 import CustomGallery from "@/components/gallery/CustomGallery.astro";
+import InstaFeed from "@/components/InstaFeed.astro";
 
-const { title, galery, gallery_title } = Astro.props;
+const { title, galery, gallery_title , instaData} = Astro.props;
 ---
 
 <Layout title={title}>
@@ -14,6 +15,14 @@ const { title, galery, gallery_title } = Astro.props;
     </div>
     <CambioInferior />
     <slot />
-    <CustomGallery folder={galery} gallery_title={gallery_title} />
+    <div class="w-full">
+
+        <InstaFeed
+        title={instaData.title}
+        username={instaData.username}
+        image={instaData.image}
+        />
+        <CustomGallery folder={galery} gallery_title={gallery_title} />
+    </div>
     <br />
 </Layout>

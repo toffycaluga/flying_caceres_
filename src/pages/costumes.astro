@@ -8,9 +8,15 @@ const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
 
 const img_page="images/cos.png"
+const instaData = {
+    title: "Costumes by Limonta",
+    username: "limonta_design",
+    image: "/images/instagram-previews/costumes.png",
+};
 ---
 
 <Pages
+  instaData={instaData}
   title="Costumes"
   galery="costumes"
   gallery_title={i18n.costumes.gallery_title}

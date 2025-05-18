@@ -1,0 +1,77 @@
+---
+import Pages from "@/layouts/Pages.astro";
+import InstaEmbed from "@/components/instagram/InstaEmbed.astro"
+// import InstaFeed from "@/components/InstaFeed.astro";
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+const lang = getLangFromUrl(Astro.url);
+
+// Obteniendo el objeto i18n basado en el idioma actual
+const i18n = getI18N({ currentLocale: lang });
+
+const img_page = "logo_b.png";
+const instaData = {
+    title: "The Flyng marlon Caceres",
+    username: "theflyingmarloncaceres_",
+    image: "/images/instagram-previews/team.png",
+};
+---
+
+<Pages instaData={instaData} title={i18n.team.title} galery="team" gallery_title={i18n.team.gallery_title}>
+    <section class="bg-white text center py-8">
+        <div class="container max-w-5xl mx-auto ani-left m-8">
+            <h1
+                class="inline-block bg-[linear-gradient(90deg,rgba(0,0,0,0.8)_0%,rgba(0,100,70,0.6)_50%,rgba(212,175,55,0.4)_100%)] bg-clip-text text-transparent text-5xl font-bold text-center leading-tight my-2 ext-outline-black"
+            >
+                <!-- <h1 class="w-full my-2 text-5xl font-bold leading-tight text-center "> -->
+                {i18n.team.subtitle}
+            </h1>
+            <div class="w-full mb-4">
+                <div
+                    class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"
+                >
+                </div>
+            </div>
+            <div class="flex flex-wrap">
+                <div class="w-5/6 sm:w-1/2 p-6">
+                    <!-- <h3 class="text-3xl text-gray-800 font-bold leading-none mb-3">
+            {i18n.founder.name}
+          </h3> -->
+                    <p class="text-gray-600 mb-8">
+                        {i18n.team.description}
+                        <br />
+                        <br />
+
+                        <!-- Images from: -->
+
+                        <!-- <i class="text-pink-500 " >{i18n.founder.phrase}</i> -->
+                    </p>
+                </div>
+                <div class="w-full sm:w-1/2 p-6">
+                    <!-- <div
+            class="w-64 h-64 bg-cover bg-center rounded-full shadow-lg"
+            style="background-image: url('images/cos.png'); background-size: 100%; ">
+          </div> -->
+                    <img src={img_page} alt="" />
+                </div>
+            </div>
+            <div class="flex flex-wrap flex-col-reverse sm:flex-row">
+                <div class="w-full sm:w-1/2 p-6 mt-6">
+                    <a
+                        href="https://www.instagram.com/marlonjoeltrapeze/"
+                        target="_blank"
+                        class="mt-2 inline-block bg-emerald-600 text-white px-4 py-2 rounded-full hover:bg-emerald-700 transition"
+                    >
+                        {i18n.costumes.back}
+                    </a>
+                </div>
+            </div>
+            <div class="w-full sm:w-1/2 p-6 mt-6">
+                <div class="align-middle">
+                    <!-- instagram -->
+                     <!-- <InstaEmbed/> -->
+                </div>
+            </div>
+        </div>
+    </section>
+</Pages>

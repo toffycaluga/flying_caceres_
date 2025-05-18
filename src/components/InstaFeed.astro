@@ -1,0 +1,29 @@
+---
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+const lang = getLangFromUrl(Astro.url);
+
+// Obteniendo el objeto i18n basado en el idioma actual
+const i18n = getI18N({ currentLocale: lang });
+const { username, image, title } = Astro.props;
+const profileUrl = `https://instagram.com/${username}`;
+---
+
+<section class="my-10">
+  <h3 class="text-3xl text-white font-bold leading-none text-center mb-3">
+    {i18n.insta.title}
+  </h3>
+  <h2 class="text-2xl text-center font-bold mb-4">{title}</h2>
+  <div style=" display:flex; justify-content: center;;">
+    <a href={profileUrl} target="_blank" rel="noopener noreferrer "
+      style="display: inline-block;" 
+            >
+      <img
+
+        src={image}
+        alt={`Visita el Instagram de ${username}`}
+        class="mx-auto rounded-lg shadow-lg hover:opacity-90 transition"
+      />
+    </a>
+  </div>
+</section>

@@ -34,14 +34,19 @@
         "insta":"ver instagram"
     },
     "team":{
-        "title":"The Flying Marlon Caceres",
-        "description":"Cada traje de Flying Cáceres lleva el sello de Limonta, nuestra diseñadora y costurera residente. Cada pieza es concebida para realzar el movimiento, reflejar la identidad del artista y aportar un brillo único a cada número. También confeccionamos vestuarios a pedido, adaptándonos a la estética y visión de espectáculos de todo el mundo."
+        "title":"Nuestos Equipos",
+        "subtitle":"The Flying Marlon Caceres",
+        "description":"Cada troupe de trapecio de Flying Cáceres es el resultado de años de dedicación, entrenamiento riguroso y pasión por el vuelo. Compuestas por artistas de nivel internacional, nuestras formaciones están diseñadas para ejecutar rutinas de alto riesgo con precisión, sincronía y una elegancia que emociona al público en cada presentación.",
+        "gallery_title":"Equipos de excelencia"
     },
     "costumes":{
         "title":"Vestuario",
         "gallery_title":"Nuestros Vestuarios",
         "description":"Cada traje de Flying Cáceres es diseñado por nuestra creadora residente, pensado para realzar el movimiento, la identidad y el brillo único de cada número. También confeccionamos a pedido, adaptándonos a la visión de espectáculos de todo el mundo.",
         "back":"volver al inicio"
+    },
+    "insta":{
+        "title":"Visita nuestro instagram"
     },
     "props":{
         "title":"Utilería y Aparatos Escénico Certificados",
