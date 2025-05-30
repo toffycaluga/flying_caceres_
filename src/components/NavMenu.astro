@@ -5,14 +5,17 @@ import Languages from "@/components/Languages.astro";
 
 const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
+const base = lang === 'es' ? '' : `/${lang}`;
+
 
 const navItems = [
-  { title: i18n.nav.home, label: "Home", url: "/" },
-  { title: i18n.nav.team, label: "Team", url: "/team" },
-  { title: i18n.nav.props, label: "Props", url: "/props" },
-  { title: i18n.nav.costumes, label: "Costumes", url: "/costumes" },
-  { title: i18n.nav.contact, label: "Contacto", url: "mailto:abraham.lillol@gmail.com" },
+  { title: i18n.nav.home, label: "Home", url: `${base}/` },
+  { title: i18n.nav.team, label: "Team", url: `${base}/team` },
+  { title: i18n.nav.props, label: "Props", url: `${base}/props` },
+  { title: i18n.nav.costumes, label: "Costumes", url: `${base}/costumes` },
+  { title: i18n.nav.contact, label: "Contacto", url: "mailto:abraham.lillol@gmail.com" }, // este se mantiene igual
 ];
+
 ---
 
 <style>
