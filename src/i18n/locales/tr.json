@@ -18,7 +18,8 @@
   "hero": {
     "name": "The Flying Marlon Caceres",
     "description": "Yükseklerde sanat, hassasiyet ve güven",
-    "fail": "Tarayıcınız video oynatmayı desteklemiyor."
+    "fail": "Tarayıcınız video oynatmayı desteklemiyor.",
+    "videos":"Gösterilerimizi İzleyin"
   },
   "founder": {
     "title": "Yönetmenimiz",
