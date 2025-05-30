@@ -1,147 +1,193 @@
 ---
-import ThemeToggle from "./ThemeToggle.astro";
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
-import Languages from "@/components/Languages.astro"
+import Languages from "@/components/Languages.astro";
 
 const lang = getLangFromUrl(Astro.url);
-
-// Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
 
 const navItems = [
-  {
-    title: i18n.nav.home,
-    label: "Home",
-    url: "/",
-  },
-  {
-    title: i18n.nav.team,
-    label: "team",
-    url: "/team",
-  },
-  {
-    title: i18n.nav.props,
-    label: "props",
-    url: "/props",
-  },
-  {
-    title: i18n.nav.costumes,
-    label: "costumes",
-    url: "/costumes",
-  },
-  {
-    title: i18n.nav.contact,
-    label: "contacto",
-    url: "mailto:abraham.lillol@gmail.com",
-  },
+  { title: i18n.nav.home, label: "Home", url: "/" },
+  { title: i18n.nav.team, label: "Team", url: "/team" },
+  { title: i18n.nav.props, label: "Props", url: "/props" },
+  { title: i18n.nav.costumes, label: "Costumes", url: "/costumes" },
+  { title: i18n.nav.contact, label: "Contacto", url: "mailto:abraham.lillol@gmail.com" },
 ];
 ---
 
-<!--Nav-->
-<nav id="header" class="fixed w-full z-30 top-0 text-white">
-  <div class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 py-2">
-    
-    <!-- Logo + Título -->
-    <div class="pl-4 flex items-center">
-      <a class="toggleColour text-white no-underline hover:no-underline font-bold text-2xl lg:text-4xl" href="#">
-        <!-- logo  -->
-         <a href="/">
-            <img id="logonav" class="size-16 " src="/logo.png" alt="logo" />
-        </a>
-      </a>
-    </div>
+<style>
+  nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 30;
+    background-color: transparent;
+    transition: background-color 0.3s, box-shadow 0.3s;
+  }
 
-    <!-- Botón hamburguesa -->
-    <div class="block lg:hidden pr-4">
-      <button id="nav-toggle" class="flex items-center p-1 text-pink-800 hover:text-gray-900 focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
-        <svg class="fill-current h-6 w-6" viewBox="0 0 20 20">
-          <title>Menu</title>
-          <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"/>
-        </svg>
-      </button>
-    </div>
+  nav.scrolled {
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
 
-    <!-- Menú de navegación -->
-    <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto hidden mt-2 lg:mt-0 bg-white lg:bg-transparent text-black p-4 lg:p-0 z-20" id="nav-content">
-      <ul class="list-reset lg:flex justify-end flex-1 items-center">
+  .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+  }
+
+  .brand img {
+    height: 60px;
+  }
+
+  #menu-toggle {
+    display: none;
+  }
+
+  .menu-icon {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    width: 30px;
+    height: 25px;
+    justify-content: space-between;
+  }
+
+  .menu-icon span {
+    height: 4px;
+    background: #718f86;
+    border-radius: 2px;
+  }
+
+  .menu {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(-10px);
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    background: white;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+  }
+
+  #menu-toggle:checked + .menu-icon + .menu {
+    max-height: 100vh;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .menu ul {
+    list-style: none;
+  }
+
+  .menu ul li {
+    border-bottom: 1px solid #ddd;
+  }
+
+  .menu ul li a {
+    display: block;
+    padding: 1rem;
+    text-decoration: none;
+    color: black;
+  }
+
+  @media (min-width: 768px) {
+    .menu-icon {
+      display: none;
+    }
+
+    .menu {
+      max-height: none;
+      opacity: 1;
+      transform: none;
+      overflow: visible;
+      display: flex !important;
+      flex-direction: row;
+      position: static;
+      background: transparent;
+    }
+
+    .menu ul {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .menu ul li {
+      border: none;
+    }
+
+    .menu ul li a {
+      padding: 0.5rem 1rem;
+      color: white;
+    }
+
+    nav.scrolled .menu ul li a {
+      color: black;
+    }
+  }
+</style>
+
+<nav id="header">
+  <div class="nav-container">
+    <a href="/" class="brand toggleColour">
+      <img id="logonav" src="/logo.png" alt="logo" />
+    </a>
+
+    <!-- Hamburguesa -->
+    <input type="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <!-- Menú -->
+    <div class="menu" id="nav-content">
+      <ul>
         {
           navItems.map((link) => (
-            <li class="mr-3">
+            <li>
               <a
-                class="inline-block text-white nav-link no-underline hover:text-yellow-200 hover:text-underline py-2 px-4"
+                class="nav-link"
                 aria-label={link.label}
                 href={link.url}
               >
                 {link.title}
-              </a>
+              </a>  
             </li>
           ))
         }
       </ul>
-
-      <!-- Componente Languages -->
-      <div class="mx-2 my-2 lg:my-0">
-        <Languages />
-      </div>
-
+      <Languages />
     </div>
   </div>
-  <hr class="border-b border-gray-100 opacity-25 my-0 py-0" />
 </nav>
 
-    <script type="module">
-      var scrollpos = window.scrollY;
-      var header = document.getElementById("header");
-      var navcontent = document.getElementById("nav-content");
-      var navaction = document.getElementById("navAction");
-      var brandname = document.getElementById("brandname");
-      var toToggle = document.querySelectorAll(".toggleColour");
-      const logo = document.querySelector("#logonav");
-      const navLink = document.querySelectorAll(".nav-link");
-      document.addEventListener("scroll", function () {
-        /*Apply classes for slide in bar*/
-        scrollpos = window.scrollY;
-        if (scrollpos > 10) {
-          header.classList.add("bg-white");
-          navaction.classList.remove("bg-white");
-          navaction.classList.add("gradient");
-          navaction.classList.remove("text-gray-800");
-          logo.src = "/logo_b.png";
-          navLink.forEach((link) => {
-            link.classList.add("text-black");
-            link.classList.remove("text-white");
-          });
+<script type="module" is:inline>
+  const updateNavOnScroll = () => {
+    const scrollpos = window.scrollY;
+    const header = document.getElementById("header");
+    const logo = document.querySelector("#logonav");
 
-          //Use to switch toggleColour colours
-          for (var i = 0; i < toToggle.length; i++) {
-            toToggle[i].classList.add("text-gray-800");
-            toToggle[i].classList.remove("text-white");
-          }
-          header.classList.add("shadow");
-          navcontent.classList.remove("bg-gray-100");
-          navcontent.classList.add("bg-white");
-        } else {
-          header.classList.remove("bg-white");
-          navaction.classList.remove("gradient");
-          navaction.classList.add("bg-white");
-          navaction.classList.remove("text-white");
-          navaction.classList.add("text-gray-800");
-          logo.src = "/logo.png";
-          navLink.forEach((link) => {
-            link.classList.remove("text-black");
-            link.classList.add("text-white");
-          });
+    if (!header) return;
 
-          //Use to switch toggleColour colours
-          for (var i = 0; i < toToggle.length; i++) {
-            toToggle[i].classList.add("text-white");
-            toToggle[i].classList.remove("text-gray-800");
-          }
+    if (scrollpos > 10) {
+      header.classList.add("scrolled");
+      if (logo) logo.src = "/logo_b.png";
+    } else {
+      header.classList.remove("scrolled");
+      if (logo) logo.src = "/logo.png";
+    }
+  };
 
-          header.classList.remove("shadow");
-          navcontent.classList.remove("bg-white");
-          navcontent.classList.add("bg-gray-100");
-        }
-      });
-    </script>
+  document.addEventListener("astro:page-load", () => {
+    window.addEventListener("scroll", updateNavOnScroll);
+    updateNavOnScroll(); // Ejecutar al cargar
+  });
+</script>
