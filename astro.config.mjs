@@ -4,6 +4,7 @@ import robotsTxt from "astro-robots-txt";
 import astroI18next from "astro-i18next";
 import vercel from '@astrojs/vercel'; // <- asegúrate de que esté '/server'
 import react from "@astrojs/react";
+import path from 'path';
 
 export default defineConfig({
   output: "static",
@@ -30,6 +31,11 @@ export default defineConfig({
   vite: {
     define: {
       'import.meta.env.GOOGLE_DRIVE_API_KEY': JSON.stringify(process.env.GOOGLE_DRIVE_API_KEY),
+    },
+    resolve: {
+      alias: {
+        '@': path.resolve('./src'),
+      },
     },
   },
 });

@@ -17,22 +17,17 @@ const otherLocales = Object.values(LANGUAGES).filter(
 );
 ---
 
-<button
-  id="navAction"
-  class="group relative mx-auto lg:mx-0 mt-4 lg:mt-0 rounded-full bg-white text-gray-800 font-semibold px-6 py-3 shadow-lg ring-1 ring-gray-300 transition-transform duration-300 hover:scale-105 focus:outline-none"
-  aria-haspopup="true"
-  aria-expanded="false"
->
-  <!-- Contenido principal -->
-  <div class="inline-flex items-center justify-center gap-2 text-sm">
+<details class="relative mx-auto lg:mx-0 mt-4 lg:mt-0 z-50">
+  <summary
+    class="flex items-center justify-center gap-2 text-sm cursor-pointer list-none rounded-full bg-white text-gray-800 font-semibold px-6 py-3 shadow-lg ring-1 ring-gray-300 transition-transform duration-300 hover:scale-105"
+  >
     <currentLocale.flag />
     <span>{currentLocale.name}</span>
     <ChevronIcon />
-  </div>
+  </summary>
 
-  <!-- Dropdown -->
   <ul
-    class="absolute left-0 top-full mt-2 hidden w-full min-w-max rounded-md bg-white shadow-lg ring-1 ring-black/10 group-hover:block"
+    class="absolute left-0 top-full mt-2 w-full min-w-max rounded-md bg-white shadow-lg ring-1 ring-black/10 z-50"
   >
     {otherLocales.map((locale) => (
       <li key={locale.code}>
@@ -46,4 +41,5 @@ const otherLocales = Object.values(LANGUAGES).filter(
       </li>
     ))}
   </ul>
-</button>
+</details>
+
