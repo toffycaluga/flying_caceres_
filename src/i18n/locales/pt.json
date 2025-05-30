@@ -82,5 +82,6 @@
   "notFound": {
     "message": "Ops... não conseguimos encontrar esta página.",
     "backHome": "Voltar para a página inicial"
-  }
+  },
+  "showMore":"ver mais"
 }

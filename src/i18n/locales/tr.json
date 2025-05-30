@@ -82,5 +82,6 @@
   "notFound": {
     "message": "Hoppala... bu sayfayı bulamadık.",
     "backHome": "Ana sayfaya dön"
-  }
+  },
+  "showMore":"daha fazla göster"
 }

@@ -82,5 +82,6 @@
   "notFound": {
     "message": "Vaja... no hem pogut trobar aquesta pàgina.",
     "backHome": "Torna a l'inici"
-  }
+  },
+    "showMore":"veure més"
 }

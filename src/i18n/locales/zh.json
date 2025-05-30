@@ -82,5 +82,6 @@
   "notFound": {
     "message": "哎呀……我们无法找到此页面。",
     "backHome": "返回首页"
-  }
+  },
+  "showMore":"查看更多"
 }
