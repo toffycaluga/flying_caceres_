@@ -74,5 +74,8 @@
     "social": {
       "title": "I Nostri Social"
     }
+  },
+  "gallery": {
+    "loading": "Caricamento della galleria..."
   }
 }

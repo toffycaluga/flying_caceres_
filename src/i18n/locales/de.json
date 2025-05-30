@@ -74,5 +74,8 @@
     "social": {
       "title": "Unsere Netzwerke"
     }
+  },
+  "gallery": {
+    "loading": "Galerie wird geladen..."
   }
 }

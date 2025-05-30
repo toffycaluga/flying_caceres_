@@ -74,5 +74,8 @@
     "social": {
       "title": "Nossas Redes"
     }
+  },
+  "gallery": {
+    "loading": "Carregando a galeria..."
   }
 }

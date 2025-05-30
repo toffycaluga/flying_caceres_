@@ -3,60 +3,60 @@
         "title": "The Flying Marlon Caceres",
         "description": "Próximamente"
     },
-    "nav":{
-        "home":"inicio",
-        "team":"Equipo",
-        "props":"Utileria",
-        "costumes":"Vestuario",
-        "contact":"Contacto"
+    "nav": {
+        "home": "inicio",
+        "team": "Equipo",
+        "props": "Utileria",
+        "costumes": "Vestuario",
+        "contact": "Contacto"
     },
     "site": {
         "title": "The Flying Marlon Caceres",
         "description": "Arte , precisión y confianza en las alturas",
         "name": "The Flying Marlon Caceres"
     },
-    "hero":{
-        "name":"The Flying Marlon Caceres",
-        "description":"Arte , precisión y confianza en las alturas",
-        "fail":"Tu navegador no soporta video."
+    "hero": {
+        "name": "The Flying Marlon Caceres",
+        "description": "Arte , precisión y confianza en las alturas",
+        "fail": "Tu navegador no soporta video."
     },
-    "founder":{
-        "title":"Nuestro Director",
-        "name":"Marlon Joel Caceres",
-        "description":"Con solo 28 años , es el corazón creativo de la troupe. Director y trapecista, su visión lleva el arte del rapecio a nuevas alturas, combinando innovación visual y audacia artística.",
-        "more":"mas sobre el",
+    "founder": {
+        "title": "Nuestro Director",
+        "name": "Marlon Joel Caceres",
+        "description": "Con solo 28 años , es el corazón creativo de la troupe. Director y trapecista, su visión lleva el arte del rapecio a nuevas alturas, combinando innovación visual y audacia artística.",
+        "more": "mas sobre el",
         "logros": [
-                "Director y fundador del equipo y props 'The Flying Marlon Caceres'",
-                "🌍 Ha actuado en más de 25 países",
-                "🏆 ..."
-                ],
-        "phrase":"“Volar no es un acto, es un arte que desafía el miedo.”",
-        "insta":"ver instagram"
+            "Director y fundador del equipo y props 'The Flying Marlon Caceres'",
+            "🌍 Ha actuado en más de 25 países",
+            "🏆 ..."
+        ],
+        "phrase": "“Volar no es un acto, es un arte que desafía el miedo.”",
+        "insta": "ver instagram"
     },
-    "team":{
-        "title":"Nuestos Equipos",
-        "subtitle":"The Flying Marlon Caceres",
-        "description":"Cada troupe de trapecio de Flying Cáceres es el resultado de años de dedicación, entrenamiento riguroso y pasión por el vuelo. Compuestas por artistas de nivel internacional, nuestras formaciones están diseñadas para ejecutar rutinas de alto riesgo con precisión, sincronía y una elegancia que emociona al público en cada presentación.",
-        "gallery_title":"Equipos de excelencia"
+    "team": {
+        "title": "Nuestos Equipos",
+        "subtitle": "The Flying Marlon Caceres",
+        "description": "Cada troupe de trapecio de Flying Cáceres es el resultado de años de dedicación, entrenamiento riguroso y pasión por el vuelo. Compuestas por artistas de nivel internacional, nuestras formaciones están diseñadas para ejecutar rutinas de alto riesgo con precisión, sincronía y una elegancia que emociona al público en cada presentación.",
+        "gallery_title": "Equipos de excelencia"
     },
-    "costumes":{
-        "title":"Vestuario",
-        "gallery_title":"Nuestros Vestuarios",
-        "description":"Cada traje de Flying Cáceres es diseñado por nuestra creadora residente, pensado para realzar el movimiento, la identidad y el brillo único de cada número. También confeccionamos a pedido, adaptándonos a la visión de espectáculos de todo el mundo.",
-        "back":"volver al inicio"
+    "costumes": {
+        "title": "Vestuario",
+        "gallery_title": "Nuestros Vestuarios",
+        "description": "Cada traje de Flying Cáceres es diseñado por nuestra creadora residente, pensado para realzar el movimiento, la identidad y el brillo único de cada número. También confeccionamos a pedido, adaptándonos a la visión de espectáculos de todo el mundo.",
+        "back": "volver al inicio"
     },
-    "insta":{
-        "title":"Visita nuestro instagram"
+    "insta": {
+        "title": "Visita nuestro instagram"
     },
-    "props":{
-        "title":"Utilería y Aparatos Escénico Certificados",
-        "description":"Cada sistema de aparato y pieza de utilería de Flying Cáceres es diseñado y fabricado por nuestro equipo, bajo la dirección técnica de Marlon Cáceres. Nos comprometemos con los más altos estándares de calidad y seguridad, cumpliendo con certificaciones internacionales. Desde estructuras de suspensión hasta elementos escénicos, todo está pensado para responder a las exigencias del espectáculo contemporáneo, combinando precisión técnica y una estética cuidada",
-        "gallery_title":"Detrás del Vuelo: Nuestra Utilería"
+    "props": {
+        "title": "Utilería y Aparatos Escénico Certificados",
+        "description": "Cada sistema de aparato y pieza de utilería de Flying Cáceres es diseñado y fabricado por nuestro equipo, bajo la dirección técnica de Marlon Cáceres. Nos comprometemos con los más altos estándares de calidad y seguridad, cumpliendo con certificaciones internacionales. Desde estructuras de suspensión hasta elementos escénicos, todo está pensado para responder a las exigencias del espectáculo contemporáneo, combinando precisión técnica y una estética cuidada",
+        "gallery_title": "Detrás del Vuelo: Nuestra Utilería"
     },
-    "cta":{
-        "title":"Contactanos",
-        "description":"Necesitas trapecitas de alto nivel , contacta ahora ",
-        "btn":"Contactar"
+    "cta": {
+        "title": "Contactanos",
+        "description": "Necesitas trapecitas de alto nivel , contacta ahora ",
+        "btn": "Contactar"
     },
     "footer": {
         "dev": "Desarrollado por:",
@@ -65,14 +65,17 @@
         "title": "© 2025 Flying Cáceres",
         "law": "®Todos los derechos reservados",
         "mail": "#",
-        "contact":{
-            "title":"Contacto",
-            "phone":4915216880781,
-            "mail":"marlonceresgonzalez@gmail.com",
-            "wsp":"Whatsapp"
+        "contact": {
+            "title": "Contacto",
+            "phone": 4915216880781,
+            "mail": "marlonceresgonzalez@gmail.com",
+            "wsp": "Whatsapp"
         },
-        "social":{
-            "title":"Nuestras Redes"
+        "social": {
+            "title": "Nuestras Redes"
         }
+    },
+    "gallery": {
+        "loading": "Cargando galeria..."
     }
 }

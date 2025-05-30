@@ -74,5 +74,8 @@
     "social": {
       "title": "Sosyal Medya Hesaplarımız"
     }
+  },
+  "gallery": {
+    "loading": "Galeri yükleniyor..."
   }
 }

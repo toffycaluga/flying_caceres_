@@ -74,5 +74,8 @@
     "social": {
       "title": "Les Nostres Xarxes"
     }
+  },
+  "gallery": {
+    "loading": "Carregant la galeria..."
   }
 }
