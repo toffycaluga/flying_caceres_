@@ -1,0 +1,28 @@
+---
+// src/layouts/Layout404.astro
+const { lang, title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <title>{title}</title>
+    <style>
+      .gradient-color {
+        background: linear-gradient(
+          90deg,
+          rgba(0, 0, 0, 0.9) 0%,
+          rgba(0, 100, 70, 0.6) 50%,
+          rgba(212, 175, 55, 0.3) 100%
+        );
+      }
+    </style>
+  </head>
+  <body class="text-white gradient-color font-sans">
+    <slot />
+  </body>
+</html>

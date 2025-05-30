@@ -18,7 +18,8 @@
   "hero": {
     "name": "The Flying Marlon Caceres",
     "description": "Kunst, Präzision und Vertrauen in der Höhe",
-    "fail": "Dein Browser unterstützt keine Videos."
+    "fail": "Dein Browser unterstützt keine Videos.",
+    "videos":"Sieh dir unsere Auftritte an"
   },
   "founder": {
     "title": "Unser Direktor",
@@ -77,5 +78,10 @@
   },
   "gallery": {
     "loading": "Galerie wird geladen..."
-  }
+  },
+  "notFound": {
+    "message": "Ups... wir konnten diese Seite nicht finden.",
+    "backHome": "Zur Startseite zurückkehren"
+  },
+    "showMore":"mehr anzeigen"
 }

@@ -18,7 +18,8 @@
   "hero": {
     "name": "The Flying Marlon Caceres",
     "description": "Art, precisió i confiança a les altures",
-    "fail": "El teu navegador no admet vídeo."
+    "fail": "El teu navegador no admet vídeo.",
+    "videos":"Mira les Nostres Actuacions"
   },
   "founder": {
     "title": "El Nostre Director",
@@ -77,5 +78,10 @@
   },
   "gallery": {
     "loading": "Carregant la galeria..."
-  }
+  },
+  "notFound": {
+    "message": "Vaja... no hem pogut trobar aquesta pàgina.",
+    "backHome": "Torna a l'inici"
+  },
+    "showMore":"veure més"
 }

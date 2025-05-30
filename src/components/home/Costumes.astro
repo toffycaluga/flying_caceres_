@@ -4,15 +4,23 @@ import { getI18N } from "@/i18n/index.ts";
 
 const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
+
+const base = lang === "es" ? "" : `/${lang}`;
 ---
 
-<section  class="bg-white py-8">
-  <div id="costumes-section" class="container max-w-5xl mx-auto m-8 animate-fade-right ">
-    <h1 class="w-full inline-block bg-[linear-gradient(90deg,rgba(0,0,0,0.8)_0%,rgba(0,100,70,0.6)_50%,rgba(212,175,55,0.4)_100%)] bg-clip-text text-transparent text-5xl font-bold text-center leading-tight my-2 ext-outline-black">
+<section class="bg-white py-8">
+  <div
+    id="costumes-section"
+    class="container max-w-5xl mx-auto m-8 animate-fade-right"
+  >
+    <h1
+      class="w-full inline-block bg-[linear-gradient(90deg,rgba(0,0,0,0.8)_0%,rgba(0,100,70,0.6)_50%,rgba(212,175,55,0.4)_100%)] bg-clip-text text-transparent text-5xl font-bold text-center leading-tight my-2 ext-outline-black"
+    >
       {i18n.costumes.title}
     </h1>
     <div class="w-full mb-4">
-      <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+      <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t">
+      </div>
     </div>
     <div class="flex flex-wrap">
       <div class="w-5/6 sm:w-1/2 p-6">
@@ -30,10 +38,19 @@ const i18n = getI18N({ currentLocale: lang });
       <div class="w-full h-200 sm:w-1/2 p-6">
         <div
           id="costume-img"
-          class="w-full aspect-square bg-cover bg-center rounded shadow-lg "
+          class="w-full aspect-square bg-cover bg-center rounded shadow-lg"
           style="background-image: url('/images/costumes.jpg'); background-size: 100%; background-position: 40% 10%;"
-        ></div>
+        >
+        </div>
       </div>
     </div>
   </div>
-
+  <div class="flex justify-center">
+    <a
+      href={`/${base}/team`}
+      class="hover:underline bg-[#537D71] text-gray-100 font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out"
+    >
+      {i18n.showMore}
+    </a>
+  </div>
+</section>

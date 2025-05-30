@@ -5,8 +5,8 @@ import Languages from "@/components/Languages.astro";
 
 const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
-const base = lang === "es" ? "" : `/${lang}`;
 
+const base = lang === "es" ? "" : `/${lang}`;
 const navItems = [
   { title: i18n.nav.home, label: "Home", url: `${base}/` },
   { title: i18n.nav.team, label: "Team", url: `${base}/team` },
@@ -15,7 +15,7 @@ const navItems = [
   {
     title: i18n.nav.contact,
     label: "Contacto",
-    url: "mailto:abraham.lillol@gmail.com",
+    url: "mailto:marlonceresgonzalez@gmail.com",
   }, // este se mantiene igual
 ];
 ---

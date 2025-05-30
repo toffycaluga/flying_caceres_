@@ -1,0 +1,47 @@
+---
+import VideoLayout from "@/layouts/VideoLayout.astro";
+import InstaEmbed from "@/components/instagram/InstaEmbed.astro";
+// import InstaFeed from "@/components/InstaFeed.astro";
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+const lang = getLangFromUrl(Astro.url);
+
+// Obteniendo el objeto i18n basado en el idioma actual
+const i18n = getI18N({ currentLocale: lang });
+
+import { getVideosFromS3 } from "@/utils/getVideosFromS3";
+import { getPosterForVideo } from "@/utils/getVideoPostersFromS3";
+import VideoPlayer from "@/components/VideoPlayer.astro";
+
+const folder = "videos"; // o el nombre correcto si cambia
+const videos = await getVideosFromS3(folder);
+---
+
+<VideoLayout title="Videos">
+    <section class="bg-white text center py-8">
+        {
+            videos.length === 0 ? (
+                <p class="text-white text-center">No se encontraron videos.</p>
+            ) : (
+                videos.map((videoUrl) => {
+                    const title = decodeURIComponent(
+                        videoUrl
+                            .split("/")
+                            .pop()
+                            ?.replace(/\.(mp4|mov|webm)$/i, "") ??
+                            "Video sin título",
+                    );
+                    const poster = getPosterForVideo(videoUrl);
+
+                    return (
+                        <VideoPlayer
+                            title={title}
+                            src={videoUrl}
+                            poster={poster}
+                        />
+                    );
+                })
+            )
+        }
+    </div>
+</VideoLayout>
