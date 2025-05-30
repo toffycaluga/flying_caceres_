@@ -1,0 +1,58 @@
+---
+// src/components/VideoPlayer.astro
+const { src, poster, title } = Astro.props;
+---
+
+<style>
+  .gradient-frame {
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.85) 0%,
+      rgba(0, 100, 70, 0.6) 50%,
+      rgba(212, 175, 55, 0.4) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+  }
+
+  .line-effect::before,
+  .line-effect::after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #d4af37aa, transparent);
+    width: 80%;
+    left: 10%;
+    z-index: 10;
+  }
+
+  .line-effect::before {
+    top: 10px;
+  }
+
+  .line-effect::after {
+    bottom: 10px;
+  }
+</style>
+
+<div class="mx-auto my-20 px-4 max-w-5xl">
+  <div class="gradient-frame rounded-3xl p-[2px] shadow-xl shadow-yellow-100/10 hover:shadow-yellow-400/20 transition duration-300 line-effect">
+    <div class="bg-black rounded-[inherit] overflow-hidden relative">
+      <div class="relative pb-[56.25%] h-0">
+        <video
+          class="absolute top-0 left-0 w-full h-full object-cover"
+          controls
+          preload="metadata"
+          poster={poster}
+          playsinline
+        >
+          <source src={src} type="video/mp4" />
+          Tu navegador no soporta este video.
+        </video>
+      </div>
+      <div class="p-4 text-center border-t border-white/10 bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900">
+        <h2 class="text-xl font-semibold text-white tracking-wide">{title}</h2>
+      </div>
+    </div>
+  </div>
+</div>
