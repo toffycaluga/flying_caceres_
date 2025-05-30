@@ -4,7 +4,7 @@ import "photoswipe/style.css";
 const { folder, gallery_title } = Astro.props;
 
 import { getImagesFromS3 } from "@/utils/getImagesFromS3";
-import InitPhotoSwipe from "@/scripts/initPhotoSwipe.jsx"; // ✅ Importas tu componente React
+import InitPhotoSwipe from "@/scripts/InitPhotoSwipe.jsx"; // ✅ Importas tu componente React
 import "photoswipe/style.css";
 
 const images = (await getImagesFromS3(folder)).map((url) => ({ url }));
