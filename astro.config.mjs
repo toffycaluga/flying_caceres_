@@ -31,5 +31,10 @@ export default defineConfig({
     define: {
       'import.meta.env.GOOGLE_DRIVE_API_KEY': JSON.stringify(process.env.GOOGLE_DRIVE_API_KEY),
     },
+    resolve: {
+      alias: {
+        '@': path.resolve('./src'),
+      },
+    },
   },
 });
