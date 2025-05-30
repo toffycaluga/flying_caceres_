@@ -5,17 +5,19 @@ import Languages from "@/components/Languages.astro";
 
 const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
-const base = lang === 'es' ? '' : `/${lang}`;
-
+const base = lang === "es" ? "" : `/${lang}`;
 
 const navItems = [
   { title: i18n.nav.home, label: "Home", url: `${base}/` },
   { title: i18n.nav.team, label: "Team", url: `${base}/team` },
   { title: i18n.nav.props, label: "Props", url: `${base}/props` },
   { title: i18n.nav.costumes, label: "Costumes", url: `${base}/costumes` },
-  { title: i18n.nav.contact, label: "Contacto", url: "mailto:abraham.lillol@gmail.com" }, // este se mantiene igual
+  {
+    title: i18n.nav.contact,
+    label: "Contacto",
+    url: "mailto:abraham.lillol@gmail.com",
+  }, // este se mantiene igual
 ];
-
 ---
 
 <style>
@@ -25,7 +27,9 @@ const navItems = [
     width: 100%;
     z-index: 30;
     background-color: transparent;
-    transition: background-color 0.3s, box-shadow 0.3s;
+    transition:
+      background-color 0.3s,
+      box-shadow 0.3s;
   }
 
   nav.scrolled {
@@ -62,11 +66,10 @@ const navItems = [
     background: #718f86;
     border-radius: 2px;
   }
-
   .menu {
     max-height: 0;
     opacity: 0;
-    overflow: hidden;
+    overflow-y: hidden;
     transform: translateY(-10px);
     transition: all 0.4s ease;
     display: flex;
@@ -77,12 +80,14 @@ const navItems = [
     top: 100%;
     right: 0;
     width: 100%;
+    z-index: 40; /* más alto para que el dropdown esté sobre otros */
   }
 
   #menu-toggle:checked + .menu-icon + .menu {
     max-height: 100vh;
     opacity: 1;
     transform: translateY(0);
+    overflow-y: visible; /* <--- esto es clave */
   }
 
   .menu ul {
@@ -156,13 +161,9 @@ const navItems = [
         {
           navItems.map((link) => (
             <li>
-              <a
-                class="nav-link"
-                aria-label={link.label}
-                href={link.url}
-              >
+              <a class="nav-link" aria-label={link.label} href={link.url}>
                 {link.title}
-              </a>  
+              </a>
             </li>
           ))
         }
