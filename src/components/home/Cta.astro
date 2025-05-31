@@ -6,6 +6,11 @@ const lang = getLangFromUrl(Astro.url);
 
 // Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
+const buttonData={
+  title: i18n.cta.btn,
+    label: "Contacto",
+    url: "mailto:marlonceresgonzalez@gmail.com"
+}
 ---
 <svg
       class="wave-top"
@@ -55,6 +60,9 @@ const i18n = getI18N({ currentLocale: lang });
       {i18n.cta.description}
     </h3>
     <button class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
-      {i18n.cta.btn}
+      
+       <a class="nav-link" aria-label={buttonData.label} href={buttonData.url}>
+                {buttonData.title}
+              </a>
     </button>
   </section>

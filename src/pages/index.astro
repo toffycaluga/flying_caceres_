@@ -12,6 +12,7 @@ import Costumes from "@/components/home/Costumes.astro";
 import CambioInferior from "@/components/CambioInferior.astro";
 import CambioSuperion from "@/components/CambioSuperion.astro";
 import ScrollAnimations from "@/components/ScrollAnimations.astro";
+import Loader from "@/components/Loader.astro";
 
 const lang = getLangFromUrl(Astro.url);
 
@@ -20,6 +21,7 @@ const i18n = getI18N({ currentLocale: lang });
 ---
 
 <Layout >
+      <Loader />
   <Hero/>
   <CambioInferior/>
   <main >

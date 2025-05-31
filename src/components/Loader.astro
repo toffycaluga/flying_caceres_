@@ -1,0 +1,38 @@
+---
+const { loadingText = "Cargando..." } = Astro.props;
+---
+
+<style>
+    @keyframes swing {
+        0% {
+            transform: rotate(0deg);
+        }
+        25% {
+            transform: rotate(10deg);
+        }
+        50% {
+            transform: rotate(0deg);
+        }
+        75% {
+            transform: rotate(-10deg);
+        }
+        100% {
+            transform: rotate(0deg);
+        }
+    }
+
+    .swing {
+        animation: swing 1.5s infinite ease-in-out;
+        transform-origin: top center;
+    }
+</style>
+
+<div
+    id="global-loader"
+    class="fixed inset-0 bg-black z-50 flex flex-col justify-center items-center opacity-100 transition-opacity duration-500"
+>
+    <div class="w-1 h-24 bg-white swing"></div>
+    <div class="text-white text-4xl mt-2 swing">🤸‍♂️</div>
+    <span class="text-white text-lg mt-6 animate-pulse">{loadingText}</span>
+</div>
+

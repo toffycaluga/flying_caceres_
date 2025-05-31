@@ -1,19 +1,42 @@
 import { useState, useEffect } from "react";
 
-
 export default function GalleryWithLoader({ images, loadingText }) {
     const [loadedCount, setLoadedCount] = useState(0);
+    const [showLoader, setShowLoader] = useState(true);
 
+    // Contador de carga
     const handleImageEvent = () => {
         setLoadedCount((prev) => prev + 1);
     };
 
-    const allLoaded = images.length > 0 && loadedCount >= images.length;
+    // Forzar onLoad en imágenes cacheadas
+    useEffect(() => {
+        images.forEach((img) => {
+            const tempImg = new Image();
+            tempImg.src = img.url;
+            if (tempImg.complete) {
+                handleImageEvent();
+            } else {
+                tempImg.onload = handleImageEvent;
+                tempImg.onerror = handleImageEvent;
+            }
+        });
+    }, [images]);
+
+    // Oculta el loader una vez cargadas todas las imágenes
+    useEffect(() => {
+        if (images.length > 0 && loadedCount >= images.length) {
+            const timeout = setTimeout(() => {
+                setShowLoader(false);
+            }, 300); // Espera un poco para suavizar la transición
+            return () => clearTimeout(timeout);
+        }
+    }, [loadedCount, images.length]);
 
     return (
         <div className="relative">
-            {!allLoaded && (
-                <div className="absolute inset-0 flex justify-center items-center bg-black/80 z-10">
+            {showLoader && (
+                <div className="absolute inset-0 flex justify-center items-center bg-black/80 z-10 transition-opacity duration-500">
                     <span className="text-white text-xl animate-pulse">{loadingText}...</span>
                 </div>
             )}
@@ -30,9 +53,8 @@ export default function GalleryWithLoader({ images, loadingText }) {
                         <img
                             src={img.url}
                             alt=""
-                            onLoad={handleImageEvent}
-                            onError={handleImageEvent}
                             className="w-full aspect-[8/7] object-cover rounded shadow hover:opacity-80 transition"
+                            loading="lazy"
                         />
                     </a>
                 ))}
