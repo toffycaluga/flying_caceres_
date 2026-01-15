@@ -3,26 +3,32 @@ import CambioInferior from "@/components/CambioInferior.astro";
 import Layout from "./Layout.astro";
 import CustomGallery from "@/components/gallery/CustomGallery.astro";
 import InstaFeed from "@/components/InstaFeed.astro";
-
-const { title, galery, gallery_title , instaData} = Astro.props;
+import InstaProfilePreview from "@/components/InstaProfilePreview.astro";
+const { title, galery, gallery_title, instaData } = Astro.props;
 ---
 
 <Layout title={title}>
-    <div class="flex w-full py-20 justify-center">
-        <h2 class="font-bold text-4xl py-20">
-            {title}
-        </h2>
-    </div>
-    <CambioInferior />
-    <slot />
-    <div class="w-full">
-
-        <InstaFeed
+  <div class="flex w-full py-20 justify-center">
+    <h2 class="font-bold text-4xl py-20">
+      {title}
+    </h2>
+  </div>
+  <CambioInferior />
+  <slot />
+  <div class="w-full p-4">
+    <!-- <InstaFeed
         title={instaData.title}
         username={instaData.username}
         image={instaData.image}
-        />
-        <CustomGallery folder={galery} gallery_title={gallery_title} />
-    </div>
-    <br />
+        /> -->
+    <InstaProfilePreview
+      username="theflyingcacereschile_"
+      image="/images/instagram-previews/team.png"
+      title="Instagram Oficial"
+      subtitle="Shows · Giras · Entrenamientos"
+    />
+
+    <CustomGallery folder={galery} gallery_title={gallery_title} />
+  </div>
+  <br />
 </Layout>

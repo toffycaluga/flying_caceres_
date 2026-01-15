@@ -1,0 +1,24 @@
+---
+const {
+  url,
+  caption = true,
+  maxWidth = 540
+} = Astro.props;
+---
+
+<div class="instagram-embed flex justify-center">
+  <blockquote
+    class="instagram-media"
+    data-instgrm-permalink={url}
+    data-instgrm-version="14"
+    style={`max-width:${maxWidth}px; width:100%;`}
+  >
+    {caption && (
+      <a href={url} target="_blank" rel="noopener noreferrer">
+        Ver post en Instagram
+      </a>
+    )}
+  </blockquote>
+</div>
+
+<script is:inline async src="https://www.instagram.com/embed.js"></script>
