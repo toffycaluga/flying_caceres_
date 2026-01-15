@@ -22,10 +22,7 @@ const { title, galery, gallery_title, instaData } = Astro.props;
         image={instaData.image}
         /> -->
     <InstaProfilePreview
-      username="theflyingcacereschile_"
-      image="/images/instagram-previews/team.png"
-      title="Instagram Oficial"
-      subtitle="Shows · Giras · Entrenamientos"
+      instaData={instaData}
     />
 
     <CustomGallery folder={galery} gallery_title={gallery_title} />
