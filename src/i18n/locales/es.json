@@ -19,20 +19,21 @@
         "name": "The Flying Marlon Caceres",
         "description": "Arte , precisión y confianza en las alturas",
         "fail": "Tu navegador no soporta video.",
-        "videos":"Ver Nuestros Actos"
+        "videos": "Ver Nuestros Actos"
     },
     "founder": {
         "title": "Nuestro Director",
-        "name": "Marlon Joel Caceres",
-        "description": "Con solo 28 años , es el corazón creativo de la troupe. Director y trapecista, su visión lleva el arte del rapecio a nuevas alturas, combinando innovación visual y audacia artística.",
-        "more": "mas sobre el",
+        "name": "Marlon Cáceres González",
+        "description": "Trapecista volador, productor y director artístico chileno reconocido internacionalmente por el desarrollo de actos de trapecio volante de alto nivel en escenarios de todo el mundo.",
+        "more": "Más sobre él",
         "logros": [
-            "Director y fundador del equipo y props 'The Flying Marlon Caceres'",
-            "🌍 Ha actuado en más de 25 países",
-            "🏆 ..."
+            "Director y fundador de Marlon Crew",
+            "🌍 Producciones en Europa, América y otros mercados internacionales",
+            "🎪 Desarrollo de actos de trapecio volante de alto nivel"
         ],
         "phrase": "“Volar no es un acto, es un arte que desafía el miedo.”",
-        "insta": "ver instagram"
+        "insta": "Ver Instagram",
+        "bio": "Marlon Cáceres González es un trapecista volador, productor y director artístico chileno reconocido internacionalmente por su trabajo en el desarrollo y producción de actos de trapecio volante de alto nivel alrededor del mundo. Como líder y fundador de Marlon Crew, ha llevado su visión artística a escenarios, circos y producciones internacionales en Europa, América y otros mercados globales.\n\nDesde muy joven, Marlon se formó en el arte del circo, especializándose en el trapecio volante, disciplina que combina precisión técnica, coordinación extrema y confianza absoluta entre artistas. Con los años, evolucionó no solo como intérprete, sino también como creador y productor, desarrollando actos completos que integran innovación técnica, seguridad estructural y una estética moderna del circo contemporáneo.\n\nSu trabajo destaca por la creación de equipos internacionales de alto rendimiento, reuniendo artistas de distintas nacionalidades y formando compañías capaces de adaptarse tanto a grandes circos tradicionales como a producciones teatrales y espectáculos modernos.\n\nAdemás de su labor artística, Marlon participa activamente en el diseño técnico y la ingeniería escénica de sus aparatos, supervisando estructuras, sistemas de rigging y configuraciones de seguridad.\n\nHoy continúa expandiendo su marca artística combinando tradición circense con una visión contemporánea."
     },
     "team": {
         "title": "Nuestos Equipos",
@@ -83,5 +84,5 @@
         "message": "Oops... no pudimos encontrar esta página.",
         "backHome": "Volver al inicio"
     },
-    "showMore":"ver más"
+    "showMore": "ver más"
 }

@@ -6,75 +6,123 @@ const lang = getLangFromUrl(Astro.url);
 // Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
 ---
-<section class="bg-white  text center py-8">
-    <div class="container max-w-5xl mx-auto ani-left m-8 ">
-      <h1 class="inline-block bg-[linear-gradient(90deg,rgba(0,0,0,0.8)_0%,rgba(0,100,70,0.6)_50%,rgba(212,175,55,0.4)_100%)] bg-clip-text text-transparent text-5xl font-bold text-center leading-tight my-2 ext-outline-black"
-      >
-      
-      <!-- <h1 class="w-full my-2 text-5xl font-bold leading-tight text-center "> -->
-        {i18n.founder.title}
-      </h1>
-      <div class="w-full mb-4">
-        <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+
+<section class="bg-white text-center py-8">
+  <div class="container max-w-5xl mx-auto ani-left m-8">
+    <h1
+      class="inline-block bg-[linear-gradient(90deg,rgba(0,0,0,0.8)_0%,rgba(0,100,70,0.6)_50%,rgba(212,175,55,0.4)_100%)] bg-clip-text text-transparent text-5xl font-bold text-center leading-tight my-2 ext-outline-black"
+    >
+      {i18n.founder.title}
+    </h1>
+
+    <div class="w-full mb-4">
+      <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+    </div>
+
+    <div class="flex flex-wrap">
+      <div class="w-5/6 sm:w-1/2 p-6">
+        <h3 class="text-3xl text-gray-800 font-bold leading-none mb-3">
+          {i18n.founder.name}
+        </h3>
+
+        <p class="text-gray-600 mb-8">
+          {i18n.founder.description}
+          <br /><br />
+
+          <i class="text-pink-500">{i18n.founder.phrase}</i>
+        </p>
+
+        <button
+          onclick="openFounderModal()"
+          class="mt-4 bg-emerald-600 text-white px-5 py-2 rounded-full hover:bg-emerald-700 transition"
+        >
+          {i18n.founder.more}
+        </button>
       </div>
-      <div class="flex flex-wrap">
-        <div class="w-5/6 sm:w-1/2 p-6">
-          <h3 class="text-3xl text-gray-800 font-bold leading-none mb-3">
-            {i18n.founder.name}
-          </h3>
-          <p class="text-gray-600 mb-8">
-            {i18n.founder.description}
-            <br />
-            <br />
 
-            <!-- Images from: -->
-
-            <i class="text-pink-500 " >{i18n.founder.phrase}</i>
-          </p>
-        </div>
-        <div class="w-full sm:w-1/2 p-6">
-            <div
-            class="w-64 h-64 bg-cover bg-center rounded-full shadow-lg"
-            style="background-image: url('/marlon.jpg'); background-size: 200%; background-position: 40% 10%;">
-          </div>
-          
-        </div>
+      <div class="w-full sm:w-1/2 p-6 flex justify-center">
+        <div
+          class="w-64 h-64 bg-cover bg-center rounded-full shadow-lg"
+          style="background-image: url('/marlon.jpg'); background-size: 200%; background-position: 40% 10%;"
+        ></div>
       </div>
-      <div class="flex flex-wrap flex-col-reverse sm:flex-row">
-        <div class="w-full sm:w-1/2 p-6 mt-6">
-            <div class=" w-80 max-w-md mx-auto aspect-square bg-center bg-cover rounded-lg shadow-lg"
-            style="background-image: url('/fc1.jpg');">
-       </div>
-       
-            
-        </div>
-        <div class="w-full sm:w-1/2 p-6 mt-6">
-          <div class="align-middle">
-            <h3 class="text-3xl text-gray-800 font-bold leading-none mb-3">
-              {i18n.founder.more}
-            </h3>
-            <p class="text-gray-600 mb-8">
-                <ul class="list-disc pl-5 space-y-2">
-                    {
-                      i18n.founder.logros.map((item) => (
-                        <li class="text-gray-600">{item}</li>
-                      ))
-                    }
-                  </ul>
-                  
-              <br />
-              <br />
-              Images from:
+    </div>
 
-              <a href="https://www.instagram.com/marlonjoeltrapeze/" target="_blank"
-                class="mt-2 inline-block bg-emerald-600 text-white px-4 py-2 rounded-full hover:bg-emerald-700 transition">
-                {i18n.founder.insta}
-                </a>
+    <div class="flex flex-wrap flex-col-reverse sm:flex-row">
+      <div class="w-full sm:w-1/2 p-6 mt-6">
+        <div
+          class="w-80 max-w-md mx-auto aspect-square bg-center bg-cover rounded-lg shadow-lg"
+          style="background-image: url('/fc1.jpg');"
+        ></div>
+      </div>
 
-            </p>
-          </div>
+      <div class="w-full sm:w-1/2 p-6 mt-6">
+        <div class="align-middle">
+          <ul class="list-disc pl-5 space-y-2 text-gray-600 mb-8">
+            {
+              i18n.founder.logros.map((item) => (
+                <li>{item}</li>
+              ))
+            }
+          </ul>
+
+          <a
+            href="https://www.instagram.com/marlonjoeltrapeze/"
+            target="_blank"
+            class="mt-2 inline-block bg-emerald-600 text-white px-4 py-2 rounded-full hover:bg-emerald-700 transition"
+          >
+            {i18n.founder.insta}
+          </a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
+<!-- MODAL BIO -->
+
+<div
+  id="founderModal"
+  class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden items-center justify-center z-50 p-6"
+  onclick="closeFounderModal(event)"
+>
+  <div
+    class="bg-white max-w-3xl w-full rounded-xl shadow-2xl p-8 relative overflow-y-auto max-h-[90vh]"
+  >
+    <button
+      onclick="closeFounderModal()"
+      class="absolute top-4 right-4 text-gray-500 hover:text-black text-2xl"
+    >
+      ✕
+    </button>
+
+    <h2 class="text-3xl font-bold mb-6">
+      {i18n.founder.name}
+    </h2>
+
+    <div class="space-y-4 text-gray-700 leading-relaxed">
+      {i18n.founder.bio.split("\n\n").map((p) => (
+        <p>{p}</p>
+      ))}
+    </div>
+  </div>
+</div>
+
+<script>
+  window.openFounderModal = function () {
+    const modal = document.getElementById("founderModal");
+    modal.classList.remove("hidden");
+    modal.classList.add("flex");
+    document.body.style.overflow = "hidden";
+  };
+
+  window.closeFounderModal = function (event) {
+    const modal = document.getElementById("founderModal");
+
+    if (!event || event.target === modal) {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "auto";
+    }
+  };
+</script>
