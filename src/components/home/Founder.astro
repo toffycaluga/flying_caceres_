@@ -81,48 +81,100 @@ const i18n = getI18N({ currentLocale: lang });
 
 <!-- MODAL BIO -->
 
+
 <div
   id="founderModal"
-  class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden items-center justify-center z-50 p-6"
+  class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-6 transition-opacity duration-300"
   onclick="closeFounderModal(event)"
 >
+
   <div
-    class="bg-white max-w-3xl w-full rounded-xl shadow-2xl p-8 relative overflow-y-auto max-h-[90vh]"
+    id="founderModalContent"
+    class="bg-white w-full max-w-3xl rounded-2xl shadow-2xl overflow-hidden transform scale-95 opacity-0 transition-all duration-300"
   >
-    <button
-      onclick="closeFounderModal()"
-      class="absolute top-4 right-4 text-gray-500 hover:text-black text-2xl"
-    >
-      ✕
-    </button>
 
-    <h2 class="text-3xl font-bold mb-6">
-      {i18n.founder.name}
-    </h2>
+    <!-- HEADER -->
 
-    <div class="space-y-4 text-gray-700 leading-relaxed">
-      {i18n.founder.bio.split("\n\n").map((p) => (
-        <p>{p}</p>
-      ))}
+    <div class="relative h-56 bg-cover bg-center"
+      style="background-image:url('/marlon.jpg'); background-position:50% 10%; background-size:130%;">
+      
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+
+      <button
+        onclick="closeFounderModal()"
+        class="absolute top-4 right-4 bg-white/80 hover:bg-white text-gray-700 rounded-full w-10 h-10 flex items-center justify-center shadow"
+      >
+        ✕
+      </button>
+
+      <div class="absolute bottom-4 left-6 text-white">
+        <h2 class="text-3xl font-bold">
+          {i18n.founder.name}
+        </h2>
+      </div>
+
     </div>
-  </div>
-</div>
 
+    <!-- CONTENT -->
+
+    <div class="p-8 max-h-[65vh] overflow-y-auto">
+
+      <div class="prose prose-lg max-w-none text-gray-700 leading-relaxed">
+
+        {i18n.founder.bio.split("\n\n").map((p) => (
+          <p>{p}</p>
+        ))}
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
 <script>
+
+  const modal = () => document.getElementById("founderModal");
+  const modalContent = () => document.getElementById("founderModalContent");
+
   window.openFounderModal = function () {
-    const modal = document.getElementById("founderModal");
-    modal.classList.remove("hidden");
-    modal.classList.add("flex");
+    const m = modal();
+    const c = modalContent();
+
+    m.classList.remove("hidden");
+    m.classList.add("flex");
+
+    setTimeout(() => {
+      c.classList.remove("scale-95","opacity-0");
+      c.classList.add("scale-100","opacity-100");
+    },10);
+
     document.body.style.overflow = "hidden";
   };
 
   window.closeFounderModal = function (event) {
-    const modal = document.getElementById("founderModal");
+    const m = modal();
+    const c = modalContent();
 
-    if (!event || event.target === modal) {
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
+    if (!event || event.target === m) {
+
+      c.classList.add("scale-95","opacity-0");
+
+      setTimeout(() => {
+        m.classList.add("hidden");
+        m.classList.remove("flex");
+      },200);
+
       document.body.style.overflow = "auto";
     }
   };
+
+  // cerrar con ESC
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeFounderModal();
+    }
+  });
+
 </script>

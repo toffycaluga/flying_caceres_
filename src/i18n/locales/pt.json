@@ -19,20 +19,21 @@
     "name": "The Flying Marlon Caceres",
     "description": "Arte, precisão e confiança nas alturas",
     "fail": "Seu navegador não suporta vídeo.",
-    "videos":"Assista Nossas Apresentações"
+    "videos": "Assista Nossas Apresentações"
   },
   "founder": {
     "title": "Nosso Diretor",
-    "name": "Marlon Joel Caceres",
-    "description": "Com apenas 28 anos, ele é o coração criativo da trupe. Diretor e trapezista, sua visão leva a arte do trapézio a novos patamares, combinando inovação visual e ousadia artística.",
-    "more": "mais sobre ele",
+    "name": "Marlon Cáceres González",
+    "description": "Trapézista voador, produtor e diretor artístico chileno reconhecido internacionalmente pelo desenvolvimento de números de trapézio voador de alto nível em palcos de todo o mundo.",
+    "more": "Mais sobre ele",
     "logros": [
-      "Diretor e fundador da equipe e da cenografia 'The Flying Marlon Caceres'",
-      "🌍 Apresentações em mais de 25 países",
-      "🏆 ..."
+      "Diretor e fundador da Marlon Crew",
+      "🌍 Produções na Europa, América e outros mercados internacionais",
+      "🎪 Desenvolvimento de números de trapézio voador de alto nível"
     ],
-    "phrase": "“Voar não é um ato, é uma arte que desafia o medo.”",
-    "insta": "ver instagram"
+    "phrase": "“Voar não é um número, é uma arte que desafia o medo.”",
+    "insta": "Ver Instagram",
+    "bio": "Marlon Cáceres González é um trapézista voador, produtor e diretor artístico chileno reconhecido internacionalmente pelo seu trabalho no desenvolvimento e produção de números de trapézio voador de alto nível ao redor do mundo. Como líder e fundador da Marlon Crew, levou sua visão artística a palcos, circos e produções internacionais na Europa, América e outros mercados globais.\n\nDesde muito jovem, Marlon se formou na arte do circo, especializando-se no trapézio voador, uma disciplina que combina precisão técnica, coordenação extrema e confiança absoluta entre os artistas.\n\nSeu trabalho destaca-se pela criação de equipes internacionais de alto desempenho.\n\nAlém do seu trabalho artístico, Marlon participa ativamente do design técnico e da engenharia cênica de seus aparelhos.\n\nHoje continua expandindo sua marca artística combinando tradição circense com uma visão contemporânea."
   },
   "team": {
     "title": "Nossas Equipes",
@@ -68,7 +69,7 @@
     "mail": "#",
     "contact": {
       "title": "Contato",
-      "phone": 4915216880781,
+      "phone": 16179183939,
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp"
     },
@@ -83,5 +84,5 @@
     "message": "Ops... não conseguimos encontrar esta página.",
     "backHome": "Voltar para a página inicial"
   },
-  "showMore":"ver mais"
+  "showMore": "ver mais"
 }

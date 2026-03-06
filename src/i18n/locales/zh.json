@@ -19,20 +19,21 @@
     "name": "The Flying Marlon Caceres",
     "description": "高空中的艺术、精准与信任",
     "fail": "您的浏览器不支持视频播放。",
-    "videos":"观看我们的表演"
+    "videos": "观看我们的表演"
   },
   "founder": {
     "title": "我们的导演",
-    "name": "Marlon Joel Caceres",
-    "description": "年仅 28 岁的他是团队的创意核心。作为导演兼空中飞人，他的愿景将空中飞人的艺术带向新的高度，融合视觉创新与艺术胆识。",
+    "name": "Marlon Cáceres González",
+    "description": "来自智利的空中飞人艺术家、制作人和艺术总监，在全球舞台上开发高水平飞人项目而享有国际声誉。",
     "more": "了解更多",
     "logros": [
-      "“The Flying Marlon Caceres”团队与道具创始人兼导演",
-      "🌍 曾在 25 个以上国家演出",
-      "🏆 ..."
+      "Marlon Crew 的创始人兼导演",
+      "🌍 在欧洲、美洲及其他国际市场的演出制作",
+      "🎪 高水平飞人节目的开发"
     ],
-    "phrase": "“飞翔不是表演，是挑战恐惧的艺术。”",
-    "insta": "查看 Instagram"
+    "phrase": "“飞翔不仅是一种表演，更是一门挑战恐惧的艺术。”",
+    "insta": "查看 Instagram",
+    "bio": "Marlon Cáceres González 是一位来自智利的飞人艺术家、制作人和艺术总监，以在全球范围内开发和制作高水平飞人表演而闻名。作为 Marlon Crew 的创始人和领导者，他将自己的艺术理念带到了欧洲、美洲以及世界其他地区的舞台、马戏团和国际制作中。\n\n从年轻时开始，Marlon 就接受马戏艺术训练，并专注于飞人表演。这是一项需要技术精准、极高协调能力以及艺术家之间绝对信任的项目。\n\n他的工作以建立国际高水平团队而著称。\n\n除了艺术创作外，Marlon 还积极参与设备的技术设计和舞台工程。\n\n如今，他继续将传统马戏艺术与现代视觉理念相结合，不断发展自己的艺术品牌。"
   },
   "team": {
     "title": "我们的团队",
@@ -68,7 +69,7 @@
     "mail": "#",
     "contact": {
       "title": "联系",
-      "phone": 4915216880781,
+      "phone": 16179183939,
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp"
     },
@@ -83,5 +84,5 @@
     "message": "哎呀……我们无法找到此页面。",
     "backHome": "返回首页"
   },
-  "showMore":"查看更多"
+  "showMore": "查看更多"
 }

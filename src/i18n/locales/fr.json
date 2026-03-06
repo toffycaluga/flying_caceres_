@@ -19,20 +19,21 @@
     "name": "The Flying Marlon Caceres",
     "description": "Art, précision et confiance en hauteur",
     "fail": "Votre navigateur ne prend pas en charge la vidéo.",
-    "videos":"Voir Nos Numéros"
+    "videos": "Voir Nos Numéros"
   },
   "founder": {
     "title": "Notre Directeur",
-    "name": "Marlon Joel Caceres",
-    "description": "À seulement 28 ans, il est le cœur créatif de la troupe. Directeur et trapéziste, sa vision élève l'art du trapèze à de nouveaux sommets, mêlant innovation visuelle et audace artistique.",
-    "more": "en savoir plus",
+    "name": "Marlon Cáceres González",
+    "description": "Trapéziste volant, producteur et directeur artistique chilien reconnu internationalement pour le développement de numéros de trapèze volant de haut niveau sur des scènes du monde entier.",
+    "more": "En savoir plus",
     "logros": [
-      "Directeur et fondateur de l'équipe et des accessoires 'The Flying Marlon Caceres'",
-      "🌍 A joué dans plus de 25 pays",
-      "🏆 ..."
+      "Directeur et fondateur de Marlon Crew",
+      "🌍 Productions en Europe, en Amérique et sur d'autres marchés internationaux",
+      "🎪 Développement de numéros de trapèze volant de haut niveau"
     ],
-    "phrase": "« Voler n'est pas un acte, c'est un art qui défie la peur. »",
-    "insta": "voir instagram"
+    "phrase": "« Voler n’est pas un numéro, c’est un art qui défie la peur. »",
+    "insta": "Voir Instagram",
+    "bio": "Marlon Cáceres González est un trapéziste volant, producteur et directeur artistique chilien reconnu internationalement pour son travail dans le développement et la production de numéros de trapèze volant de haut niveau à travers le monde. En tant que leader et fondateur de Marlon Crew, il a porté sa vision artistique sur des scènes, dans des cirques et dans des productions internationales en Europe, en Amérique et sur d'autres marchés mondiaux.\n\nDès son plus jeune âge, Marlon s’est formé à l’art du cirque en se spécialisant dans le trapèze volant, une discipline qui combine précision technique, coordination extrême et confiance absolue entre les artistes. Au fil des années, il a évolué non seulement comme interprète, mais aussi comme créateur et producteur, en développant des numéros complets qui intègrent innovation technique, sécurité structurelle et une esthétique moderne du cirque contemporain.\n\nSon travail se distingue par la création d’équipes internationales de haut niveau, réunissant des artistes de différentes nationalités et formant des compagnies capables de s’adapter aussi bien aux grands cirques traditionnels qu’aux productions théâtrales et aux spectacles modernes.\n\nEn plus de son travail artistique, Marlon participe activement à la conception technique et à l’ingénierie scénique de ses appareils, en supervisant les structures, les systèmes de rigging et les configurations de sécurité.\n\nAujourd’hui, il continue de développer sa marque artistique en combinant la tradition circassienne avec une vision contemporaine."
   },
   "team": {
     "title": "Nos Équipes",
@@ -68,7 +69,7 @@
     "mail": "#",
     "contact": {
       "title": "Contact",
-      "phone": 4915216880781,
+      "phone": 16179183939,
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp"
     },
@@ -83,5 +84,5 @@
     "message": "Oups... nous n'avons pas pu trouver cette page.",
     "backHome": "Retour à l'accueil"
   },
-    "showMore":"voir plus"
+  "showMore": "voir plus"
 }

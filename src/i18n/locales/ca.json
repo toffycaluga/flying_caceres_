@@ -19,20 +19,21 @@
     "name": "The Flying Marlon Caceres",
     "description": "Art, precisió i confiança a les altures",
     "fail": "El teu navegador no admet vídeo.",
-    "videos":"Mira les Nostres Actuacions"
+    "videos": "Mira les Nostres Actuacions"
   },
   "founder": {
     "title": "El Nostre Director",
-    "name": "Marlon Joel Caceres",
-    "description": "Amb només 28 anys, és el cor creatiu de la troupe. Director i trapezista, la seva visió porta l'art del trapezi a noves altures, combinant innovació visual i audàcia artística.",
-    "more": "més sobre ell",
+    "name": "Marlon Cáceres González",
+    "description": "Trapecista volant, productor i director artístic xilè reconegut internacionalment pel desenvolupament d'actes de trapezi volant d'alt nivell en escenaris de tot el món.",
+    "more": "Més sobre ell",
     "logros": [
-      "Director i fundador de l'equip i utileria 'The Flying Marlon Caceres'",
-      "🌍 Ha actuat en més de 25 països",
-      "🏆 ..."
+      "Director i fundador de Marlon Crew",
+      "🌍 Produccions a Europa, Amèrica i altres mercats internacionals",
+      "🎪 Desenvolupament d'actes de trapezi volant d'alt nivell"
     ],
-    "phrase": "“Volar no és un acte, és un art que desafia la por.”",
-    "insta": "veure instagram"
+    "phrase": "«Voler no és un número, és un art que desafia la por.»",
+    "insta": "Veure Instagram",
+    "bio": "Marlon Cáceres González és un trapecista volant, productor i director artístic xilè reconegut internacionalment pel seu treball en el desenvolupament i producció d'actes de trapezi volant d'alt nivell arreu del món. Com a líder i fundador de Marlon Crew, ha portat la seva visió artística a escenaris, circs i produccions internacionals a Europa, Amèrica i altres mercats globals.\n\nDes de molt jove es va formar en l'art del circ, especialitzant-se en el trapezi volant.\n\nEl seu treball destaca per la creació d'equips internacionals d'alt rendiment.\n\nA més del seu treball artístic, participa activament en el disseny tècnic i l'enginyeria escènica dels seus aparells.\n\nActualment continua expandint la seva marca artística combinant la tradició circense amb una visió contemporània."
   },
   "team": {
     "title": "Els Nostres Equips",
@@ -68,7 +69,7 @@
     "mail": "#",
     "contact": {
       "title": "Contacte",
-      "phone": 4915216880781,
+      "phone": 16179183939,
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "Whatsapp"
     },
@@ -83,5 +84,5 @@
     "message": "Vaja... no hem pogut trobar aquesta pàgina.",
     "backHome": "Torna a l'inici"
   },
-    "showMore":"veure més"
+  "showMore": "veure més"
 }
