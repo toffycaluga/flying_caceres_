@@ -16,7 +16,7 @@ const navItems = [
     title: i18n.nav.contact,
     label: "Contacto",
     url: "mailto:marlonceresgonzalez@gmail.com",
-  }, // este se mantiene igual
+  },
 ];
 ---
 
@@ -42,10 +42,23 @@ const navItems = [
     align-items: center;
     justify-content: space-between;
     padding: 0.5rem 1rem;
+    position: relative;
   }
 
   .brand img {
     height: 60px;
+  }
+
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .languages-wrapper {
+    display: flex;
+    align-items: center;
+    z-index: 50;
   }
 
   #menu-toggle {
@@ -59,6 +72,7 @@ const navItems = [
     width: 30px;
     height: 25px;
     justify-content: space-between;
+    z-index: 50;
   }
 
   .menu-icon span {
@@ -66,6 +80,7 @@ const navItems = [
     background: #718f86;
     border-radius: 2px;
   }
+
   .menu {
     max-height: 0;
     opacity: 0;
@@ -80,18 +95,20 @@ const navItems = [
     top: 100%;
     right: 0;
     width: 100%;
-    z-index: 40; /* más alto para que el dropdown esté sobre otros */
+    z-index: 40;
   }
 
-  #menu-toggle:checked + .menu-icon + .menu {
+  #menu-toggle:checked + label + .menu {
     max-height: 100vh;
     opacity: 1;
     transform: translateY(0);
-    overflow-y: visible; /* <--- esto es clave */
+    overflow-y: visible;
   }
 
   .menu ul {
     list-style: none;
+    margin: 0;
+    padding: 0;
   }
 
   .menu ul li {
@@ -106,6 +123,10 @@ const navItems = [
   }
 
   @media (min-width: 768px) {
+    .nav-right {
+      gap: 1rem;
+    }
+
     .menu-icon {
       display: none;
     }
@@ -118,7 +139,9 @@ const navItems = [
       display: flex !important;
       flex-direction: row;
       position: static;
+      width: auto;
       background: transparent;
+      align-items: center;
     }
 
     .menu ul {
@@ -138,6 +161,19 @@ const navItems = [
     nav.scrolled .menu ul li a {
       color: black;
     }
+
+    /*
+      En desktop:
+      menú primero y languages al final, a la derecha
+    */
+    .menu {
+      order: 1;
+    }
+
+    .languages-wrapper {
+      order: 2;
+      margin-left: 0.5rem;
+    }
   }
 </style>
 
@@ -147,28 +183,34 @@ const navItems = [
       <img id="logonav" src="/logo.png" alt="logo" />
     </a>
 
-    <!-- Hamburguesa -->
-    <input type="checkbox" id="menu-toggle" />
-    <label for="menu-toggle" class="menu-icon">
-      <span></span>
-      <span></span>
-      <span></span>
-    </label>
+    <div class="nav-right">
+      <!-- Siempre visible -->
+      <div class="languages-wrapper">
+        <Languages />
+      </div>
 
-    <!-- Menú -->
-    <div class="menu" id="nav-content">
-      <ul>
-        {
-          navItems.map((link) => (
-            <li>
-              <a class="nav-link" aria-label={link.label} href={link.url}>
-                {link.title}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-      <Languages />
+      <!-- Hamburguesa -->
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Menú -->
+      <div class="menu" id="nav-content">
+        <ul>
+          {
+            navItems.map((link) => (
+              <li>
+                <a class="nav-link" aria-label={link.label} href={link.url}>
+                  {link.title}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
     </div>
   </div>
 </nav>
@@ -192,6 +234,6 @@ const navItems = [
 
   document.addEventListener("astro:page-load", () => {
     window.addEventListener("scroll", updateNavOnScroll);
-    updateNavOnScroll(); // Ejecutar al cargar
+    updateNavOnScroll();
   });
 </script>
