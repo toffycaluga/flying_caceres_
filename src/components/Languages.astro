@@ -1,15 +1,9 @@
 ---
 import ChevronIcon from "@/components/icons/Chevron.astro";
 import { LANGUAGES } from "../i18n/ui";
-import {
-  getRouteFromUrl,
-  useTranslatedPath,
-  getLangFromUrl,
-} from "../i18n/utils";
+import { getLangFromUrl, getTranslatedUrl } from "../i18n/utils";
 
 const lang = getLangFromUrl(Astro.url);
-const route = getRouteFromUrl(Astro.url);
-const translatePath = useTranslatedPath(lang);
 
 const currentLocale = LANGUAGES[lang];
 const otherLocales = Object.values(LANGUAGES).filter(
@@ -35,10 +29,11 @@ const otherLocales = Object.values(LANGUAGES).filter(
     {otherLocales.map((locale) => (
       <li>
         <a
-          href={translatePath(`/${route ?? ""}`, locale.code)}
+          href={getTranslatedUrl(Astro.url, locale.code)}
           class="language-option"
           hreflang={locale.code}
           lang={locale.code}
+          data-lang-switch
         >
           <span class="language-flag">
             <locale.flag />
@@ -71,17 +66,14 @@ const otherLocales = Object.values(LANGUAGES).filter(
     border-radius: 9999px;
     cursor: pointer;
     user-select: none;
-
     background: rgba(255, 255, 255, 0.92);
     color: #1f2937;
     border: 1px solid rgba(255, 255, 255, 0.35);
     box-shadow:
       0 8px 24px rgba(0, 0, 0, 0.12),
       inset 0 1px 0 rgba(255, 255, 255, 0.35);
-
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-
     transition:
       transform 0.2s ease,
       box-shadow 0.25s ease,
@@ -142,13 +134,11 @@ const otherLocales = Object.values(LANGUAGES).filter(
     margin: 0;
     list-style: none;
     border-radius: 16px;
-
     background: rgba(255, 255, 255, 0.96);
     box-shadow:
       0 18px 40px rgba(0, 0, 0, 0.16),
       0 2px 10px rgba(0, 0, 0, 0.08);
     border: 1px solid rgba(0, 0, 0, 0.06);
-
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
   }
@@ -198,6 +188,8 @@ const otherLocales = Object.values(LANGUAGES).filter(
 </style>
 
 <script is:inline>
+  const SCROLL_KEY = "lang-switch-scroll-y";
+
   document.addEventListener("click", (event) => {
     const switchers = document.querySelectorAll(".language-switcher");
 
@@ -206,5 +198,31 @@ const otherLocales = Object.values(LANGUAGES).filter(
         switcher.removeAttribute("open");
       }
     });
+  });
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("[data-lang-switch]");
+    if (!link) return;
+
+    sessionStorage.setItem(SCROLL_KEY, String(window.scrollY));
+  });
+
+  window.addEventListener("pageshow", () => {
+    const storedScroll = sessionStorage.getItem(SCROLL_KEY);
+    if (!storedScroll) return;
+
+    const scrollY = Number(storedScroll);
+
+    const restoreScroll = () => {
+      window.scrollTo(0, scrollY);
+    };
+
+    restoreScroll();
+    requestAnimationFrame(restoreScroll);
+    setTimeout(restoreScroll, 50);
+    setTimeout(restoreScroll, 150);
+    setTimeout(() => {
+      sessionStorage.removeItem(SCROLL_KEY);
+    }, 200);
   });
 </script>
