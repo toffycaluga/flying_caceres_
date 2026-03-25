@@ -11,7 +11,9 @@ const {
   profileUrl,
 } = instaData;
 
-const url = profileUrl || `https://www.instagram.com/${username}/`;
+const url =
+  profileUrl ||
+  (username ? `https://www.instagram.com/${username}/` : "#");
 ---
 
 <a

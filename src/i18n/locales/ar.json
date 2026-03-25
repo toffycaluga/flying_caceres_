@@ -69,9 +69,10 @@
     "mail": "#",
     "contact": {
       "title": "اتصال",
-      "phone": 16179183939,
+      "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
-      "wsp": "واتساب"
+      "wsp": "واتساب",
+      "whatsappMessage": "مرحبًا، أود معرفة ما إذا كنتم متاحين لموسم ومعرفة مدى توفركم. شكرًا."
     },
     "social": {
       "title": "شبكاتنا الاجتماعية"

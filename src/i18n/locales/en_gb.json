@@ -69,9 +69,10 @@
     "mail": "#",
     "contact": {
       "title": "Contact",
-      "phone": 16179183939,
+      "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
-      "wsp": "WhatsApp"
+      "wsp": "WhatsApp",
+      "whatsappMessage": "Hello, I would like to know if you are available for a season and learn about your availability. Thank you."
     },
     "social": {
       "title": "Our Social Media"

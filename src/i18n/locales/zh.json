@@ -69,9 +69,10 @@
     "mail": "#",
     "contact": {
       "title": "联系",
-      "phone": 16179183939,
+      "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
-      "wsp": "WhatsApp"
+      "wsp": "WhatsApp",
+      "whatsappMessage": "您好，我想了解您是否有档期可以安排一个演出季，并了解您的时间安排。谢谢。"
     },
     "social": {
       "title": "关注我们"

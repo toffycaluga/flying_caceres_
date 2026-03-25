@@ -69,9 +69,10 @@
     "mail": "#",
     "contact": {
       "title": "Contacte",
-      "phone": 16179183939,
+      "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
-      "wsp": "Whatsapp"
+      "wsp": "WhatsApp",
+      "whatsappMessage": "Hola, m’agradaria saber si esteu disponibles per a una temporada i conèixer la vostra disponibilitat. Gràcies."
     },
     "social": {
       "title": "Les Nostres Xarxes"

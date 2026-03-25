@@ -69,9 +69,10 @@
     "mail": "#",
     "contact": {
       "title": "İletişim",
-      "phone": 16179183939,
+      "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
-      "wsp": "WhatsApp"
+      "wsp": "WhatsApp",
+      "whatsappMessage": "Merhaba, bir sezon için müsait olup olmadığınızı ve uygunluk durumunuzu öğrenmek istiyorum. Teşekkür ederim."
     },
     "social": {
       "title": "Sosyal Medya Hesaplarımız"
