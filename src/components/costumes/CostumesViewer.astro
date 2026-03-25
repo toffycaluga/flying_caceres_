@@ -1,0 +1,154 @@
+---
+interface CostumeViewerProps {
+  name: string;
+  views: {
+    front: string;
+    side: string;
+    back: string;
+  };
+}
+
+const { name, views } = Astro.props;
+
+const viewEntries = [
+  { key: "front", label: "Front", src: views.front },
+  { key: "side", label: "Side", src: views.side },
+  { key: "back", label: "Back", src: views.back },
+];
+---
+
+<div class="costume-viewer" data-costume-viewer>
+  <div class="viewer-stage">
+    <img
+      src={views.front}
+      alt={name}
+      class="viewer-image"
+      data-viewer-image
+      loading="eager"
+      decoding="async"
+    />
+  </div>
+
+  <div class="viewer-controls">
+    <h1 class="viewer-title">{name}</h1>
+
+    <div class="viewer-tabs">
+      {viewEntries.map((view, index) => (
+        <button
+          type="button"
+          class={`viewer-tab ${index === 0 ? "is-active" : ""}`}
+          data-view-button
+          data-src={view.src}
+          data-label={view.label}
+        >
+          {view.label}
+        </button>
+      ))}
+    </div>
+  </div>
+</div>
+
+<script>
+  const root = document.querySelector("[data-costume-viewer]");
+  if (root) {
+    const image = root.querySelector("[data-viewer-image]");
+    const buttons = root.querySelectorAll("[data-view-button]");
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const nextSrc = button.dataset.src;
+        if (!nextSrc || !image) return;
+
+        buttons.forEach((btn) => btn.classList.remove("is-active"));
+        button.classList.add("is-active");
+
+        image.classList.add("is-changing");
+
+        setTimeout(() => {
+          image.src = nextSrc;
+          image.classList.remove("is-changing");
+        }, 140);
+      });
+    });
+  }
+</script>
+
+<style>
+  .costume-viewer {
+    width: 100%;
+  }
+
+  .viewer-stage {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    aspect-ratio: 3 / 4;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    background: radial-gradient(circle at top, #f8f8f8, #ececec);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 1.25rem;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.08);
+  }
+
+  .viewer-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition:
+      opacity 0.28s ease,
+      transform 0.28s ease;
+  }
+
+  .viewer-image.is-changing {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+
+  .viewer-controls {
+    max-width: 760px;
+    margin: 1.5rem auto 0;
+    text-align: center;
+  }
+
+  .viewer-title {
+    margin: 0 0 1rem;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    font-weight: 700;
+    color: #111827;
+  }
+
+  .viewer-tabs {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .viewer-tab {
+    border: 0;
+    border-radius: 999px;
+    padding: 0.7rem 1.2rem;
+    background: #e5e7eb;
+    color: #111827;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background 0.2s ease,
+      color 0.2s ease,
+      transform 0.2s ease;
+  }
+
+  .viewer-tab:hover {
+    transform: translateY(-1px);
+    background: #d1d5db;
+  }
+
+  .viewer-tab.is-active {
+    background: #059669;
+    color: white;
+  }
+</style>

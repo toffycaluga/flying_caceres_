@@ -44,8 +44,13 @@
   "costumes": {
     "title": "Kostümler",
     "gallery_title": "Kostümlerimiz",
-    "description": "Flying Cáceres'in her kostümü, ikamet eden tasarımcımız tarafından tasarlanır; her gösterinin hareketini, kimliğini ve benzersiz parlaklığını vurgulamak için düşünülmüştür. Ayrıca dünya çapındaki gösterilere göre özel dikim kostümler de yapıyoruz.",
-    "back": "ana sayfaya dön"
+    "description": "Flying Cáceres’in her kostümü, yerleşik tasarımcımız tarafından, her gösterinin hareketini, kimliğini ve eşsiz ışıltısını vurgulamak için tasarlanır. Ayrıca dünya çapındaki gösterilerin vizyonuna uyum sağlayarak özel üretimler de yapıyoruz.",
+    "back": "ana sayfaya dön",
+    "viewer": "Kostüm görüntüleyici",
+    "select": "Kostüm seç",
+    "front": "Ön",
+    "side": "Yan",
+    "back_view": "Arka"
   },
   "insta": {
     "title": "Instagram sayfamızı ziyaret edin"
@@ -72,7 +77,7 @@
       "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
-      "whatsappMessage": "Merhaba, bir sezon için müsait olup olmadığınızı ve uygunluk durumunuzu öğrenmek istiyorum. Teşekkür ederim."
+      "whatsappMessage": "Merhaba, müsait olup olmadığınızı öğrenmek istiyorum. Teşekkürler."
     },
     "social": {
       "title": "Sosyal Medya Hesaplarımız"

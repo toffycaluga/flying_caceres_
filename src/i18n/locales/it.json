@@ -43,9 +43,14 @@
   },
   "costumes": {
     "title": "Costumi",
-    "gallery_title": "I Nostri Costumi",
-    "description": "Ogni costume di Flying Cáceres è disegnato dalla nostra creatrice residente, pensato per esaltare il movimento, l’identità e la brillantezza unica di ogni numero. Realizziamo anche costumi su richiesta, adattandoci alla visione di spettacoli in tutto il mondo.",
-    "back": "torna alla home"
+    "gallery_title": "I nostri costumi",
+    "description": "Ogni costume di Flying Cáceres è progettato dalla nostra creatrice residente, pensato per esaltare il movimento, l'identità e la brillantezza unica di ogni numero. Realizziamo anche costumi su misura, adattandoci alla visione di spettacoli in tutto il mondo.",
+    "back": "torna alla home",
+    "viewer": "Visualizzatore di costumi",
+    "select": "Seleziona costume",
+    "front": "Fronte",
+    "side": "Lato",
+    "back_view": "Retro"
   },
   "insta": {
     "title": "Visita il nostro Instagram"
@@ -72,7 +77,7 @@
       "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
-      "whatsappMessage": "Ciao, vorrei sapere se siete disponibili per una stagione e conoscere la vostra disponibilità. Grazie."
+      "whatsappMessage": "Ciao, vorrei sapere se siete disponibili. Grazie."
     },
     "social": {
       "title": "I Nostri Social"

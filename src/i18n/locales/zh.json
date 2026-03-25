@@ -44,8 +44,13 @@
   "costumes": {
     "title": "服装",
     "gallery_title": "我们的服装",
-    "description": "Flying Cáceres 的每套服装都由我们的驻场设计师打造，旨在突出每个节目中的动作、个性和独特光彩。我们也接受定制，满足全球演出的视觉需求。",
-    "back": "返回首页"
+    "description": "Flying Cáceres 的每一套服装均由我们的常驻设计师打造，旨在展现动作、个性以及每个节目的独特光彩。我们也提供定制服务，满足全球各类演出的创意需求。",
+    "back": "返回首页",
+    "viewer": "服装查看器",
+    "select": "选择服装",
+    "front": "正面",
+    "side": "侧面",
+    "back_view": "背面"
   },
   "insta": {
     "title": "关注我们的 Instagram"
@@ -72,7 +77,7 @@
       "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
-      "whatsappMessage": "您好，我想了解您是否有档期可以安排一个演出季，并了解您的时间安排。谢谢。"
+      "whatsappMessage": "你好，我想了解你们是否有空。谢谢。"
     },
     "social": {
       "title": "关注我们"

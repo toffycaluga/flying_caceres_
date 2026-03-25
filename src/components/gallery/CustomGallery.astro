@@ -10,15 +10,30 @@ const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
 
 const { folder, gallery_title } = Astro.props;
-const images = (await getImagesFromS3(folder)).map((url) => ({ url }));
+
+const hasFolder = typeof folder === "string" && folder.trim().length > 0;
+
+const images = hasFolder
+  ? (await getImagesFromS3(folder)).map((url) => ({ url }))
+  : [];
+
+const hasImages = images.length > 0;
 ---
 
-<div>
-  <h3 class="w-full text-white mt-10 text-2xl lg:text-5xl font-bold leading-tight text-center text-gray-800">
-    {gallery_title}
-  </h3>
+{
+  hasImages && (
+    <div>
+      <h3 class="w-full text-white mt-10 text-2xl lg:text-5xl font-bold leading-tight text-center text-gray-800">
+        {gallery_title}
+      </h3>
 
-  <GalleryWithLoader images={images} loadingText={i18n.gallery.loading} client:load />
+      <GalleryWithLoader
+        images={images}
+        loadingText={i18n.gallery.loading}
+        client:load
+      />
 
-  <InitPhotoSwipe client:load />
-</div>
+      <InitPhotoSwipe client:load />
+    </div>
+  )
+}

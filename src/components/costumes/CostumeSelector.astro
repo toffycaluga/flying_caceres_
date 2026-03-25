@@ -1,0 +1,449 @@
+---
+interface Costume {
+  slug: string;
+  name: string;
+  views: {
+    front: string;
+    side: string;
+    back: string;
+  };
+}
+
+interface Labels {
+  viewer: string;
+  select: string;
+  front: string;
+  side: string;
+  back_view: string;
+}
+
+interface Props {
+  costumes: Costume[];
+  labels: Labels;
+}
+
+const { costumes, labels } = Astro.props;
+const first = costumes[0];
+---
+
+<div class="selector" data-costume-selector>
+  <div class="viewer-panel">
+    <div class="viewer-header">
+      <div class="viewer-title-wrap">
+        <p class="viewer-kicker">{labels.viewer}</p>
+        <h3 class="viewer-title" data-costume-name>{first.name}</h3>
+      </div>
+
+      <div class="view-controls">
+        <button class="view-btn active" data-view="front" type="button">
+          {labels.front}
+        </button>
+        <button class="view-btn" data-view="side" type="button">
+          {labels.side}
+        </button>
+        <button class="view-btn" data-view="back" type="button">
+          {labels.back_view}
+        </button>
+      </div>
+    </div>
+
+    <div class="viewer-stage">
+      <div class="viewer-glow"></div>
+      <img
+        src={first.views.front}
+        alt={first.name}
+        class="viewer-image"
+        data-viewer-image
+        loading="eager"
+        decoding="async"
+      />
+    </div>
+  </div>
+
+  <aside class="thumbs-panel">
+    <div class="thumbs-header">
+      <p class="thumbs-kicker">{labels.select}</p>
+      <span class="thumbs-count">{costumes.length}</span>
+    </div>
+
+    <div class="thumbs-list">
+      {costumes.map((c, i) => (
+        <button
+          type="button"
+          class={`thumb ${i === 0 ? "active" : ""}`}
+          data-name={c.name}
+          data-front={c.views.front}
+          data-side={c.views.side}
+          data-back={c.views.back}
+          aria-label={`${labels.select} ${c.name}`}
+        >
+          <img src={c.views.front} alt={c.name} loading="lazy" decoding="async" />
+        </button>
+      ))}
+    </div>
+  </aside>
+</div>
+
+<script>
+  const root = document.querySelector("[data-costume-selector]");
+
+  if (root) {
+    const thumbButtons = root.querySelectorAll(".thumb");
+    const viewButtons = root.querySelectorAll(".view-btn");
+    const image = root.querySelector("[data-viewer-image]");
+    const nameEl = root.querySelector("[data-costume-name]");
+
+    let currentView = "front";
+
+    let currentViews = {
+      front: root.querySelector(".thumb.active")?.dataset.front || "",
+      side: root.querySelector(".thumb.active")?.dataset.side || "",
+      back: root.querySelector(".thumb.active")?.dataset.back || "",
+    };
+
+    function preload(src) {
+      if (!src) return;
+      const img = new Image();
+      img.src = src;
+    }
+
+    function changeImage(src, name) {
+      if (!image || !src) return;
+
+      image.classList.add("changing");
+
+      setTimeout(() => {
+        image.setAttribute("src", src);
+        if (nameEl && name) nameEl.textContent = name;
+        image.classList.remove("changing");
+      }, 170);
+    }
+
+    thumbButtons.forEach((btn) => {
+      const front = btn.dataset.front;
+      const side = btn.dataset.side;
+      const back = btn.dataset.back;
+
+      preload(front);
+      preload(side);
+      preload(back);
+
+      btn.addEventListener("click", () => {
+        thumbButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        currentViews = {
+          front: btn.dataset.front || "",
+          side: btn.dataset.side || "",
+          back: btn.dataset.back || "",
+        };
+
+        const costumeName = btn.dataset.name || "";
+        changeImage(currentViews[currentView], costumeName);
+      });
+    });
+
+    viewButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        viewButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        currentView = btn.dataset.view || "front";
+
+        const activeThumb = root.querySelector(".thumb.active");
+        const costumeName = activeThumb?.dataset.name || "";
+
+        changeImage(currentViews[currentView], costumeName);
+      });
+    });
+  }
+</script>
+
+<style>
+  .selector {
+    width: 100%;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 120px;
+    gap: 1rem;
+    align-items: start;
+    margin-top: 2rem;
+    overflow: hidden;
+  }
+
+  .viewer-panel {
+    min-width: 0;
+    width: 100%;
+    background: linear-gradient(180deg, #0e0e0f 0%, #050505 100%);
+    border-radius: 1.5rem;
+    padding: 1rem;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.16);
+  }
+
+  .viewer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .viewer-title-wrap {
+    min-width: 0;
+  }
+
+  .viewer-kicker,
+  .thumbs-kicker {
+    margin: 0;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.55);
+  }
+
+  .viewer-title {
+    margin: 0.2rem 0 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.2;
+    word-break: break-word;
+  }
+
+  .view-controls {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .view-btn {
+    border: 0;
+    border-radius: 999px;
+    padding: 0.45rem 0.85rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 600;
+    transition:
+      transform 0.18s ease,
+      background 0.18s ease,
+      box-shadow 0.18s ease;
+  }
+
+  .view-btn:hover {
+    transform: translateY(-1px);
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  .view-btn.active {
+    background: linear-gradient(135deg, #10b981, #059669);
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.08) inset;
+  }
+
+  .viewer-stage {
+    position: relative;
+    width: 100%;
+    min-height: 480px;
+    border-radius: 1.2rem;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(circle at 50% 22%, rgba(16,185,129,0.12), transparent 30%),
+      radial-gradient(circle at center, #111214 0%, #050505 72%);
+    padding: 1rem;
+  }
+
+  .viewer-glow {
+    position: absolute;
+    width: 46%;
+    height: 56%;
+    border-radius: 999px;
+    background: radial-gradient(circle, rgba(255,255,255,0.08), transparent 70%);
+    filter: blur(18px);
+    pointer-events: none;
+  }
+
+  .viewer-image {
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
+    max-height: 420px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition:
+      opacity 0.28s ease,
+      transform 0.28s ease,
+      filter 0.28s ease;
+    will-change: opacity, transform;
+  }
+
+  .viewer-image.changing {
+    opacity: 0;
+    transform: scale(0.985);
+    filter: blur(2px);
+  }
+
+  .thumbs-panel {
+    min-width: 0;
+    width: 120px;
+    max-width: 120px;
+    background: #0d0d0f;
+    border-radius: 1.25rem;
+    padding: 0.75rem;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.12);
+  }
+
+  .thumbs-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .thumbs-count {
+    min-width: 1.75rem;
+    height: 1.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+
+  .thumbs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-height: 520px;
+    overflow-y: auto;
+    padding-right: 0.1rem;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255,255,255,0.2) transparent;
+  }
+
+  .thumbs-list::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .thumbs-list::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.2);
+    border-radius: 999px;
+  }
+
+  .thumb {
+    border: 0;
+    background: linear-gradient(180deg, #101114 0%, #070708 100%);
+    border-radius: 1rem;
+    padding: 0.35rem;
+    cursor: pointer;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      border-color 0.2s ease;
+    border: 1px solid transparent;
+    width: 100%;
+  }
+
+  .thumb:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+  }
+
+  .thumb.active {
+    border-color: #10b981;
+    box-shadow: 0 0 0 2px rgba(16,185,129,0.18);
+  }
+
+  .thumb img {
+    width: 100%;
+    height: 92px;
+    object-fit: contain;
+    display: block;
+    border-radius: 0.8rem;
+    background: radial-gradient(circle at center, #0e0f12, #050505);
+  }
+
+  @media (max-width: 900px) {
+    .selector {
+      grid-template-columns: 1fr;
+    }
+
+    .thumbs-panel {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .thumbs-list {
+      flex-direction: row;
+      overflow-x: auto;
+      overflow-y: hidden;
+      max-height: none;
+      padding-bottom: 0.25rem;
+    }
+
+    .thumb {
+      min-width: 88px;
+      flex: 0 0 88px;
+    }
+
+    .thumb img {
+      height: 88px;
+    }
+
+    .viewer-stage {
+      min-height: 380px;
+    }
+
+    .viewer-image {
+      max-height: 320px;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .viewer-panel {
+      padding: 0.85rem;
+      border-radius: 1.2rem;
+    }
+
+    .viewer-header {
+      justify-content: center;
+      text-align: center;
+    }
+
+    .viewer-title-wrap {
+      width: 100%;
+    }
+
+    .view-controls {
+      justify-content: center;
+      width: 100%;
+    }
+
+    .viewer-stage {
+      min-height: 320px;
+      padding: 0.75rem;
+    }
+
+    .viewer-image {
+      max-height: 270px;
+    }
+
+    .thumb {
+      min-width: 78px;
+      flex-basis: 78px;
+    }
+
+    .thumb img {
+      height: 78px;
+    }
+  }
+</style>

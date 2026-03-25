@@ -43,9 +43,14 @@
   },
   "costumes": {
     "title": "Vestuari",
-    "gallery_title": "Els Nostres Vestuaris",
-    "description": "Cada vestit de Flying Cáceres és dissenyat per la nostra creadora resident, pensat per realçar el moviment, la identitat i la brillantor única de cada número. També confeccionem a mida, adaptant-nos a la visió d'espectacles d'arreu del món.",
-    "back": "tornar a l'inici"
+    "gallery_title": "Els nostres vestuaris",
+    "description": "Cada vestuari de Flying Cáceres està dissenyat per la nostra creadora resident, pensat per ressaltar el moviment, la identitat i la brillantor única de cada número. També confeccionem a mida, adaptant-nos a la visió d'espectacles d'arreu del món.",
+    "back": "tornar a l'inici",
+    "viewer": "Visor de vestuari",
+    "select": "Seleccionar vestuari",
+    "front": "Davant",
+    "side": "Costat",
+    "back_view": "Darrere"
   },
   "insta": {
     "title": "Visita el nostre instagram"
@@ -72,7 +77,8 @@
       "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
-      "whatsappMessage": "Hola, m’agradaria saber si esteu disponibles per a una temporada i conèixer la vostra disponibilitat. Gràcies."
+      "whatsappMessage": "Hola, m'agradaria saber si esteu disponibles. Gràcies."
+
     },
     "social": {
       "title": "Les Nostres Xarxes"
