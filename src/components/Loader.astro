@@ -2,37 +2,77 @@
 const { loadingText = "Cargando..." } = Astro.props;
 ---
 
-<style>
-    @keyframes swing {
-        0% {
-            transform: rotate(0deg);
-        }
-        25% {
-            transform: rotate(10deg);
-        }
-        50% {
-            transform: rotate(0deg);
-        }
-        75% {
-            transform: rotate(-10deg);
-        }
-        100% {
-            transform: rotate(0deg);
-        }
-    }
-
-    .swing {
-        animation: swing 1.5s infinite ease-in-out;
-        transform-origin: top center;
-    }
-</style>
-
 <div
-    id="global-loader"
-    class="fixed inset-0 bg-black z-50 flex flex-col justify-center items-center opacity-100 transition-opacity duration-500"
+  id="global-loader"
+  class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-black transition-opacity duration-500"
 >
-    <div class="w-1 h-24 bg-white swing"></div>
-    <div class="text-white text-4xl mt-2 swing">🤸‍♂️</div>
-    <span class="text-white text-lg mt-6 animate-pulse">{loadingText}</span>
+  <div class="loader-logo-wrap">
+    <img
+      src="/logo.png"
+      alt="Flying Cáceres"
+      class="loader-logo"
+    />
+    <div class="loader-glow"></div>
+  </div>
+
+  <span class="mt-8 text-white/90 text-base sm:text-lg tracking-[0.18em] uppercase">
+    {loadingText}
+  </span>
 </div>
 
+<style>
+  .loader-logo-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .loader-logo {
+    width: 140px;
+    max-width: 40vw;
+    height: auto;
+    position: relative;
+    z-index: 2;
+    animation: logoPulse 2.2s ease-in-out infinite;
+  }
+
+  .loader-glow {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 9999px;
+    background: radial-gradient(
+      circle,
+      rgba(212, 175, 55, 0.22) 0%,
+      rgba(83, 125, 113, 0.12) 35%,
+      rgba(255, 255, 255, 0.04) 60%,
+      transparent 75%
+    );
+    filter: blur(16px);
+    animation: glowBreath 2.8s ease-in-out infinite;
+    z-index: 1;
+  }
+
+  @keyframes logoPulse {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.92;
+    }
+    50% {
+      transform: scale(1.035);
+      opacity: 1;
+    }
+  }
+
+  @keyframes glowBreath {
+    0%, 100% {
+      transform: scale(0.95);
+      opacity: 0.65;
+    }
+    50% {
+      transform: scale(1.08);
+      opacity: 1;
+    }
+  }
+</style>
