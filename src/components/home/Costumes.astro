@@ -8,49 +8,68 @@ const i18n = getI18N({ currentLocale: lang });
 const base = lang === "es" ? "" : `/${lang}`;
 ---
 
-<section class="bg-white py-8">
-  <div
-    id="costumes-section"
-    class="container max-w-5xl mx-auto m-8 animate-fade-right"
-  >
-    <h1
-      class="w-full inline-block bg-[linear-gradient(90deg,rgba(0,0,0,0.8)_0%,rgba(0,100,70,0.6)_50%,rgba(212,175,55,0.4)_100%)] bg-clip-text text-transparent text-5xl font-bold text-center leading-tight my-2 ext-outline-black"
+<section
+  id="costumes-section"
+  aria-labelledby="costumes-title"
+  class="bg-white py-5 sm:py-7"
+>
+  <div class="container mx-auto max-w-6xl px-4 sm:px-6">
+    <div
+      class="animate-fade-right overflow-hidden rounded-[2rem]  bg-white "
     >
-      {i18n.costumes.title}
-    </h1>
-    <div class="w-full mb-4">
-      <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t">
-      </div>
-    </div>
-    <div class="flex flex-wrap">
-      <div class="w-5/6 sm:w-1/2 p-6">
-        <h3 class="text-3xl text-gray-800 font-bold leading-none mb-3">
-          {i18n.costumes.name}
-        </h3>
-        <p class="text-gray-600 mb-8">
-          {i18n.costumes.description}
-          <br /><br />
-          <!-- <i class="text-pink-500">{i18n.founder.phrase}</i> -->
-        </p>
-      </div>
+      <div class="grid items-center gap-0 lg:grid-cols-[1.05fr_0.95fr]">
+        <!-- Texto -->
+        <div class="order-2 lg:order-1 p-5 sm:p-6 lg:p-8">
+          <div class="max-w-lg">
+            <p
+              class="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-[#537D71]"
+            >
+              {i18n.costumes.viewer}
+            </p>
 
-      <!-- Imagen con animación controlada por IntersectionObserver -->
-      <div class="w-full h-200 sm:w-1/2 p-6">
-        <div
-          id="costume-img"
-          class="w-full aspect-square bg-cover bg-center rounded shadow-lg"
-          style="background-image: url('/images/costumes.jpg'); background-size: 100%; background-position: 40% 10%;"
-        >
+            <h1
+              id="costumes-title"
+              class="inline-block bg-[linear-gradient(90deg,rgba(20,20,20,0.95)_0%,rgba(0,100,70,0.78)_50%,rgba(212,175,55,0.72)_100%)] bg-clip-text text-transparent text-4xl sm:text-5xl font-bold leading-[1.05]"
+            >
+              {i18n.costumes.title}
+            </h1>
+
+            <div
+              class="mt-4 h-1 w-24 rounded-full bg-gradient-to-r from-black/70 via-[#537D71] to-[#D4AF37]/80"
+            ></div>
+
+            <p class="mt-5 text-base sm:text-lg leading-8 text-gray-700">
+              {i18n.costumes.description}
+            </p>
+
+            <div class="mt-7">
+              <a
+                href={`${base}/costumes`}
+                class="inline-flex items-center justify-center rounded-full bg-[#537D71] px-6 py-3 text-sm sm:text-base font-semibold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:bg-[#45695f] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#537D71]/30"
+              >
+                {i18n.showMore}
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Imagen -->
+        <div class="order-1 lg:order-2 p-5 pt-0 sm:p-6 sm:pt-0 lg:p-8 lg:pl-0">
+          <div
+            class="relative overflow-hidden rounded-[1.5rem] aspect-[16/9]"
+          >
+            <img
+              src="/images/cous.webp"
+              alt={i18n.costumes.title}
+              loading="lazy"
+              class="absolute inset-0 h-full w-full object-cover object-center "
+            />
+            <!-- <div
+              class="absolute inset-0 bg-gradient-to-t from-transparent via-transparent to-black/35"
+            ></div> -->
+          </div>
         </div>
       </div>
     </div>
-  </div>
-  <div class="flex justify-center">
-    <a
-      href={`${base}/costumes`}
-      class="hover:underline bg-[#537D71] text-gray-100 font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out"
-    >
-      {i18n.showMore}
-    </a>
   </div>
 </section>
