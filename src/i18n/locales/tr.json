@@ -1,53 +1,53 @@
 {
   "comming": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "Çok yakında"
   },
   "nav": {
-    "home": "Ana Sayfa",
+    "home": "ana sayfa",
     "team": "Ekip",
-    "props": "Aksesuarlar",
-    "costumes": "Kostümler",
+    "props": "Sahne Aksesuarları",
+    "costumes": "Costumes",
     "contact": "İletişim"
   },
   "site": {
-    "title": "The Flying Marlon Caceres",
-    "description": "Yükseklerde sanat, hassasiyet ve güven",
-    "name": "The Flying Marlon Caceres"
+    "title": "Flying Marlon Crew",
+    "description": "Yüksekte sanat, hassasiyet ve güven",
+    "name": "Flying Marlon Crew"
   },
   "hero": {
-    "name": "The Flying Marlon Caceres",
-    "description": "Yükseklerde sanat, hassasiyet ve güven",
-    "fail": "Tarayıcınız video oynatmayı desteklemiyor.",
-    "videos": "Gösterilerimizi İzleyin"
+    "name": "Flying Marlon Crew",
+    "description": "Yüksekte sanat, hassasiyet ve güven",
+    "fail": "Tarayıcınız videoyu desteklemiyor.",
+    "videos": "Gösterilerimizin videolarını izle"
   },
   "founder": {
     "title": "Direktörümüz",
     "name": "Marlon Cáceres González",
-    "description": "Dünya çapında sahnelerde yüksek seviyeli uçan trapez gösterilerinin geliştirilmesiyle tanınan uluslararası üne sahip Şilili uçan trapez sanatçısı, yapımcı ve sanat yönetmeni.",
-    "more": "Daha fazlası",
+    "description": "Dünya çapındaki sahnelerde üst düzey uçan trapez gösterileri geliştirmesiyle uluslararası alanda tanınan Şilili uçan trapez sanatçısı, yapımcı ve sanat yönetmeni.",
+    "more": "Onun hakkında daha fazlası",
     "logros": [
       "Marlon Crew'un direktörü ve kurucusu",
       "🌍 Avrupa, Amerika ve diğer uluslararası pazarlarda prodüksiyonlar",
-      "🎪 Yüksek seviyeli uçan trapez gösterilerinin geliştirilmesi"
+      "🎪 Üst düzey uçan trapez gösterilerinin geliştirilmesi"
     ],
     "phrase": "“Uçmak bir gösteri değil, korkuya meydan okuyan bir sanattır.”",
-    "insta": "Instagram'ı Gör",
-    "bio": "Marlon Cáceres González, dünya genelinde yüksek seviyeli uçan trapez gösterilerinin geliştirilmesi ve prodüksiyonu konusundaki çalışmalarıyla uluslararası alanda tanınan Şilili bir uçan trapez sanatçısı, yapımcı ve sanat yönetmenidir. Marlon Crew'un lideri ve kurucusu olarak sanatsal vizyonunu Avrupa, Amerika ve diğer küresel pazarlardaki sahnelere, sirk gösterilerine ve uluslararası prodüksiyonlara taşımıştır.\n\nMarlon genç yaşlardan itibaren sirk sanatları alanında eğitim aldı ve teknik hassasiyet, aşırı koordinasyon ve sanatçılar arasında mutlak güven gerektiren uçan trapez disiplininde uzmanlaştı. Yıllar içinde yalnızca bir performans sanatçısı olarak değil, aynı zamanda bir yaratıcı ve yapımcı olarak da gelişti.\n\nÇalışmaları, farklı milliyetlerden sanatçıları bir araya getirerek uluslararası yüksek performanslı ekipler oluşturmasıyla öne çıkar.\n\nSanatsal çalışmalarının yanı sıra, teknik tasarım ve sahne mühendisliği süreçlerine de aktif olarak katılmaktadır.\n\nBugün sirk geleneğini çağdaş bir vizyonla birleştirerek sanatsal markasını genişletmeye devam etmektedir."
+    "insta": "Instagram'ı gör",
+    "bio": "Marlon Cáceres González, dünya çapında üst düzey uçan trapez gösterilerinin geliştirilmesi ve prodüksiyonu alanındaki çalışmalarıyla uluslararası düzeyde tanınan Şilili bir uçan trapez sanatçısı, yapımcı ve sanat yönetmenidir. Marlon Crew'un lideri ve kurucusu olarak sanatsal vizyonunu Avrupa, Amerika ve diğer küresel pazarlardaki sahnelere, sirk gösterilerine ve uluslararası prodüksiyonlara taşımıştır.\n\nMarlon çok küçük yaşlardan itibaren sirk sanatında eğitim aldı ve teknik hassasiyet, aşırı koordinasyon ve sanatçılar arasında mutlak güven gerektiren uçan trapez disiplininde uzmanlaştı. Yıllar içinde yalnızca bir icracı olarak değil, aynı zamanda bir yaratıcı ve yapımcı olarak da gelişti; teknik yeniliği, yapısal güvenliği ve çağdaş sirk estetiğini bir araya getiren tam gösteriler geliştirdi.\n\nÇalışmaları, farklı milletlerden sanatçıları bir araya getirerek hem büyük geleneksel sirklere hem de tiyatro prodüksiyonlarına ve modern gösterilere uyum sağlayabilen yüksek performanslı uluslararası ekipler oluşturmasıyla öne çıkar.\n\nSanatsal çalışmalarının yanı sıra Marlon, kullandığı aparatların teknik tasarımına ve sahne mühendisliğine de aktif olarak katılır; yapıları, rigging sistemlerini ve güvenlik düzenlerini denetler.\n\nBugün sirk geleneğini çağdaş bir vizyonla birleştirerek sanatsal markasını büyütmeye devam etmektedir."
   },
   "team": {
     "title": "Ekiplerimiz",
-    "subtitle": "The Flying Marlon Caceres",
-    "description": "Flying Cáceres'in her trapez grubu, yıllarca süren adanmışlık, yoğun eğitim ve uçuş tutkusunun bir sonucudur. Uluslararası düzeyde sanatçılardan oluşan ekiplerimiz, yüksek riskli rutinleri hassasiyet, senkronizasyon ve izleyiciyi her gösteride etkileyen zarafetle gerçekleştirmek üzere tasarlanmıştır.",
-    "gallery_title": "Mükemmeliyet Ekipleri"
+    "subtitle": "The Flying Marlon Crew",
+    "description": "Flying Marlon Crew'un her uçan trapez topluluğu; yıllar süren adanmışlığın, yoğun antrenmanın ve uçuş tutkusunun sonucudur. Uluslararası düzeyde sanatçılardan oluşan ekiplerimiz, yüksek riskli rutinleri hassasiyet, senkronizasyon ve her performansta izleyiciyi etkileyen bir zarafetle sergilemek için tasarlanmıştır.",
+    "gallery_title": "Mükemmellik ekipleri"
   },
   "costumes": {
-    "title": "Kostümler",
-    "gallery_title": "Kostümlerimiz",
-    "description": "Flying Cáceres’in her kostümü, yerleşik tasarımcımız tarafından, her gösterinin hareketini, kimliğini ve eşsiz ışıltısını vurgulamak için tasarlanır. Ayrıca dünya çapındaki gösterilerin vizyonuna uyum sağlayarak özel üretimler de yapıyoruz.",
-    "back": "ana sayfaya dön",
-    "viewer": "Kostüm görüntüleyici",
-    "select": "Kostüm seç",
+    "title": "Costumes",
+    "gallery_title": "Our Costumes",
+    "description": "Flying Marlon Crew'un her bir Costumes parçası, hareketi, kimliği ve her numaranın benzersiz ışıltısını öne çıkarmak için şirket içi tasarımcımız tarafından hazırlanır. Ayrıca dünyanın dört bir yanındaki gösterilerin vizyonuna uyum sağlayarak özel sipariş üretimler de yapıyoruz.",
+    "back": "Ana sayfaya dön",
+    "viewer": "Costumes görüntüleyici",
+    "select": "Costumes seç",
     "front": "Ön",
     "side": "Yan",
     "back_view": "Arka"
@@ -56,20 +56,20 @@
     "title": "Instagram sayfamızı ziyaret edin"
   },
   "props": {
-    "title": "Sertifikalı Sahne Aksesuarları ve Donanımları",
-    "description": "Flying Cáceres'in her sahne aksesuarı ve sistemi, teknik direktör Marlon Cáceres önderliğinde ekibimiz tarafından tasarlanır ve üretilir. Uluslararası sertifikalara uygun olarak en yüksek kalite ve güvenlik standartlarına bağlıyız. Askı yapılarından sahne öğelerine kadar her şey, çağdaş gösteri dünyasının taleplerini karşılamak üzere teknik hassasiyet ve estetik özenle hazırlanır.",
-    "gallery_title": "Uçuşun Ardındaki Detaylar: Aksesuarlarımız"
+    "title": "Sertifikalı Sahne Aksesuarları ve Aparatlar",
+    "description": "Flying Marlon Crew'un her aparat sistemi ve her sahne aksesuarı, Marlon Cáceres'in teknik yönetimi altında ekibimiz tarafından tasarlanır ve üretilir. Uluslararası sertifikalara uygun olarak en yüksek kalite ve güvenlik standartlarına bağlıyız. Askı yapılarından sahne unsurlarına kadar her şey, çağdaş gösterinin gereksinimlerine yanıt verecek şekilde teknik hassasiyet ve özenli estetikle tasarlanmıştır.",
+    "gallery_title": "Uçuşun Arkasında: Aksesuarlarımız"
   },
   "cta": {
-    "title": "Bizimle İletişime Geçin",
-    "description": "Üst düzey trapez sanatçılarına mı ihtiyacınız var? Hemen bizimle iletişime geçin",
+    "title": "Bize ulaşın",
+    "description": "Gösteriniz için üst düzey bir performans arıyorsanız hemen bizimle iletişime geçin.",
     "btn": "İletişim"
   },
   "footer": {
     "dev": "Geliştiren:",
     "href": "https://cirxoft.com",
-    "description": "Yükseklerde sanat, hassasiyet ve güven",
-    "title": "© 2025 Flying Cáceres",
+    "description": "Yüksekte sanat, hassasiyet ve güven",
+    "title": "© 2025 Flying Marlon Crew",
     "law": "® Tüm hakları saklıdır",
     "mail": "#",
     "contact": {
@@ -77,18 +77,18 @@
       "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
-      "whatsappMessage": "Merhaba, müsait olup olmadığınızı öğrenmek istiyorum. Teşekkürler."
+      "whatsappMessage": "Merhaba, müsait olup olmadığınızı öğrenmek istiyorum. Teşekkür ederim."
     },
     "social": {
-      "title": "Sosyal Medya Hesaplarımız"
+      "title": "Sosyal Ağlarımız"
     }
   },
   "gallery": {
     "loading": "Galeri yükleniyor..."
   },
   "notFound": {
-    "message": "Hoppala... bu sayfayı bulamadık.",
+    "message": "Oops... bu sayfayı bulamadık.",
     "backHome": "Ana sayfaya dön"
   },
-  "showMore": "daha fazla göster"
+  "showMore": "Daha fazla gör"
 }

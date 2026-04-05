@@ -1,75 +1,75 @@
 {
   "comming": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "Pròximament"
   },
   "nav": {
     "home": "inici",
     "team": "Equip",
-    "props": "Utileria",
-    "costumes": "Vestuari",
+    "props": "Utilleria",
+    "costumes": "Costumes",
     "contact": "Contacte"
   },
   "site": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "Art, precisió i confiança a les altures",
-    "name": "The Flying Marlon Caceres"
+    "name": "Flying Marlon Crew"
   },
   "hero": {
-    "name": "The Flying Marlon Caceres",
+    "name": "Flying Marlon Crew",
     "description": "Art, precisió i confiança a les altures",
     "fail": "El teu navegador no admet vídeo.",
-    "videos": "Mira les Nostres Actuacions"
+    "videos": "Veure vídeos dels nostres actes"
   },
   "founder": {
-    "title": "El Nostre Director",
+    "title": "El nostre Director",
     "name": "Marlon Cáceres González",
-    "description": "Trapecista volant, productor i director artístic xilè reconegut internacionalment pel desenvolupament d'actes de trapezi volant d'alt nivell en escenaris de tot el món.",
+    "description": "Trapezista volador, productor i director artístic xilè reconegut internacionalment pel desenvolupament d'actes de trapezi volador d'alt nivell en escenaris d'arreu del món.",
     "more": "Més sobre ell",
     "logros": [
       "Director i fundador de Marlon Crew",
       "🌍 Produccions a Europa, Amèrica i altres mercats internacionals",
-      "🎪 Desenvolupament d'actes de trapezi volant d'alt nivell"
+      "🎪 Desenvolupament d'actes de trapezi volador d'alt nivell"
     ],
-    "phrase": "«Voler no és un número, és un art que desafia la por.»",
+    "phrase": "“Volar no és un acte, és un art que desafia la por.”",
     "insta": "Veure Instagram",
-    "bio": "Marlon Cáceres González és un trapecista volant, productor i director artístic xilè reconegut internacionalment pel seu treball en el desenvolupament i producció d'actes de trapezi volant d'alt nivell arreu del món. Com a líder i fundador de Marlon Crew, ha portat la seva visió artística a escenaris, circs i produccions internacionals a Europa, Amèrica i altres mercats globals.\n\nDes de molt jove es va formar en l'art del circ, especialitzant-se en el trapezi volant.\n\nEl seu treball destaca per la creació d'equips internacionals d'alt rendiment.\n\nA més del seu treball artístic, participa activament en el disseny tècnic i l'enginyeria escènica dels seus aparells.\n\nActualment continua expandint la seva marca artística combinant la tradició circense amb una visió contemporània."
+    "bio": "Marlon Cáceres González és un trapezista volador, productor i director artístic xilè reconegut internacionalment per la seva feina en el desenvolupament i la producció d'actes de trapezi volador d'alt nivell arreu del món. Com a líder i fundador de Marlon Crew, ha portat la seva visió artística a escenaris, circs i produccions internacionals a Europa, Amèrica i altres mercats globals.\n\nDes de molt jove, Marlon es va formar en l'art del circ, especialitzant-se en el trapezi volador, una disciplina que combina precisió tècnica, coordinació extrema i confiança absoluta entre artistes. Amb els anys, va evolucionar no només com a intèrpret, sinó també com a creador i productor, desenvolupant actes complets que integren innovació tècnica, seguretat estructural i una estètica moderna del circ contemporani.\n\nLa seva feina destaca per la creació d'equips internacionals d'alt rendiment, reunint artistes de diferents nacionalitats i formant companyies capaces d'adaptar-se tant a grans circs tradicionals com a produccions teatrals i espectacles moderns.\n\nA més de la seva tasca artística, Marlon participa activament en el disseny tècnic i l'enginyeria escènica dels seus aparells, supervisant estructures, sistemes de rigging i configuracions de seguretat.\n\nAvui continua expandint la seva marca artística combinant tradició circense amb una visió contemporània."
   },
   "team": {
-    "title": "Els Nostres Equips",
-    "subtitle": "The Flying Marlon Caceres",
-    "description": "Cada troupe de trapezi de Flying Cáceres és el resultat d'anys de dedicació, entrenament rigorós i passió pel vol. Formades per artistes de nivell internacional, les nostres formacions estan dissenyades per executar rutines d'alt risc amb precisió, sincronització i una elegància que emociona el públic a cada actuació.",
+    "title": "Els nostres Equips",
+    "subtitle": "The Flying Marlon Crew",
+    "description": "Cada troupe de trapezi volador de Flying Marlon Crew és el resultat d'anys de dedicació, entrenament rigorós i passió pel vol. Formades per artistes de nivell internacional, les nostres alineacions estan dissenyades per executar rutines d'alt risc amb precisió, sincronització i una elegància que emociona el públic en cada actuació.",
     "gallery_title": "Equips d'excel·lència"
   },
   "costumes": {
-    "title": "Vestuari",
-    "gallery_title": "Els nostres vestuaris",
-    "description": "Cada vestuari de Flying Cáceres està dissenyat per la nostra creadora resident, pensat per ressaltar el moviment, la identitat i la brillantor única de cada número. També confeccionem a mida, adaptant-nos a la visió d'espectacles d'arreu del món.",
-    "back": "tornar a l'inici",
-    "viewer": "Visor de vestuari",
-    "select": "Seleccionar vestuari",
-    "front": "Davant",
+    "title": "Costumes",
+    "gallery_title": "Our Costumes",
+    "description": "Cada peça de Costumes de Flying Marlon Crew és dissenyada per la nostra creadora resident, pensada per realçar el moviment, la identitat i la brillantor única de cada número. També confeccionem peces a mida sota comanda, adaptant-nos a la visió d'espectacles d'arreu del món.",
+    "back": "Tornar a l'inici",
+    "viewer": "Visor de Costumes",
+    "select": "Seleccionar Costumes",
+    "front": "Front",
     "side": "Costat",
-    "back_view": "Darrere"
+    "back_view": "Esquena"
   },
   "insta": {
-    "title": "Visita el nostre instagram"
+    "title": "Visita el nostre Instagram"
   },
   "props": {
-    "title": "Utileria i Aparells Escènics Certificats",
-    "description": "Cada sistema i peça d'utileria de Flying Cáceres és dissenyat i fabricat pel nostre equip, sota la direcció tècnica de Marlon Cáceres. Ens comprometem amb els més alts estàndards de qualitat i seguretat, complint amb certificacions internacionals. Des d'estructures de suspensió fins a elements escènics, tot està pensat per respondre a les exigències de l'espectacle contemporani, combinant precisió tècnica i una estètica cuidada.",
-    "gallery_title": "Darrere del Vol: La Nostra Utileria"
+    "title": "Utilleria i Aparells Escènics Certificats",
+    "description": "Cada sistema d'aparells i peça d'utilleria de Flying Marlon Crew és dissenyat i fabricat pel nostre equip sota la direcció tècnica de Marlon Cáceres. Ens comprometem amb els estàndards més alts de qualitat i seguretat, complint certificacions internacionals. Des d'estructures de suspensió fins a elements escènics, tot està pensat per respondre a les exigències de l'espectacle contemporani, combinant precisió tècnica i una estètica cuidada.",
+    "gallery_title": "Darrere del Vol: La Nostra Utilleria"
   },
   "cta": {
     "title": "Contacta'ns",
-    "description": "Necessites trapezistes d'alt nivell? Contacta ara",
+    "description": "Si busques un acte d'alt nivell per al teu espectacle, contacta'ns ara.",
     "btn": "Contactar"
   },
   "footer": {
     "dev": "Desenvolupat per:",
     "href": "https://cirxoft.com",
     "description": "Art, precisió i confiança a les altures",
-    "title": "© 2025 Flying Cáceres",
+    "title": "© 2025 Flying Marlon Crew",
     "law": "® Tots els drets reservats",
     "mail": "#",
     "contact": {
@@ -78,18 +78,17 @@
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
       "whatsappMessage": "Hola, m'agradaria saber si esteu disponibles. Gràcies."
-
     },
     "social": {
       "title": "Les Nostres Xarxes"
     }
   },
   "gallery": {
-    "loading": "Carregant la galeria..."
+    "loading": "Carregant galeria..."
   },
   "notFound": {
-    "message": "Vaja... no hem pogut trobar aquesta pàgina.",
-    "backHome": "Torna a l'inici"
+    "message": "Oops... no hem pogut trobar aquesta pàgina.",
+    "backHome": "Tornar a l'inici"
   },
-  "showMore": "veure més"
+  "showMore": "Veure més"
 }

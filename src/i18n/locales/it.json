@@ -1,53 +1,53 @@
 {
   "comming": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "Prossimamente"
   },
   "nav": {
-    "home": "Home",
-    "team": "Squadra",
-    "props": "Attrezzi",
-    "costumes": "Costumi",
+    "home": "home",
+    "team": "Team",
+    "props": "Attrezzeria",
+    "costumes": "Costumes",
     "contact": "Contatto"
   },
   "site": {
-    "title": "The Flying Marlon Caceres",
-    "description": "Arte, precisione e fiducia in alta quota",
-    "name": "The Flying Marlon Caceres"
+    "title": "Flying Marlon Crew",
+    "description": "Arte, precisione e fiducia in alto",
+    "name": "Flying Marlon Crew"
   },
   "hero": {
-    "name": "The Flying Marlon Caceres",
-    "description": "Arte, precisione e fiducia in alta quota",
+    "name": "Flying Marlon Crew",
+    "description": "Arte, precisione e fiducia in alto",
     "fail": "Il tuo browser non supporta il video.",
-    "videos": "Guarda le Nostre Esibizioni"
+    "videos": "Guarda i video dei nostri numeri"
   },
   "founder": {
     "title": "Il Nostro Direttore",
     "name": "Marlon Cáceres González",
-    "description": "Trapezista volante, produttore e direttore artistico cileno riconosciuto a livello internazionale per lo sviluppo di numeri di trapezio volante di alto livello su palcoscenici di tutto il mondo.",
-    "more": "Scopri di più",
+    "description": "Trapezista volante, produttore e direttore artistico cileno riconosciuto a livello internazionale per lo sviluppo di numeri di trapezio volante di alto livello sui palcoscenici di tutto il mondo.",
+    "more": "Di più su di lui",
     "logros": [
       "Direttore e fondatore di Marlon Crew",
       "🌍 Produzioni in Europa, America e altri mercati internazionali",
       "🎪 Sviluppo di numeri di trapezio volante di alto livello"
     ],
-    "phrase": "«Volare non è un numero, è un’arte che sfida la paura.»",
+    "phrase": "“Volare non è un numero, è un'arte che sfida la paura.”",
     "insta": "Vedi Instagram",
-    "bio": "Marlon Cáceres González è un trapezista volante, produttore e direttore artistico cileno riconosciuto a livello internazionale per il suo lavoro nello sviluppo e nella produzione di numeri di trapezio volante di alto livello in tutto il mondo. Come leader e fondatore della Marlon Crew, ha portato la sua visione artistica su palcoscenici, circhi e produzioni internazionali in Europa, America e altri mercati globali.\n\nFin da giovane, Marlon si è formato nell’arte del circo, specializzandosi nel trapezio volante, una disciplina che combina precisione tecnica, coordinazione estrema e fiducia assoluta tra gli artisti. Nel corso degli anni si è evoluto non solo come interprete, ma anche come creatore e produttore, sviluppando numeri completi che integrano innovazione tecnica, sicurezza strutturale e un’estetica moderna del circo contemporaneo.\n\nIl suo lavoro si distingue per la creazione di team internazionali di alto livello, riunendo artisti di diverse nazionalità e formando compagnie capaci di adattarsi sia ai grandi circhi tradizionali sia a produzioni teatrali e spettacoli moderni.\n\nOltre al suo lavoro artistico, Marlon partecipa attivamente alla progettazione tecnica e all’ingegneria scenica delle sue attrezzature, supervisionando strutture, sistemi di rigging e configurazioni di sicurezza.\n\nOggi continua ad espandere il suo marchio artistico combinando la tradizione circense con una visione contemporanea."
+    "bio": "Marlon Cáceres González è un trapezista volante, produttore e direttore artistico cileno riconosciuto a livello internazionale per il suo lavoro nello sviluppo e nella produzione di numeri di trapezio volante di alto livello in tutto il mondo. In qualità di leader e fondatore di Marlon Crew, ha portato la sua visione artistica su palcoscenici, circhi e produzioni internazionali in Europa, America e altri mercati globali.\n\nFin da giovanissimo, Marlon si è formato nell'arte circense, specializzandosi nel trapezio volante, una disciplina che combina precisione tecnica, coordinazione estrema e fiducia assoluta tra gli artisti. Nel corso degli anni si è evoluto non solo come interprete, ma anche come creatore e produttore, sviluppando numeri completi che integrano innovazione tecnica, sicurezza strutturale ed un'estetica moderna del circo contemporaneo.\n\nIl suo lavoro si distingue per la creazione di team internazionali ad alte prestazioni, riunendo artisti di diverse nazionalità e formando compagnie capaci di adattarsi sia ai grandi circhi tradizionali sia a produzioni teatrali e spettacoli moderni.\n\nOltre al suo lavoro artistico, Marlon partecipa attivamente alla progettazione tecnica e all'ingegneria scenica dei suoi apparati, supervisionando strutture, sistemi di rigging e configurazioni di sicurezza.\n\nOggi continua ad espandere il suo marchio artistico combinando la tradizione circense con una visione contemporanea."
   },
   "team": {
-    "title": "Le Nostre Squadre",
-    "subtitle": "The Flying Marlon Caceres",
-    "description": "Ogni troupe di trapezio di Flying Cáceres è il risultato di anni di dedizione, allenamento rigoroso e passione per il volo. Composta da artisti di livello internazionale, le nostre formazioni sono progettate per eseguire numeri ad alto rischio con precisione, sincronizzazione ed eleganza, emozionando il pubblico ad ogni esibizione.",
-    "gallery_title": "Squadre d’Eccellenza"
+    "title": "I Nostri Team",
+    "subtitle": "The Flying Marlon Crew",
+    "description": "Ogni troupe di trapezio volante di Flying Marlon Crew è il risultato di anni di dedizione, allenamento rigoroso e passione per il volo. Composte da artisti di livello internazionale, le nostre formazioni sono progettate per eseguire routine ad alto rischio con precisione, sincronia ed un'eleganza che emoziona il pubblico in ogni esibizione.",
+    "gallery_title": "Team d'eccellenza"
   },
   "costumes": {
-    "title": "Costumi",
-    "gallery_title": "I nostri costumi",
-    "description": "Ogni costume di Flying Cáceres è progettato dalla nostra creatrice residente, pensato per esaltare il movimento, l'identità e la brillantezza unica di ogni numero. Realizziamo anche costumi su misura, adattandoci alla visione di spettacoli in tutto il mondo.",
-    "back": "torna alla home",
-    "viewer": "Visualizzatore di costumi",
-    "select": "Seleziona costume",
+    "title": "Costumes",
+    "gallery_title": "Our Costumes",
+    "description": "Ogni pezzo di Costumes di Flying Marlon Crew è progettato dalla nostra creatrice residente, pensato per esaltare il movimento, l'identità e la brillantezza unica di ogni numero. Realizziamo anche creazioni su richiesta, adattandoci alla visione di spettacoli in tutto il mondo.",
+    "back": "Torna alla home",
+    "viewer": "Visualizzatore di Costumes",
+    "select": "Seleziona Costumes",
     "front": "Fronte",
     "side": "Lato",
     "back_view": "Retro"
@@ -56,20 +56,20 @@
     "title": "Visita il nostro Instagram"
   },
   "props": {
-    "title": "Attrezzi ed Elementi Scenici Certificati",
-    "description": "Ogni attrezzo e sistema scenico di Flying Cáceres è progettato e realizzato dal nostro team, sotto la direzione tecnica di Marlon Cáceres. Ci impegniamo a rispettare i più alti standard di qualità e sicurezza, conformi alle certificazioni internazionali. Dalle strutture di sospensione agli elementi scenografici, tutto è pensato per soddisfare le esigenze degli spettacoli contemporanei, combinando precisione tecnica e un’estetica raffinata.",
-    "gallery_title": "Dietro il Volo: I Nostri Attrezzi"
+    "title": "Attrezzeria e Apparati Scenici Certificati",
+    "description": "Ogni sistema di apparati e ogni elemento di attrezzeria di Flying Marlon Crew è progettato e realizzato dal nostro team sotto la direzione tecnica di Marlon Cáceres. Ci impegniamo a rispettare i più alti standard di qualità e sicurezza, conformandoci alle certificazioni internazionali. Dalle strutture di sospensione agli elementi scenici, tutto è pensato per rispondere alle esigenze dello spettacolo contemporaneo, combinando precisione tecnica ed estetica curata.",
+    "gallery_title": "Dietro il Volo: La Nostra Attrezzeria"
   },
   "cta": {
     "title": "Contattaci",
-    "description": "Hai bisogno di trapezisti di alto livello? Contattaci subito",
-    "btn": "Contatto"
+    "description": "Se stai cercando un numero di alto livello per il tuo spettacolo, contattaci ora.",
+    "btn": "Contatta"
   },
   "footer": {
     "dev": "Sviluppato da:",
     "href": "https://cirxoft.com",
-    "description": "Arte, precisione e fiducia in alta quota",
-    "title": "© 2025 Flying Cáceres",
+    "description": "Arte, precisione e fiducia in alto",
+    "title": "© 2025 Flying Marlon Crew",
     "law": "® Tutti i diritti riservati",
     "mail": "#",
     "contact": {
@@ -84,11 +84,11 @@
     }
   },
   "gallery": {
-    "loading": "Caricamento della galleria..."
+    "loading": "Caricamento galleria..."
   },
   "notFound": {
     "message": "Ops... non siamo riusciti a trovare questa pagina.",
     "backHome": "Torna alla home"
   },
-  "showMore": "vedi di più"
+  "showMore": "Vedi di più"
 }

@@ -1,75 +1,75 @@
 {
   "comming": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "即将上线"
   },
   "nav": {
     "home": "首页",
     "team": "团队",
     "props": "道具",
-    "costumes": "服装",
+    "costumes": "Costumes",
     "contact": "联系"
   },
   "site": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "高空中的艺术、精准与信任",
-    "name": "The Flying Marlon Caceres"
+    "name": "Flying Marlon Crew"
   },
   "hero": {
-    "name": "The Flying Marlon Caceres",
+    "name": "Flying Marlon Crew",
     "description": "高空中的艺术、精准与信任",
-    "fail": "您的浏览器不支持视频播放。",
-    "videos": "观看我们的表演"
+    "fail": "您的浏览器不支持视频。",
+    "videos": "观看我们的表演视频"
   },
   "founder": {
-    "title": "我们的导演",
+    "title": "我们的总监",
     "name": "Marlon Cáceres González",
-    "description": "来自智利的空中飞人艺术家、制作人和艺术总监，在全球舞台上开发高水平飞人项目而享有国际声誉。",
+    "description": "来自智利的空中飞人艺术家、制作人和艺术总监，因在世界各地舞台上打造高水准飞人秋千节目而享誉国际。",
     "more": "了解更多",
     "logros": [
-      "Marlon Crew 的创始人兼导演",
-      "🌍 在欧洲、美洲及其他国际市场的演出制作",
-      "🎪 高水平飞人节目的开发"
+      "Marlon Crew 的总监兼创始人",
+      "🌍 在欧洲、美洲及其他国际市场开展制作",
+      "🎪 开发高水准飞人秋千节目"
     ],
-    "phrase": "“飞翔不仅是一种表演，更是一门挑战恐惧的艺术。”",
+    "phrase": "“飞翔不是一个节目，而是一门挑战恐惧的艺术。”",
     "insta": "查看 Instagram",
-    "bio": "Marlon Cáceres González 是一位来自智利的飞人艺术家、制作人和艺术总监，以在全球范围内开发和制作高水平飞人表演而闻名。作为 Marlon Crew 的创始人和领导者，他将自己的艺术理念带到了欧洲、美洲以及世界其他地区的舞台、马戏团和国际制作中。\n\n从年轻时开始，Marlon 就接受马戏艺术训练，并专注于飞人表演。这是一项需要技术精准、极高协调能力以及艺术家之间绝对信任的项目。\n\n他的工作以建立国际高水平团队而著称。\n\n除了艺术创作外，Marlon 还积极参与设备的技术设计和舞台工程。\n\n如今，他继续将传统马戏艺术与现代视觉理念相结合，不断发展自己的艺术品牌。"
+    "bio": "Marlon Cáceres González 是一位来自智利的空中飞人艺术家、制作人和艺术总监，因其在全球范围内开发和制作高水准飞人秋千节目而获得国际认可。作为 Marlon Crew 的领导者和创始人，他将自己的艺术愿景带到了欧洲、美洲及其他国际市场的舞台、马戏团和国际制作中。\n\nMarlon 从很小的时候就开始接受马戏艺术训练，专攻飞人秋千。这一项目结合了技术上的精准、极高的协调性以及演员之间绝对的信任。多年来，他不仅成长为一名表演者，也成长为一名创作者和制作人，打造出融合技术创新、结构安全以及现代当代马戏美学的完整节目。\n\n他的工作尤其突出的一点是打造国际化高水准团队，汇聚不同国籍的艺术家，组建能够适应大型传统马戏团、戏剧制作以及现代演出的团队。\n\n除了艺术工作之外，Marlon 还积极参与器械的技术设计与舞台工程，监督结构、rigging 系统以及安全配置。\n\n如今，他继续将马戏传统与当代视野相结合，不断拓展自己的艺术品牌。"
   },
   "team": {
     "title": "我们的团队",
-    "subtitle": "The Flying Marlon Caceres",
-    "description": "Flying Cáceres 的每支飞人团队都是多年奉献、严格训练和对飞行热情的结晶。由国际级艺术家组成，我们的编队设计用于高风险动作表演，精准同步，优雅动人，每一场演出都打动观众。",
+    "subtitle": "The Flying Marlon Crew",
+    "description": "Flying Marlon Crew 的每一支飞人秋千团队，都是多年投入、严格训练以及对飞翔热爱的成果。我们的阵容由国际级艺术家组成，旨在以精准、同步和优雅完成高风险节目，在每一次演出中打动观众。",
     "gallery_title": "卓越团队"
   },
   "costumes": {
-    "title": "服装",
-    "gallery_title": "我们的服装",
-    "description": "Flying Cáceres 的每一套服装均由我们的常驻设计师打造，旨在展现动作、个性以及每个节目的独特光彩。我们也提供定制服务，满足全球各类演出的创意需求。",
+    "title": "Costumes",
+    "gallery_title": "Our Costumes",
+    "description": "Flying Marlon Crew 的每一件 Costumes 作品都由我们的常驻设计师精心打造，旨在突出每个节目的动作、身份感与独特光彩。我们也接受定制，根据世界各地演出的构想进行制作。",
     "back": "返回首页",
-    "viewer": "服装查看器",
-    "select": "选择服装",
+    "viewer": "Costumes 查看器",
+    "select": "选择 Costumes",
     "front": "正面",
     "side": "侧面",
     "back_view": "背面"
   },
   "insta": {
-    "title": "关注我们的 Instagram"
+    "title": "访问我们的 Instagram"
   },
   "props": {
-    "title": "认证舞台道具与设备",
-    "description": "Flying Cáceres 的每件道具和设备均由我们的团队在 Marlon Cáceres 的技术指导下设计和制造。我们坚持最高质量和安全标准，符合国际认证。从悬挂结构到舞台元素，所有内容都为现代演出需求而打造，融合技术精准与美学。",
+    "title": "认证舞台道具与器械",
+    "description": "Flying Marlon Crew 的每一套器械系统和每一件舞台道具，均由我们的团队在 Marlon Cáceres 的技术指导下设计和制造。我们致力于最高标准的质量与安全，并符合国际认证要求。从悬挂结构到舞台元素，一切都旨在满足当代表演的需求，将技术精准与精致美学相结合。",
     "gallery_title": "飞翔背后：我们的道具"
   },
   "cta": {
     "title": "联系我们",
-    "description": "需要顶级飞人艺术家？现在就联系我们",
+    "description": "如果您正在寻找高水准节目加入您的演出，请立即联系我们。",
     "btn": "联系"
   },
   "footer": {
     "dev": "开发者：",
     "href": "https://cirxoft.com",
     "description": "高空中的艺术、精准与信任",
-    "title": "© 2025 Flying Cáceres",
+    "title": "© 2025 Flying Marlon Crew",
     "law": "® 版权所有",
     "mail": "#",
     "contact": {
@@ -77,17 +77,17 @@
       "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
-      "whatsappMessage": "你好，我想了解你们是否有空。谢谢。"
+      "whatsappMessage": "您好，我想了解你们是否有档期。谢谢。"
     },
     "social": {
-      "title": "关注我们"
+      "title": "我们的社交平台"
     }
   },
   "gallery": {
     "loading": "正在加载画廊..."
   },
   "notFound": {
-    "message": "哎呀……我们无法找到此页面。",
+    "message": "哎呀……我们找不到这个页面。",
     "backHome": "返回首页"
   },
   "showMore": "查看更多"

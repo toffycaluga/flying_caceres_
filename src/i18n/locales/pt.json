@@ -1,53 +1,53 @@
 {
   "comming": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "Em breve"
   },
   "nav": {
-    "home": "Início",
+    "home": "início",
     "team": "Equipe",
-    "props": "Cenografia",
-    "costumes": "Figurino",
+    "props": "Adereços",
+    "costumes": "Costumes",
     "contact": "Contato"
   },
   "site": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "Arte, precisão e confiança nas alturas",
-    "name": "The Flying Marlon Caceres"
+    "name": "Flying Marlon Crew"
   },
   "hero": {
-    "name": "The Flying Marlon Caceres",
+    "name": "Flying Marlon Crew",
     "description": "Arte, precisão e confiança nas alturas",
     "fail": "Seu navegador não suporta vídeo.",
-    "videos": "Assista Nossas Apresentações"
+    "videos": "Ver vídeos dos nossos atos"
   },
   "founder": {
     "title": "Nosso Diretor",
     "name": "Marlon Cáceres González",
-    "description": "Trapézista voador, produtor e diretor artístico chileno reconhecido internacionalmente pelo desenvolvimento de números de trapézio voador de alto nível em palcos de todo o mundo.",
+    "description": "Trapézista voador, produtor e diretor artístico chileno reconhecido internacionalmente pelo desenvolvimento de atos de trapézio voador de alto nível em palcos de todo o mundo.",
     "more": "Mais sobre ele",
     "logros": [
       "Diretor e fundador da Marlon Crew",
       "🌍 Produções na Europa, América e outros mercados internacionais",
-      "🎪 Desenvolvimento de números de trapézio voador de alto nível"
+      "🎪 Desenvolvimento de atos de trapézio voador de alto nível"
     ],
-    "phrase": "“Voar não é um número, é uma arte que desafia o medo.”",
+    "phrase": "“Voar não é um ato, é uma arte que desafia o medo.”",
     "insta": "Ver Instagram",
-    "bio": "Marlon Cáceres González é um trapézista voador, produtor e diretor artístico chileno reconhecido internacionalmente pelo seu trabalho no desenvolvimento e produção de números de trapézio voador de alto nível ao redor do mundo. Como líder e fundador da Marlon Crew, levou sua visão artística a palcos, circos e produções internacionais na Europa, América e outros mercados globais.\n\nDesde muito jovem, Marlon se formou na arte do circo, especializando-se no trapézio voador, uma disciplina que combina precisão técnica, coordenação extrema e confiança absoluta entre os artistas.\n\nSeu trabalho destaca-se pela criação de equipes internacionais de alto desempenho.\n\nAlém do seu trabalho artístico, Marlon participa ativamente do design técnico e da engenharia cênica de seus aparelhos.\n\nHoje continua expandindo sua marca artística combinando tradição circense com uma visão contemporânea."
+    "bio": "Marlon Cáceres González é um trapézista voador, produtor e diretor artístico chileno reconhecido internacionalmente por seu trabalho no desenvolvimento e na produção de atos de trapézio voador de alto nível em todo o mundo. Como líder e fundador da Marlon Crew, ele levou sua visão artística para palcos, circos e produções internacionais na Europa, América e outros mercados globais.\n\nDesde muito jovem, Marlon se formou na arte do circo, especializando-se no trapézio voador, uma disciplina que combina precisão técnica, coordenação extrema e confiança absoluta entre os artistas. Ao longo dos anos, evoluiu não apenas como intérprete, mas também como criador e produtor, desenvolvendo atos completos que integram inovação técnica, segurança estrutural e uma estética moderna do circo contemporâneo.\n\nSeu trabalho se destaca pela criação de equipes internacionais de alto desempenho, reunindo artistas de diferentes nacionalidades e formando companhias capazes de se adaptar tanto a grandes circos tradicionais quanto a produções teatrais e espetáculos modernos.\n\nAlém de seu trabalho artístico, Marlon participa ativamente do design técnico e da engenharia cênica de seus aparelhos, supervisionando estruturas, sistemas de rigging e configurações de segurança.\n\nHoje, continua expandindo sua marca artística ao combinar tradição circense com uma visão contemporânea."
   },
   "team": {
     "title": "Nossas Equipes",
-    "subtitle": "The Flying Marlon Caceres",
-    "description": "Cada trupe de trapézio da Flying Cáceres é resultado de anos de dedicação, treinamento rigoroso e paixão pelo voo. Composta por artistas de nível internacional, nossas formações são desenhadas para executar rotinas de alto risco com precisão, sincronia e uma elegância que emociona o público a cada apresentação.",
-    "gallery_title": "Equipes de Excelência"
+    "subtitle": "The Flying Marlon Crew",
+    "description": "Cada troupe de trapézio voador da Flying Marlon Crew é o resultado de anos de dedicação, treino rigoroso e paixão pelo voo. Compostas por artistas de nível internacional, nossas formações são projetadas para executar rotinas de alto risco com precisão, sincronia e uma elegância que emociona o público em cada apresentação.",
+    "gallery_title": "Equipes de excelência"
   },
   "costumes": {
-    "title": "Figurinos",
-    "gallery_title": "Nossos figurinos",
-    "description": "Cada figurino da Flying Cáceres é projetado por nossa criadora residente, pensado para destacar o movimento, a identidade e o brilho único de cada número. Também confeccionamos sob medida, adaptando-nos à visão de espetáculos ao redor do mundo.",
-    "back": "voltar ao início",
-    "viewer": "Visualizador de figurinos",
-    "select": "Selecionar figurino",
+    "title": "Costumes",
+    "gallery_title": "Our Costumes",
+    "description": "Cada peça de Costumes da Flying Marlon Crew é criada por nossa designer residente, pensada para realçar o movimento, a identidade e o brilho único de cada número. Também confeccionamos peças sob encomenda, adaptando-nos à visão de espetáculos em todo o mundo.",
+    "back": "Voltar ao início",
+    "viewer": "Visualizador de Costumes",
+    "select": "Selecionar Costumes",
     "front": "Frente",
     "side": "Lado",
     "back_view": "Costas"
@@ -56,20 +56,20 @@
     "title": "Visite nosso Instagram"
   },
   "props": {
-    "title": "Cenografia e Equipamentos Cênicos Certificados",
-    "description": "Cada sistema e peça cenográfica da Flying Cáceres é projetado e fabricado pela nossa equipe sob direção técnica de Marlon Cáceres. Comprometemo-nos com os mais altos padrões de qualidade e segurança, cumprindo certificações internacionais. Desde estruturas de suspensão até elementos cênicos, tudo é pensado para atender às exigências do espetáculo contemporâneo, aliando precisão técnica e estética refinada.",
-    "gallery_title": "Por Trás do Voo: Nossa Cenografia"
+    "title": "Adereços e Aparelhos Cênicos Certificados",
+    "description": "Cada sistema de aparelho e cada peça de adereço da Flying Marlon Crew é projetado e fabricado por nossa equipe sob a direção técnica de Marlon Cáceres. Temos compromisso com os mais altos padrões de qualidade e segurança, cumprindo certificações internacionais. De estruturas de suspensão a elementos cênicos, tudo é pensado para responder às exigências do espetáculo contemporâneo, combinando precisão técnica e estética refinada.",
+    "gallery_title": "Por Trás do Voo: Nossos Adereços"
   },
   "cta": {
-    "title": "Entre em Contato",
-    "description": "Precisa de trapezistas de alto nível? Fale conosco agora",
+    "title": "Entre em contato",
+    "description": "Se você procura um ato de alto nível para o seu espetáculo, entre em contato agora.",
     "btn": "Contato"
   },
   "footer": {
     "dev": "Desenvolvido por:",
     "href": "https://cirxoft.com",
     "description": "Arte, precisão e confiança nas alturas",
-    "title": "© 2025 Flying Cáceres",
+    "title": "© 2025 Flying Marlon Crew",
     "law": "® Todos os direitos reservados",
     "mail": "#",
     "contact": {
@@ -77,18 +77,18 @@
       "phone": "16179183939",
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
-      "whatsappMessage": "Olá, gostaria de saber se estão disponíveis. Obrigado."
+      "whatsappMessage": "Olá, gostaria de saber se vocês estão disponíveis. Obrigado."
     },
     "social": {
       "title": "Nossas Redes"
     }
   },
   "gallery": {
-    "loading": "Carregando a galeria..."
+    "loading": "Carregando galeria..."
   },
   "notFound": {
     "message": "Ops... não conseguimos encontrar esta página.",
-    "backHome": "Voltar para a página inicial"
+    "backHome": "Voltar ao início"
   },
-  "showMore": "ver mais"
+  "showMore": "Ver mais"
 }

@@ -1,53 +1,53 @@
 {
   "comming": {
-    "title": "The Flying Marlon Caceres",
+    "title": "Flying Marlon Crew",
     "description": "Coming soon"
   },
   "nav": {
-    "home": "Home",
+    "home": "home",
     "team": "Team",
     "props": "Props",
     "costumes": "Costumes",
     "contact": "Contact"
   },
   "site": {
-    "title": "The Flying Marlon Caceres",
-    "description": "Art, precision, and trust at great heights",
-    "name": "The Flying Marlon Caceres"
+    "title": "Flying Marlon Crew",
+    "description": "Art, precision, and confidence in the air",
+    "name": "Flying Marlon Crew"
   },
   "hero": {
-    "name": "The Flying Marlon Caceres",
-    "description": "Art, precision, and trust at great heights",
+    "name": "Flying Marlon Crew",
+    "description": "Art, precision, and confidence in the air",
     "fail": "Your browser does not support video.",
-    "videos": "Watch Our Shows"
+    "videos": "Watch videos of our acts"
   },
   "founder": {
     "title": "Our Director",
     "name": "Marlon Cáceres González",
-    "description": "Chilean flying trapeze artist, producer, and artistic director internationally recognized for developing high-level flying trapeze acts on stages around the world.",
+    "description": "Chilean flying trapeze artist, producer, and artistic director internationally recognized for developing high-level flying trapeze acts for stages around the world.",
     "more": "More about him",
     "logros": [
       "Director and founder of Marlon Crew",
       "🌍 Productions in Europe, the Americas, and other international markets",
       "🎪 Development of high-level flying trapeze acts"
     ],
-    "phrase": "“Flying is not just an act, it is an art that challenges fear.”",
+    "phrase": "“Flying is not an act, it is an art that challenges fear.”",
     "insta": "View Instagram",
-    "bio": "Marlon Cáceres González is a Chilean flying trapeze artist, producer, and artistic director internationally recognized for his work developing and producing high-level flying trapeze acts around the world. As the leader and founder of Marlon Crew, he has brought his artistic vision to stages, circuses, and international productions across Europe, the Americas, and other global markets.\n\nFrom a young age, Marlon trained in the art of circus, specializing in the flying trapeze — a discipline that combines technical precision, extreme coordination, and absolute trust between performers. Over the years, he evolved not only as a performer but also as a creator and producer, developing complete acts that integrate technical innovation, structural safety, and a modern contemporary circus aesthetic.\n\nHis work stands out for building high-performance international teams, bringing together artists from different nationalities and forming companies capable of adapting to both large traditional circuses and modern theatrical productions.\n\nIn addition to his artistic work, Marlon actively participates in the technical design and stage engineering of his apparatus, supervising structures, rigging systems, and safety configurations.\n\nToday he continues expanding his artistic brand by combining circus tradition with a contemporary vision."
+    "bio": "Marlon Cáceres González is a Chilean flying trapeze artist, producer, and artistic director internationally recognized for his work in the development and production of high-level flying trapeze acts around the world. As the leader and founder of Marlon Crew, he has brought his artistic vision to stages, circuses, and international productions across Europe, the Americas, and other global markets.\n\nFrom a very young age, Marlon trained in the art of circus, specializing in flying trapeze, a discipline that combines technical precision, extreme coordination, and absolute trust between artists. Over the years, he evolved not only as a performer, but also as a creator and producer, developing complete acts that integrate technical innovation, structural safety, and a modern contemporary circus aesthetic.\n\nHis work stands out for the creation of high-performance international teams, bringing together artists of different nationalities and building companies capable of adapting to both major traditional circuses and theatrical productions and modern shows.\n\nIn addition to his artistic work, Marlon actively participates in the technical design and stage engineering of his apparatus, supervising structures, rigging systems, and safety configurations.\n\nToday, he continues to expand his artistic brand by combining circus tradition with a contemporary vision."
   },
   "team": {
     "title": "Our Teams",
-    "subtitle": "The Flying Marlon Caceres",
-    "description": "Every Flying Cáceres trapeze troupe is the result of years of dedication, intense training, and a passion for flight. Made up of world-class artists, our formations are crafted to deliver high-risk routines with precision, timing, and elegance that moves audiences with every performance.",
-    "gallery_title": "Elite Teams"
+    "subtitle": "The Flying Marlon Crew",
+    "description": "Each flying trapeze troupe of Flying Marlon Crew is the result of years of dedication, rigorous training, and passion for flight. Made up of internationally renowned artists, our lineups are designed to perform high-risk routines with precision, synchronization, and an elegance that moves audiences in every performance.",
+    "gallery_title": "Teams of excellence"
   },
   "costumes": {
     "title": "Costumes",
     "gallery_title": "Our Costumes",
-    "description": "Each Flying Cáceres costume is designed by our resident creator, crafted to enhance movement, identity, and the unique brilliance of every act. We also create custom pieces, adapting to shows worldwide.",
-    "back": "back to home",
-    "viewer": "Costume viewer",
-    "select": "Select costume",
+    "description": "Each costume piece by Flying Marlon Crew is designed by our resident creator, conceived to enhance the movement, identity, and unique brilliance of every act. We also create custom pieces on request, adapting to the vision of shows all around the world.",
+    "back": "Back to home",
+    "viewer": "Costumes viewer",
+    "select": "Select costumes",
     "front": "Front",
     "side": "Side",
     "back_view": "Back"
@@ -56,20 +56,20 @@
     "title": "Visit our Instagram"
   },
   "props": {
-    "title": "Certified Props & Stage Equipment",
-    "description": "Every apparatus and piece of stage equipment at Flying Cáceres is crafted by our team under the technical direction of Marlon Cáceres. We uphold the highest standards of quality and safety, meeting international certifications. From suspension structures to theatrical elements, everything is built to meet the demands of modern performance, blending technical precision with refined aesthetics.",
+    "title": "Certified Stage Props and Apparatus",
+    "description": "Each apparatus system and prop piece of Flying Marlon Crew is designed and manufactured by our team under the technical direction of Marlon Cáceres. We are committed to the highest standards of quality and safety, meeting international certifications. From suspension structures to stage elements, everything is conceived to meet the demands of contemporary performance, combining technical precision with refined aesthetics.",
     "gallery_title": "Behind the Flight: Our Props"
   },
   "cta": {
-    "title": "Get in Touch",
-    "description": "Looking for top-tier trapeze artists? Contact us today",
+    "title": "Contact us",
+    "description": "If you are looking for a high-level act for your show, contact us now.",
     "btn": "Contact"
   },
   "footer": {
     "dev": "Developed by:",
     "href": "https://cirxoft.com",
-    "description": "Art, precision, and trust at great heights",
-    "title": "© 2025 Flying Cáceres",
+    "description": "Art, precision, and confidence in the air",
+    "title": "© 2025 Flying Marlon Crew",
     "law": "® All rights reserved",
     "mail": "#",
     "contact": {
@@ -78,18 +78,17 @@
       "mail": "marlonceresgonzalez@gmail.com",
       "wsp": "WhatsApp",
       "whatsappMessage": "Hello, I would like to know if you are available. Thank you."
-
     },
     "social": {
-      "title": "Follow Us"
+      "title": "Our Social Media"
     }
   },
   "gallery": {
     "loading": "Loading gallery..."
   },
   "notFound": {
-    "message": "Oops... we couldn't find this page.",
-    "backHome": "Go back to home"
+    "message": "Oops... we could not find this page.",
+    "backHome": "Back to home"
   },
-  "showMore": "see more"
+  "showMore": "See more"
 }
