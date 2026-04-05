@@ -1,33 +1,114 @@
 ---
 import "@fontsource-variable/onest";
-
-// import Header from "../components/Header.astro";
-// import Header2 from "../components/Header2.astro";
-
 import Footer from "../components/Footer.astro";
 import NavMenu from "@/components/NavMenu.astro";
 import { ViewTransitions } from "astro:transitions";
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
-import Languages from "@/components/Languages.astro";
-import Loader from "@/components/Loader.astro";
 
 const lang = getLangFromUrl(Astro.url);
-
-// Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
+
+const siteUrl = "https://theflyingmarlon.com"; // cambia esto
+const currentPath = Astro.url.pathname;
+const currentUrl = new URL(currentPath, siteUrl).toString();
+
+// Ajusta según tus rutas reales
+const supportedLanguages = [
+  "es",
+  "en_gb",
+  "en_us",
+  "ar",
+  "ca",
+  "de",
+  "fr",
+  "it",
+  "pt",
+  "tr",
+  "zh"
+];
+
+function buildLangUrl(locale: string) {
+  if (locale === "es") return `${siteUrl}/`;
+  return `${siteUrl}/${locale}/`;
+}
+
+const pageTitle = i18n.site.title;
+const pageDescription = i18n.site.description;
+const ogImage = `${siteUrl}/og-image.png`; // crea esta imagen
+const canonical = currentUrl;
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Flying Marlon Crew",
+  url: siteUrl,
+  logo: `${siteUrl}/logo.png`,
+  image: `${siteUrl}/logo.png`,
+  sameAs: [
+    "https://www.instagram.com//theflyingmarloncrew"
+  ],
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      telephone: "+16179183939",
+      email: "marlonceresgonzalez@gmail.com",
+      availableLanguage: ["es", "en", "fr", "it", "pt", "de", "ca", "tr", "ar", "zh"]
+    }
+  ]
+};
+
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Flying Marlon Crew",
+  url: siteUrl,
+  inLanguage: lang
+};
 ---
 
 <!doctype html>
 <html lang={lang}>
   <head>
     <meta charset="UTF-8" />
-    <meta name="description" content={i18n.site.description} />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index,follow" />
     <meta name="generator" content={Astro.generator} />
-    <title>{i18n.site.title}</title>
+
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/png" href="/logo.png" />
+
+    {supportedLanguages.map((locale) => (
+      <link
+        rel="alternate"
+        hreflang={locale === "en_us" ? "en-US" : locale === "en_gb" ? "en-GB" : locale}
+        href={buildLangUrl(locale)}
+      />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={`${siteUrl}/`} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="Flying Marlon Crew" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content={lang === "es" ? "es_ES" : lang === "en_us" ? "en_US" : lang === "en_gb" ? "en_GB" : lang} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(organizationJsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)} />
+
     <ViewTransitions />
+
     <style>
       .gradient {
         background: linear-gradient(
@@ -36,12 +117,13 @@ const i18n = getI18N({ currentLocale: lang });
           rgba(23, 39, 5, 0.5) 100%
         );
       }
+
       .gradient-color {
         background: linear-gradient(
           90deg,
           rgba(0, 0, 0, 0.8) 0%,
-          /* negro profundo */ rgba(0, 100, 70, 0.6) 50%,
-          /* esmeralda oscuro translúcido */ rgba(212, 175, 55, 0.4) 100%
+          rgba(0, 100, 70, 0.6) 50%,
+          rgba(212, 175, 55, 0.4) 100%
         );
       }
     </style>
@@ -49,72 +131,50 @@ const i18n = getI18N({ currentLocale: lang });
 
   <body
     class="leading-normal tracking-normal text-white gradient-color"
-    style="font-family: 'Source Sans Pro', sans-serif;"
+    style="font-family: 'Onest Variable', 'Source Sans Pro', sans-serif;"
   >
-    <!--Nav-->
     <NavMenu />
-
-    <!--Hero-->
     <slot />
-
-    <!--Footer-->
     <Footer />
 
     <script type="module" is:inline>
-      /*Toggle dropdown list*/
-      /*https://gist.github.com/slavapas/593e8e50cf4cc16ac972afcbad4f70c8*/
-
-      var navMenuDiv = document.getElementById("nav-content");
-      var navMenu = document.getElementById("nav-toggle");
+      const navMenuDiv = document.getElementById("nav-content");
+      const navMenu = document.getElementById("nav-toggle");
 
       document.onclick = check;
-      function check(e) {
-        var target = (e && e.target) || (event && event.srcElement);
 
-        //Nav Menu
+      function check(e) {
+        const target = (e && e.target) || (event && event.srcElement);
+
         if (!checkParent(target, navMenuDiv)) {
-          // click NOT on the menu
           if (checkParent(target, navMenu)) {
-            // click on the link
-            if (navMenuDiv.classList.contains("hidden")) {
-              navMenuDiv.classList.remove("hidden");
-            } else {
-              navMenuDiv.classList.add("hidden");
-            }
+            navMenuDiv.classList.toggle("hidden");
           } else {
-            // click both outside link and outside menu, hide menu
             navMenuDiv.classList.add("hidden");
           }
         }
       }
+
       function checkParent(t, elm) {
-        while (t.parentNode) {
-          if (t == elm) {
-            return true;
-          }
+        while (t?.parentNode) {
+          if (t === elm) return true;
           t = t.parentNode;
         }
         return false;
       }
+
       function hideLoader() {
         const loader = document.getElementById("global-loader");
         if (loader) {
           loader.classList.remove("opacity-100");
           loader.classList.add("opacity-0");
           loader.style.pointerEvents = "none";
-          setTimeout(() => {
-            loader.remove();
-            console.log("🧼 Loader ocultado");
-          }, 500);
+          setTimeout(() => loader.remove(), 500);
         }
       }
 
-      // Si es la primera carga
       window.addEventListener("load", hideLoader);
-
-      // Si vuelves al index con una transición (astro:after-swap)
       document.addEventListener("astro:after-swap", () => {
-        // Espera un tick para asegurarte de que el loader existe
         setTimeout(hideLoader, 50);
       });
     </script>

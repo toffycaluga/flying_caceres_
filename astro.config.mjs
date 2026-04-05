@@ -7,6 +7,7 @@ import react from "@astrojs/react";
 import path from 'path';
 
 export default defineConfig({
+  site:"https://theflyingmarlon.com",
   output: "static",
   // adapter: vercel({
   //   webAnalytics: {
@@ -20,6 +21,7 @@ export default defineConfig({
     react({
       include: ['**/react/*'],
     }),
+    sitemap(),
   ],
   i18n: {
     defaultLocale: 'es',
