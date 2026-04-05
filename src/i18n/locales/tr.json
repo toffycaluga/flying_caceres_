@@ -90,5 +90,6 @@
     "message": "Oops... bu sayfayı bulamadık.",
     "backHome": "Ana sayfaya dön"
   },
-  "showMore": "Daha fazla gör"
+  "showMore": "Daha fazla gör",
+  "loading": "Yükleniyor..."
 }

@@ -90,5 +90,6 @@
     "message": "Oops... we could not find this page.",
     "backHome": "Back to home"
   },
-  "showMore": "See more"
+  "showMore": "See more",
+  "loading": "Loading..."
 }

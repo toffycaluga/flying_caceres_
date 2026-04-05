@@ -90,5 +90,6 @@
     "message": "哎呀……我们找不到这个页面。",
     "backHome": "返回首页"
   },
-  "showMore": "查看更多"
+  "showMore": "查看更多",
+  "loading": "加载中..."
 }

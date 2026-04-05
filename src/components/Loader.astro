@@ -1,5 +1,11 @@
 ---
-const { loadingText = "Cargando..." } = Astro.props;
+import { getLangFromUrl } from "@/i18n/utils";
+import { getI18N } from "@/i18n/index.ts";
+
+const lang = getLangFromUrl(Astro.url);
+const i18n = getI18N({ currentLocale: lang });
+
+const { loadingText = i18n.loading } = Astro.props;
 ---
 
 <div
@@ -9,7 +15,7 @@ const { loadingText = "Cargando..." } = Astro.props;
   <div class="loader-logo-wrap">
     <img
       src="/logo.png"
-      alt="Flying Cáceres"
+      alt="Flying Marlon Crew"
       class="loader-logo"
     />
     <div class="loader-glow"></div>

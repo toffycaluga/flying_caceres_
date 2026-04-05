@@ -90,5 +90,6 @@
     "message": "Ups... wir konnten diese Seite nicht finden.",
     "backHome": "Zurück zur Startseite"
   },
-  "showMore": "Mehr sehen"
+  "showMore": "Mehr sehen",
+  "loading": "Wird geladen..."
 }

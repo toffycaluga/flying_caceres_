@@ -90,5 +90,6 @@
     "message": "Oops... no hem pogut trobar aquesta pàgina.",
     "backHome": "Tornar a l'inici"
   },
-  "showMore": "Veure més"
+  "showMore": "Veure més",
+  "loading": "Carregant..."
 }
