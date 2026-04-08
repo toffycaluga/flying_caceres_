@@ -15,9 +15,24 @@ import VideoPlayer from "@/components/VideoPlayer.astro";
 
 const folder = "videos"; // o el nombre correcto si cambia
 const videos = await getVideosFromS3(folder);
+
+const base = lang === "es" ? "" : `/${lang}`;
+const urlBack = `${base}/`;
 ---
 
 <VideoLayout title="Videos">
+     <div class=" bg-white flex flex-wrap flex-col-reverse sm:flex-row">
+        <div class="bg-white w-full sm:w-1/2 p-6 mt-6">
+          <a
+            href={urlBack}
+            data-swing-link
+            data-astro-reload
+            class="mt-2 inline-block bg-emerald-600 text-white px-4 py-2 rounded-full hover:bg-emerald-700 transition"
+          >
+            {i18n.costumes.back}
+          </a>
+        </div>
+      </div>
     <section class="bg-white text center py-8">
         {
             videos.length === 0 ? (

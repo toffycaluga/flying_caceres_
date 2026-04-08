@@ -5,6 +5,7 @@ import NavMenu from "@/components/NavMenu.astro";
 import { ViewTransitions } from "astro:transitions";
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
+import SwingTransition from "@/components/SwingTransition.astro";
 
 const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
@@ -25,7 +26,7 @@ const supportedLanguages = [
   "it",
   "pt",
   "tr",
-  "zh"
+  "zh",
 ];
 
 function buildLangUrl(locale: string) {
@@ -45,18 +46,27 @@ const organizationJsonLd = {
   url: siteUrl,
   logo: `${siteUrl}/logo.png`,
   image: `${siteUrl}/logo.png`,
-  sameAs: [
-    "https://www.instagram.com//theflyingmarloncrew"
-  ],
+  sameAs: ["https://www.instagram.com//theflyingmarloncrew"],
   contactPoint: [
     {
       "@type": "ContactPoint",
       contactType: "customer support",
       telephone: "+16179183939",
       email: "marlonceresgonzalez@gmail.com",
-      availableLanguage: ["es", "en", "fr", "it", "pt", "de", "ca", "tr", "ar", "zh"]
-    }
-  ]
+      availableLanguage: [
+        "es",
+        "en",
+        "fr",
+        "it",
+        "pt",
+        "de",
+        "ca",
+        "tr",
+        "ar",
+        "zh",
+      ],
+    },
+  ],
 };
 
 const websiteJsonLd = {
@@ -64,7 +74,7 @@ const websiteJsonLd = {
   "@type": "WebSite",
   name: "Flying Marlon Crew",
   url: siteUrl,
-  inLanguage: lang
+  inLanguage: lang,
 };
 ---
 
@@ -82,13 +92,17 @@ const websiteJsonLd = {
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/png" href="/logo.png" />
 
-    {supportedLanguages.map((locale) => (
-      <link
-        rel="alternate"
-        hreflang={locale === "en_us" ? "en-US" : locale === "en_gb" ? "en-GB" : locale}
-        href={buildLangUrl(locale)}
-      />
-    ))}
+    {
+      supportedLanguages.map((locale) => (
+        <link
+          rel="alternate"
+          hreflang={
+            locale === "en_us" ? "en-US" : locale === "en_gb" ? "en-GB" : locale
+          }
+          href={buildLangUrl(locale)}
+        />
+      ))
+    }
     <link rel="alternate" hreflang="x-default" href={`${siteUrl}/`} />
 
     <meta property="og:type" content="website" />
@@ -97,17 +111,32 @@ const websiteJsonLd = {
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content="Flying Marlon Crew" />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:locale" content={lang === "es" ? "es_ES" : lang === "en_us" ? "en_US" : lang === "en_gb" ? "en_GB" : lang} />
+    <meta
+      property="og:locale"
+      content={lang === "es"
+        ? "es_ES"
+        : lang === "en_us"
+          ? "en_US"
+          : lang === "en_gb"
+            ? "en_GB"
+            : lang}
+    />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={pageDescription} />
     <meta name="twitter:image" content={ogImage} />
 
-    <script type="application/ld+json" set:html={JSON.stringify(organizationJsonLd)} />
-    <script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)} />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(organizationJsonLd)}
+    />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(websiteJsonLd)}
+    />
 
-    <ViewTransitions />
+    <!-- <ViewTransitions /> -->
 
     <style>
       .gradient {
@@ -136,6 +165,7 @@ const websiteJsonLd = {
     <NavMenu />
     <slot />
     <Footer />
+    <SwingTransition />
 
     <script type="module" is:inline>
       const navMenuDiv = document.getElementById("nav-content");

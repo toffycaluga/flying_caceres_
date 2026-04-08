@@ -1,0 +1,148 @@
+---
+
+---
+
+<div id="swing-transition" aria-hidden="true">
+  <div id="swing-sprite"></div>
+</div>
+
+<style>
+  #swing-transition {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    pointer-events: none;
+    overflow: hidden;
+    opacity: 0;
+  }
+
+  #swing-transition.is-visible {
+    opacity: 1;
+    background: rgba(0, 0, 0, 0.08);
+  }
+
+  #swing-sprite {
+    position: absolute;
+    top: 250;
+    left: -512px;
+    width: 512px;
+    height: 512px;
+    background-image: url("/sprites/swing-sprite.png");
+    background-repeat: no-repeat;
+    background-size: 1536px 512px;
+    background-position: 0 0;
+    will-change: transform, background-position;
+  }
+
+  #swing-transition.is-animating #swing-sprite {
+    animation: swing-move 1000ms ease-in-out forwards;
+  }
+
+  @keyframes swing-move {
+    0% {
+      transform: translate3d(0, -20px, 0) rotate(-18deg);
+    }
+    25% {
+      transform: translate3d(25vw, 20px, 0) rotate(-8deg);
+    }
+    50% {
+      transform: translate3d(50vw, 60px, 0) rotate(0deg);
+    }
+    75% {
+      transform: translate3d(75vw, 20px, 0) rotate(8deg);
+    }
+    100% {
+      transform: translate3d(120vw, -20px, 0) rotate(18deg);
+    }
+  }
+
+  @media (max-width: 768px) {
+    #swing-sprite {
+      width: 220px;
+      height: 220px;
+      left: -220px;
+      background-size: 660px 220px;
+    }
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    function initSwingTransition() {
+      const overlay = document.getElementById("swing-transition");
+      const sprite = document.getElementById("swing-sprite");
+
+      if (!overlay || !sprite) {
+        console.log("Swing: no encontré overlay o sprite");
+        return;
+      }
+
+      const links = document.querySelectorAll("a[data-swing-link]");
+      console.log("Swing: links encontrados =", links.length);
+
+      if (!links.length) return;
+
+      let isRunning = false;
+
+      const isInternalLink = (link) => {
+        const href = link.getAttribute("href");
+        if (!href) return false;
+        if (href.startsWith("#")) return false;
+        if (href.startsWith("mailto:")) return false;
+        if (href.startsWith("tel:")) return false;
+        if (link.target === "_blank") return false;
+
+        const url = new URL(href, window.location.origin);
+        return url.origin === window.location.origin;
+      };
+
+      const showFrame = (frameIndex) => {
+        const frameWidth = sprite.offsetWidth;
+        const x = -(frameIndex * frameWidth);
+        sprite.style.backgroundPosition = `${x}px 0`;
+        console.log("Swing: frame", frameIndex, "position", x);
+      };
+
+      const playFrames = () => {
+        showFrame(0);
+        setTimeout(() => showFrame(1), 200);
+        setTimeout(() => showFrame(2), 400);
+        setTimeout(() => showFrame(1), 600);
+        setTimeout(() => showFrame(0), 800);
+        setTimeout(() => showFrame(1), 1000);
+        setTimeout(() => showFrame(2), 1200);
+      };
+      document.addEventListener(
+        "click",
+        (event) => {
+          const link = event.target.closest("a[data-swing-link]");
+          if (!link) return;
+          if (!isInternalLink(link)) return;
+          if (isRunning) return;
+
+          const href = link.href;
+          if (!href || href === window.location.href) return;
+
+          event.preventDefault();
+          isRunning = true;
+
+          console.log("Swing: click detectado en", href);
+
+          overlay.classList.add("is-visible", "is-animating");
+          playFrames();
+
+          setTimeout(() => {
+            window.location.href = href;
+          }, 850);
+        },
+        { passive: false },
+      );
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initSwingTransition);
+    } else {
+      initSwingTransition();
+    }
+  })();
+</script>

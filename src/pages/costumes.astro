@@ -41,14 +41,9 @@ const costumeItems = costumeSlugs.map((slug) => ({
     back: `${S3_BASE}/${slug}/back.webp`,
   },
 }));
-
-
 ---
 
-<Pages
-  instaData={instaData}
-  title="Costumes"
->
+<Pages instaData={instaData} title="Costumes">
   <section class="bg-white py-8">
     <div class="container max-w-6xl mx-auto ani-left px-4 md:px-8">
       <h1
@@ -58,7 +53,8 @@ const costumeItems = costumeSlugs.map((slug) => ({
       </h1>
 
       <div class="w-full mb-4">
-        <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
+        <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t">
+        </div>
       </div>
 
       <div class="flex flex-wrap items-center">
@@ -83,6 +79,8 @@ const costumeItems = costumeSlugs.map((slug) => ({
         <div class="w-full sm:w-1/2 p-6 mt-2">
           <a
             href={urlBack}
+            data-swing-link
+            data-astro-reload
             class="inline-block bg-emerald-600 text-white px-4 py-2 rounded-full hover:bg-emerald-700 transition"
           >
             {i18n.costumes.back}

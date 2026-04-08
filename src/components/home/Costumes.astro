@@ -14,9 +14,7 @@ const base = lang === "es" ? "" : `/${lang}`;
   class="bg-white py-5 sm:py-7"
 >
   <div class="container mx-auto max-w-6xl px-4 sm:px-6">
-    <div
-      class="animate-fade-right overflow-hidden rounded-[2rem]  bg-white "
-    >
+    <div class="animate-fade-right overflow-hidden rounded-[2rem] bg-white">
       <div class="grid items-center gap-0 lg:grid-cols-[1.05fr_0.95fr]">
         <!-- Texto -->
         <div class="order-2 lg:order-1 p-5 sm:p-6 lg:p-8">
@@ -36,7 +34,8 @@ const base = lang === "es" ? "" : `/${lang}`;
 
             <div
               class="mt-4 h-1 w-24 rounded-full bg-gradient-to-r from-black/70 via-[#537D71] to-[#D4AF37]/80"
-            ></div>
+            >
+            </div>
 
             <p class="mt-5 text-base sm:text-lg leading-8 text-gray-700">
               {i18n.costumes.description}
@@ -45,6 +44,8 @@ const base = lang === "es" ? "" : `/${lang}`;
             <div class="mt-7">
               <a
                 href={`${base}/costumes`}
+                data-swing-link
+                data-astro-reload
                 class="inline-flex items-center justify-center rounded-full bg-[#537D71] px-6 py-3 text-sm sm:text-base font-semibold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:bg-[#45695f] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#537D71]/30"
               >
                 {i18n.showMore}
@@ -55,14 +56,12 @@ const base = lang === "es" ? "" : `/${lang}`;
 
         <!-- Imagen -->
         <div class="order-1 lg:order-2 p-5 pt-0 sm:p-6 sm:pt-0 lg:p-8 lg:pl-0">
-          <div
-            class="relative overflow-hidden rounded-[1.5rem] aspect-[16/9]"
-          >
+          <div class="relative overflow-hidden rounded-[1.5rem] aspect-[16/9]">
             <img
               src="/images/cous.webp"
               alt={i18n.costumes.title}
               loading="lazy"
-              class="absolute inset-0 h-full w-full object-cover object-center "
+              class="absolute inset-0 h-full w-full object-cover object-center"
             />
             <!-- <div
               class="absolute inset-0 bg-gradient-to-t from-transparent via-transparent to-black/35"
