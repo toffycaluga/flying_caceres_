@@ -1,0 +1,122 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { SITE_CONFIG } from "@/config/site";
+import { getLangFromUrl } from "@/i18n/utils";
+import {
+  getBookingCopy,
+  getBookingMailto,
+  getBookingWhatsAppUrl,
+  getLangBase,
+} from "@/utils/booking";
+
+const lang = getLangFromUrl(Astro.url);
+const booking = getBookingCopy(lang);
+const base = getLangBase(lang);
+
+const phoneHref = `tel:+${SITE_CONFIG.contact.phone}`;
+const evidenceLinks = [
+  { href: `${base}/videos`, label: booking.links.videos },
+  { href: `${base}/team`, label: booking.links.team },
+  { href: `${base}/props`, label: booking.links.props },
+  { href: `${base}/costumes`, label: booking.links.costumes },
+];
+---
+
+<Layout title={booking.pageTitle} description={booking.pageDescription}>
+  <main class="bg-white text-gray-900">
+    <section class="mx-auto max-w-5xl px-4 pb-16 pt-32 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-3xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-[0.18em] text-emerald-700">
+          {SITE_CONFIG.brand.name}
+        </p>
+        <h1 class="mt-4 text-4xl font-bold leading-tight text-gray-950 sm:text-5xl">
+          {booking.pageTitle}
+        </h1>
+        <p class="mt-6 text-lg leading-8 text-gray-600">
+          {booking.intro}
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 lg:grid-cols-[1fr_0.9fr]">
+        <section class="rounded-2xl border border-gray-200 bg-gray-50 p-6 sm:p-8">
+          <h2 class="text-2xl font-bold text-gray-950">
+            {booking.directContact}
+          </h2>
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              href={getBookingMailto(lang)}
+              class="inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-600/30"
+            >
+              {booking.emailButton}
+            </a>
+            <a
+              href={getBookingWhatsAppUrl(lang)}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center rounded-full border border-emerald-600 px-5 py-3 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-600/20"
+            >
+              {booking.whatsappButton}
+            </a>
+            <a
+              href={phoneHref}
+              class="inline-flex items-center justify-center rounded-full border border-gray-300 px-5 py-3 text-sm font-semibold text-gray-800 transition hover:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-gray-300/60"
+            >
+              {booking.phoneButton}
+            </a>
+          </div>
+
+          <dl class="mt-8 space-y-4 text-sm text-gray-700">
+            <div>
+              <dt class="font-semibold text-gray-950">Email</dt>
+              <dd>
+                <a class="hover:underline" href={`mailto:${SITE_CONFIG.contact.email}`}>
+                  {SITE_CONFIG.contact.email}
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-gray-950">WhatsApp / Phone</dt>
+              <dd>
+                <a class="hover:underline" href={phoneHref}>
+                  +{SITE_CONFIG.contact.phone}
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="rounded-2xl border border-gray-200 p-6 sm:p-8">
+          <h2 class="text-2xl font-bold text-gray-950">
+            {booking.requestDetails}
+          </h2>
+          <ul class="mt-6 space-y-3 text-gray-700">
+            {booking.details.map((item) => (
+              <li class="flex gap-3">
+                <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-emerald-600"></span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+
+      <section class="mt-10 rounded-2xl bg-gray-950 p-6 text-white sm:p-8">
+        <h2 class="text-2xl font-bold">
+          {booking.evidenceTitle}
+        </h2>
+        <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {evidenceLinks.map((link) => (
+            <a
+              href={link.href}
+              class="rounded-xl border border-white/15 px-4 py-3 text-sm font-semibold transition hover:bg-white hover:text-gray-950"
+              data-swing-link
+              data-astro-reload
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+      </section>
+    </section>
+  </main>
+</Layout>

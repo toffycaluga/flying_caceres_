@@ -3,11 +3,29 @@
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
 import CambioInferior from "../CambioInferior.astro";
+import { getBookingUrl, getLangBase } from "@/utils/booking";
 
 const lang = getLangFromUrl(Astro.url);
 
 // Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
+const base = getLangBase(lang);
+
+const heroCta: Record<string, { primary: string; secondary: string }> = {
+  de: { primary: "Kontakt aufnehmen", secondary: "Videos ansehen" },
+  es: { primary: "Contactar", secondary: "Ver videos" },
+  en_us: { primary: "Request Availability", secondary: "View videos" },
+  en_gb: { primary: "Request Availability", secondary: "View videos" },
+  pt: { primary: "Solicitar disponibilidade", secondary: "Ver videos" },
+  fr: { primary: "Demander la disponibilite", secondary: "Voir les videos" },
+  it: { primary: "Richiedi disponibilita", secondary: "Guarda i video" },
+  ca: { primary: "Contactar", secondary: "Veure videos" },
+  tr: { primary: "Uygunluk sor", secondary: "Videolari izle" },
+  ar: { primary: "Contact us", secondary: "View videos" },
+  zh: { primary: "Contact us", secondary: "View videos" },
+};
+
+const cta = heroCta[lang] || heroCta.en_us;
 
 // const personalImageAlt = i18n.hero.name;
 ---
@@ -33,20 +51,21 @@ const i18n = getI18N({ currentLocale: lang });
     {i18n.hero.fail}
   </video>
 
-  <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center relative z-10">
+  <div class="container px-4 mx-auto flex flex-wrap flex-col md:flex-row items-center justify-between md:justify-center min-h-[calc(100svh-6rem)] pb-28 md:min-h-0 md:pb-0 relative z-10">
     <!--Left Col-->
-    <div class="w-full md:w-3/5 py-6 text-center">
+    <div class="w-full md:w-3/5 pt-5 pb-2 md:py-6 text-center">
       <img
-        class="w-full md:w-4/5 z-50"
+        class="mx-auto h-auto w-auto max-w-[64vw] md:max-w-[520px] max-h-[24vh] md:max-h-[42vh] object-contain z-50"
         src="/logo.webp"
-        width="3543"
-        height="2362"
+        width="215"
+        height="58"
         alt="The Flying Marlon Crew"
+        decoding="async"
       />
     </div>
    
     <!--Right Col-->
-     <div class="flex flex-col w-full md:w-2/5 justify-end items-center text-center md:text-left">
+     <div class="flex flex-col w-full md:w-2/5 justify-end items-center text-center md:text-left pb-16 md:pb-0">
       <!-- <p class="uppercase tracking-loose w-full"></p> -->
       <!-- <h1 class="my-4 text-5xl font-bold leading-tight"> -->
         <!-- {i18n.hero.name} -->
@@ -54,14 +73,24 @@ const i18n = getI18N({ currentLocale: lang });
       <!-- <p class="leading-normal text-2xl mb-8"> -->
         <!-- {i18n.hero.description} -->
       <!-- </p> -->
-      <a 
-      href="/videos" 
-      class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out"
-      data-swing-link
-      data-astro-reload
-      >
-        {i18n.hero.videos}
-      </a>
+      <div class="flex flex-col min-[380px]:flex-row gap-3 justify-center md:justify-start items-center">
+        <a
+          href={getBookingUrl(lang)}
+          class="inline-flex h-12 items-center justify-center rounded-full bg-white px-5 sm:px-6 text-sm sm:text-base font-semibold text-gray-900 shadow-md transition duration-200 hover:bg-stone-100 hover:shadow-lg focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/40"
+          data-swing-link
+          data-astro-reload
+        >
+          {cta.primary}
+        </a>
+        <a
+          href={`${base}/videos`}
+          class="inline-flex h-12 items-center justify-center rounded-full border border-white/80 bg-black/35 px-5 sm:px-6 text-sm sm:text-base font-semibold text-white shadow-sm backdrop-blur-[2px] transition duration-200 hover:bg-black/45 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/30"
+          data-swing-link
+          data-astro-reload
+        >
+          {cta.secondary}
+        </a>
+      </div>
     </div>
   </div>
 </div>

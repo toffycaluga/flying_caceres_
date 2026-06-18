@@ -1,7 +1,11 @@
 ---
 import CambioInferior from "@/components/CambioInferior.astro";
 import Layout from "./Layout.astro";
+import { getLangFromUrl } from "@/i18n/utils";
+import { getBookingCopy, getBookingUrl } from "@/utils/booking";
 
+const lang = getLangFromUrl(Astro.url);
+const booking = getBookingCopy(lang);
 
 const { title, metaTitle = title, description, robots } = Astro.props;
 ---
@@ -14,6 +18,16 @@ const { title, metaTitle = title, description, robots } = Astro.props;
     </div>
     <CambioInferior />
     <slot />
+    <div class="bg-white px-4 py-8 text-center">
+      <a
+        href={getBookingUrl(lang)}
+        class="inline-flex items-center justify-center rounded-full bg-emerald-600 px-6 py-3 text-base font-semibold text-white shadow-md transition hover:bg-emerald-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-600/30"
+        data-swing-link
+        data-astro-reload
+      >
+        {booking.ctaButton}
+      </a>
+    </div>
    
     <br />
 </Layout>

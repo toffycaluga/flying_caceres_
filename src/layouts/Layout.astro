@@ -35,7 +35,7 @@ const supportedLanguages = [
   "zh",
 ];
 
-const localizedRoutes = new Set(["", "team", "props", "costumes", "videos"]);
+const localizedRoutes = new Set(["", "team", "props", "costumes", "videos", "book"]);
 const pathSegments = currentPath.split("/").filter(Boolean);
 const hasLocalePrefix = supportedLanguages.includes(pathSegments[0]);
 const routeSegments = hasLocalePrefix ? pathSegments.slice(1) : pathSegments;

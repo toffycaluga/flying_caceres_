@@ -5,11 +5,13 @@ import { getI18N } from "@/i18n/index.ts";
 
 import Contact from "@/components/footer/Contact.astro"
 import Social from "@/components/footer/Social.astro"
+import { getBookingCopy, getBookingUrl } from "@/utils/booking";
 
 const lang = getLangFromUrl(Astro.url);
 
 // Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
+const booking = getBookingCopy(lang);
 
 // Dentro de tu archivo .astro
 const startYear = 2025;
@@ -28,6 +30,14 @@ const yearDisplay = currentYear === startYear ? `${startYear}` : `${startYear}â€
           <!--Icon from: http://www.potlabicons.com/ -->
          {i18n.footer.description}
         </p>
+        <a
+          href={getBookingUrl(lang)}
+          class="mt-4 inline-flex items-center justify-center rounded-full bg-emerald-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-700"
+          data-swing-link
+          data-astro-reload
+        >
+          {booking.ctaButton}
+        </a>
         
       </div>
       <!-- links

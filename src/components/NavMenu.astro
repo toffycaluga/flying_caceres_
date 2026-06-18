@@ -2,9 +2,11 @@
 import { getLangFromUrl } from "@/i18n/utils";
 import { getI18N } from "@/i18n/index.ts";
 import Languages from "@/components/Languages.astro";
+import { getBookingCopy, getBookingUrl } from "@/utils/booking";
 
 const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
+const booking = getBookingCopy(lang);
 
 const base = lang === "de" ? "" : `/${lang}`;
 const navItems = [
@@ -12,11 +14,7 @@ const navItems = [
   { title: i18n.nav.team, label: "Team", url: `${base}/team` },
   { title: i18n.nav.props, label: "Props", url: `${base}/props` },
   { title: i18n.nav.costumes, label: "Costumes", url: `${base}/costumes` },
-  {
-    title: i18n.nav.contact,
-    label: "Contacto",
-    url: "mailto:marlonceresgonzalez@gmail.com",
-  },
+  { title: booking.navLabel, label: booking.navLabel, url: getBookingUrl(lang) },
 ];
 ---
 
@@ -43,10 +41,13 @@ const navItems = [
     justify-content: space-between;
     padding: 0.5rem 1rem;
     position: relative;
+    gap: 0.75rem;
   }
 
   .brand img {
     height: 60px;
+    width: auto;
+    object-fit: contain;
   }
 
   .nav-right {
@@ -122,7 +123,54 @@ const navItems = [
     color: black;
   }
 
+  @media (max-width: 767px) {
+    .nav-container {
+      padding: 0.65rem 1rem;
+      gap: 0.85rem;
+    }
+
+    .brand {
+      flex: 0 0 auto;
+      min-width: 0;
+    }
+
+    .brand img {
+      height: 36px;
+      max-width: 132px;
+    }
+
+    .nav-right {
+      flex: 0 0 auto;
+      gap: 0.85rem;
+      min-width: 0;
+    }
+
+    .languages-wrapper {
+      flex: 0 0 auto;
+    }
+
+    .menu-icon {
+      flex: 0 0 auto;
+      width: 28px;
+      height: 22px;
+      margin-right: 0.1rem;
+    }
+
+    .menu-icon span {
+      height: 3px;
+    }
+  }
+
   @media (min-width: 768px) {
+    .nav-container {
+      padding: 0.5rem 1rem;
+      gap: 0;
+    }
+
+    .brand img {
+      height: 60px;
+    }
+
     .nav-right {
       gap: 1rem;
     }

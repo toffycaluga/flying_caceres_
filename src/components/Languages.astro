@@ -6,7 +6,7 @@ import { getLangFromUrl, getTranslatedUrl } from "../i18n/utils";
 const lang = getLangFromUrl(Astro.url);
 
 const currentLocale = LANGUAGES[lang];
-const localizedRoutes = new Set(["", "team", "props", "costumes", "videos"]);
+const localizedRoutes = new Set(["", "team", "props", "costumes", "videos", "book"]);
 const supportedCodes = Object.keys(LANGUAGES);
 const pathSegments = Astro.url.pathname.split("/").filter(Boolean);
 const routeSegments = supportedCodes.includes(pathSegments[0])
