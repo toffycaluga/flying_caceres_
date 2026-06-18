@@ -16,7 +16,7 @@ import VideoPlayer from "@/components/VideoPlayer.astro";
 const folder = "videos"; // o el nombre correcto si cambia
 const videos = await getVideosFromS3(folder);
 
-const base = lang === "es" ? "" : `/${lang}`;
+const base = lang === "de" ? "" : `/${lang}`;
 const urlBack = `${base}/`;
 ---
 
@@ -35,9 +35,7 @@ const urlBack = `${base}/`;
       </div>
     <section class="bg-white text center py-8">
         {
-            videos.length === 0 ? (
-                <p class="text-white text-center">No se encontraron videos.</p>
-            ) : (
+            videos.length > 0 &&
                 videos.map((videoUrl) => {
                     const title = decodeURIComponent(
                         videoUrl
@@ -56,7 +54,6 @@ const urlBack = `${base}/`;
                         />
                     );
                 })
-            )
         }
     </section>
 </VideoLayout>
