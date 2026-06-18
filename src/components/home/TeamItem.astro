@@ -1,5 +1,5 @@
 ---
-const { imgUrl, width, height } = Astro.props;
+const { imgUrl, width, height, alt = "" } = Astro.props;
 ---
 
 <div class="w-full">
@@ -7,7 +7,7 @@ const { imgUrl, width, height } = Astro.props;
     <div class="relative aspect-[4/5]">
       <img
         src={imgUrl}
-        alt=""
+        alt={alt}
         loading="lazy"
         width={width}
         height={height}

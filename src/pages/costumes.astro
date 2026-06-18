@@ -18,6 +18,10 @@ const instaData = {
 const base = lang === "de" ? "" : `/${lang}`;
 const urlBack = `${base}/`;
 
+const pageTitle = "Costumes | The Flying Marlon Crew";
+const pageDescription =
+  "Costumes and visual identity for The Flying Marlon Crew flying trapeze act.";
+
 const S3_BASE =
   "https://cirxoft-bucket.s3.us-east-2.amazonaws.com/flying_caceres/galleries/costumes/processed";
 
@@ -43,7 +47,7 @@ const costumeItems = costumeSlugs.map((slug) => ({
 }));
 ---
 
-<Pages instaData={instaData} title="Costumes">
+<Pages instaData={instaData} title="Costumes" metaTitle={pageTitle} description={pageDescription}>
   <section class="bg-white py-8">
     <div class="container max-w-6xl mx-auto ani-left px-4 md:px-8">
       <h1

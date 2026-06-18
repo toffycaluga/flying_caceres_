@@ -22,7 +22,12 @@ export default defineConfig({
     react({
       include: ['**/react/*'],
     }),
-    sitemap(),
+    sitemap({
+      filter: (page) => {
+        const url = new URL(page);
+        return !url.pathname.includes("/404/") && !url.pathname.startsWith("/de/");
+      },
+    }),
   ],
   i18n: {
     defaultLocale: 'de',

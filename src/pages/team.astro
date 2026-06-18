@@ -17,11 +17,17 @@ const imgPage = SITE_CONFIG.media.logo;
 
 const base = lang === "de" ? "" : `/${lang}`;
 const urlBack = `${base}/`;
+
+const pageTitle = "Team | The Flying Marlon Crew";
+const pageDescription =
+  "Meet The Flying Marlon Crew team behind the professional flying trapeze act.";
 ---
 
 <Pages
   instaData={instaData}
   title={i18n.team.title}
+  metaTitle={pageTitle}
+  description={pageDescription}
   galery="team"
   gallery_title={i18n.team.gallery_title}
 >

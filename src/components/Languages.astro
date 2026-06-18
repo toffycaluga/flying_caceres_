@@ -6,9 +6,22 @@ import { getLangFromUrl, getTranslatedUrl } from "../i18n/utils";
 const lang = getLangFromUrl(Astro.url);
 
 const currentLocale = LANGUAGES[lang];
-const otherLocales = Object.values(LANGUAGES).filter(
-  (locale) => locale.code !== lang
-);
+const localizedRoutes = new Set(["", "team", "props", "costumes", "videos"]);
+const supportedCodes = Object.keys(LANGUAGES);
+const pathSegments = Astro.url.pathname.split("/").filter(Boolean);
+const routeSegments = supportedCodes.includes(pathSegments[0])
+  ? pathSegments.slice(1)
+  : pathSegments;
+const routePath = routeSegments.join("/");
+const otherLocales = localizedRoutes.has(routePath)
+  ? Object.values(LANGUAGES).filter((locale) => locale.code !== lang)
+  : [];
+
+function htmlLang(code: string) {
+  if (code === "en_us") return "en-US";
+  if (code === "en_gb") return "en-GB";
+  return code;
+}
 ---
 
 <details class="language-switcher">
@@ -31,8 +44,8 @@ const otherLocales = Object.values(LANGUAGES).filter(
         <a
           href={getTranslatedUrl(Astro.url, locale.code)}
           class="language-option"
-          hreflang={locale.code}
-          lang={locale.code}
+          hreflang={htmlLang(locale.code)}
+          lang={htmlLang(locale.code)}
           data-lang-switch
         >
           <span class="language-flag">

@@ -1,26 +1,36 @@
 ---
 // src/components/VideoGallery.astro
+import VideoLayout from "@/layouts/VideoLayout.astro";
 import { getVideosFromS3 } from "@/utils/getVideosFromS3";
 import { getPosterForVideo } from "@/utils/getVideoPostersFromS3";
 import VideoPlayer from "@/components/VideoPlayer.astro";
 
 const folder = "videos"; // o el nombre correcto si cambia
 const videos = await getVideosFromS3(folder);
+
+const pageTitle = "Gallery | The Flying Marlon Crew";
+const pageDescription =
+  "Gallery and video material from The Flying Marlon Crew professional flying trapeze act.";
 ---
 
-{videos.length === 0 ? (
-  <p class="text-white text-center">No se encontraron videos.</p>
-) : (
-  videos.map((videoUrl) => {
-    const title = decodeURIComponent(videoUrl.split("/").pop()?.replace(/\.(mp4|mov|webm)$/i, "") ?? "Video sin título");
-    const poster = getPosterForVideo(videoUrl);
+<VideoLayout title="Gallery" metaTitle={pageTitle} description={pageDescription}>
+  {videos.length === 0 ? (
+    <p class="text-white text-center">No se encontraron videos.</p>
+  ) : (
+    videos.map((videoUrl) => {
+      const title = decodeURIComponent(
+        videoUrl.split("/").pop()?.replace(/\.(mp4|mov|webm)$/i, "") ??
+          "Video sin titulo",
+      );
+      const poster = getPosterForVideo(videoUrl);
 
-    return (
-      <VideoPlayer
-        title={title}
-        src={videoUrl}
-        poster={poster}
-      />
-    );
-  })
-)}
+      return (
+        <VideoPlayer
+          title={title}
+          src={videoUrl}
+          poster={poster}
+        />
+      );
+    })
+  )}
+</VideoLayout>

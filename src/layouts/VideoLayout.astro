@@ -3,14 +3,14 @@ import CambioInferior from "@/components/CambioInferior.astro";
 import Layout from "./Layout.astro";
 
 
-const { title} = Astro.props;
+const { title, metaTitle = title, description, robots } = Astro.props;
 ---
 
-<Layout title={title}>
+<Layout title={metaTitle} description={description} robots={robots}>
     <div class="flex w-full py-20 justify-center">
-        <h2 class="font-bold text-4xl py-20">
+        <h1 class="font-bold text-4xl py-20">
             {title}
-        </h2>
+        </h1>
     </div>
     <CambioInferior />
     <slot />

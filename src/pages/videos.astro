@@ -18,9 +18,13 @@ const videos = await getVideosFromS3(folder);
 
 const base = lang === "de" ? "" : `/${lang}`;
 const urlBack = `${base}/`;
+
+const pageTitle = "Videos | The Flying Marlon Crew";
+const pageDescription =
+  "Watch videos of The Flying Marlon Crew professional flying trapeze act.";
 ---
 
-<VideoLayout title="Videos">
+<VideoLayout title="Videos" metaTitle={pageTitle} description={pageDescription}>
      <div class=" bg-white flex flex-wrap flex-col-reverse sm:flex-row">
         <div class="bg-white w-full sm:w-1/2 p-6 mt-6">
           <a

@@ -12,7 +12,7 @@ export default function GalleryWithLoader({ images }) {
                     >
                         <img
                             src={img.url}
-                            alt=""
+                            alt="The Flying Marlon Crew gallery image"
                             className="w-full aspect-[8/7] object-cover rounded shadow hover:opacity-80 transition"
                             loading="lazy"
                         />

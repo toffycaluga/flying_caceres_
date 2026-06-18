@@ -17,9 +17,13 @@ const lang = getLangFromUrl(Astro.url);
 
 // Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
+
+const pageTitle = "The Flying Marlon Crew | Flying Trapeze Act";
+const pageDescription =
+  "Professional flying trapeze crew led by Marlon Caceres, presenting high-level flying trapeze acts, costumes, props and videos.";
 ---
 
-<Layout >
+<Layout title={pageTitle} description={pageDescription}>
       <Loader />
   <Hero/>
   <CambioInferior/>
