@@ -70,7 +70,7 @@ export const LANGUAGES: Record<string, { code: string; name: string; flag: typeo
 };
 
 
-export const defaultLang = 'de';
+export const defaultLang = 'es';
 export const showDefaultLang = false;
 
 export const ui = {

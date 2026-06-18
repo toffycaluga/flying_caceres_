@@ -73,12 +73,10 @@
       const sprite = document.getElementById("swing-sprite");
 
       if (!overlay || !sprite) {
-        console.log("Swing: no encontré overlay o sprite");
         return;
       }
 
       const links = document.querySelectorAll("a[data-swing-link]");
-      console.log("Swing: links encontrados =", links.length);
 
       if (!links.length) return;
 
@@ -100,7 +98,6 @@
         const frameWidth = sprite.offsetWidth;
         const x = -(frameIndex * frameWidth);
         sprite.style.backgroundPosition = `${x}px 0`;
-        console.log("Swing: frame", frameIndex, "position", x);
       };
 
       const playFrames = () => {
@@ -125,8 +122,6 @@
 
           event.preventDefault();
           isRunning = true;
-
-          console.log("Swing: click detectado en", href);
 
           overlay.classList.add("is-visible", "is-animating");
           playFrames();
