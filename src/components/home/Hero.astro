@@ -25,6 +25,8 @@ const i18n = getI18N({ currentLocale: lang });
     muted
     loop
     playsinline
+    preload="metadata"
+    poster="/videos/magnesio-poster.webp"
     class="absolute degrade inset-0 w-full h-full object-cover z-[-1] opacity-650"
   >
     <source src="/videos/magnesio.mp4" type="video/mp4" />
@@ -34,7 +36,13 @@ const i18n = getI18N({ currentLocale: lang });
   <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center relative z-10">
     <!--Left Col-->
     <div class="w-full md:w-3/5 py-6 text-center">
-      <img class="w-full md:w-4/5 z-50" src="/logo.png" />
+      <img
+        class="w-full md:w-4/5 z-50"
+        src="/logo.webp"
+        width="3543"
+        height="2362"
+        alt="Flying Marlon Crew"
+      />
     </div>
    
     <!--Right Col-->

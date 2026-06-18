@@ -7,12 +7,12 @@ import CostumeSelector from "@/components/costumes/CostumeSelector.astro";
 const lang = getLangFromUrl(Astro.url);
 const i18n = getI18N({ currentLocale: lang });
 
-const img_page = "/images/cos.png";
+const img_page = "/images/cos.webp";
 
 const instaData = {
   title: "Costumes by Limonta",
   username: "limontas_",
-  image: "/images/instagram-previews/costumes.png",
+  image: "/images/instagram-previews/costumes.webp",
 };
 
 const base = lang === "de" ? "" : `/${lang}`;
@@ -71,6 +71,8 @@ const costumeItems = costumeSlugs.map((slug) => ({
             class="w-full h-auto object-contain"
             loading="lazy"
             decoding="async"
+            width="5400"
+            height="3915"
           />
         </div>
       </div>

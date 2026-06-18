@@ -8,9 +8,9 @@ const i18n = getI18N({ currentLocale: lang });
 const base = lang === "de" ? "" : `/${lang}`;
 
 const imagenes = [
-  "/images/foto1.jpg",
-  "/images/foto2.jpg",
-  "/images/foto3.jpg",
+  { src: "/images/foto1.webp", width: 2048, height: 1365 },
+  { src: "/images/foto2.webp", width: 1600, height: 1148 },
+  { src: "/images/foto3.webp", width: 1024, height: 682 },
 ];
 ---
 
@@ -39,7 +39,7 @@ const imagenes = [
       <div
         class="grid grid-cols-1 gap-6 place-items-center sm:grid-cols-2 lg:grid-cols-3 lg:gap-8"
       >
-        {imagenes.map((img) => <TeamItem imgUrl={img} />)}
+        {imagenes.map((img) => <TeamItem imgUrl={img.src} width={img.width} height={img.height} />)}
       </div>
     </div>
 

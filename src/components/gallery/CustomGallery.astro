@@ -30,10 +30,10 @@ const hasImages = images.length > 0;
       <GalleryWithLoader
         images={images}
         loadingText={i18n.gallery.loading}
-        client:load
+        client:visible
       />
 
-      <InitPhotoSwipe client:load />
+      <InitPhotoSwipe client:visible />
     </div>
   )
 }

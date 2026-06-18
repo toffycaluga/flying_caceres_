@@ -19,7 +19,7 @@ export const SITE_CONFIG = {
   },
 
   media: {
-    teamPreview: "/images/instagram-previews/team.png",
-    logo: "/logo_b.png",
+    teamPreview: "/images/instagram-previews/team.webp",
+    logo: "/logo_b.webp",
   },
 };

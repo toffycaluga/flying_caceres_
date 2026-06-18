@@ -9,11 +9,11 @@ const lang = getLangFromUrl(Astro.url);
 // Obteniendo el objeto i18n basado en el idioma actual
 const i18n = getI18N({ currentLocale: lang });
 
-const img_page = "/logo_b.png";
+const img_page = "/logo_b.webp";
 const instaData = {
   title: "The Flying Marlon Crew",
   username: "redestrapezenetmarloncaceres",
-  image: "/images/instagram-previews/props.png",
+  image: "/images/instagram-previews/props.webp",
 };
 const base = lang === "de" ? "" : `/${lang}`;
 const urlBack = `${base}/`;
@@ -57,7 +57,7 @@ const urlBack = `${base}/`;
             class="w-64 h-64 bg-cover bg-center rounded-full shadow-lg"
             style="background-image: url('images/cos.png'); background-size: 100%; ">
           </div> -->
-          <img src={img_page} alt="" />
+          <img src={img_page} alt="" width="3543" height="2362" />
         </div>
       </div>
       <div class="flex flex-wrap flex-col-reverse sm:flex-row">

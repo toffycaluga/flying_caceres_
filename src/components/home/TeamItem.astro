@@ -1,5 +1,5 @@
 ---
-const { imgUrl } = Astro.props;
+const { imgUrl, width, height } = Astro.props;
 ---
 
 <div class="w-full">
@@ -9,6 +9,8 @@ const { imgUrl } = Astro.props;
         src={imgUrl}
         alt=""
         loading="lazy"
+        width={width}
+        height={height}
         class="absolute inset-0 h-full w-full object-cover object-center transition duration-500 hover:scale-[1.03]"
       />
     </div>
