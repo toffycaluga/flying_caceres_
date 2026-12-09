@@ -1,74 +1,61 @@
-# 🎪 Flying Cáceres — Sitio Web Oficial
+# Flying Cáceres · Sitio web
 
-![Flying Cáceres Banner](https://flying-caceres.cirxoft.app/banner.jpg) <!-- opcional si tienes imagen -->
+Sitio web multilingüe de **The Flying Marlon Cáceres**, compañía profesional de trapecio volante: presentación, equipo, vestuario, utilería, galerías, vídeos y contacto para contrataciones.
 
-Bienvenido al repositorio del sitio web oficial de **The Flying Marlon Cáceres**, una de las compañías de trapecistas más destacadas del mundo. Esta página está construida con un enfoque moderno, elegante y multilingüe, combinando rendimiento web con estética artística.
+Sitio en producción: <https://theflyingmarlon.com>
 
-## 🌐 Descripción del proyecto
+> **Estado:** en producción. Último cambio en este repositorio: junio de 2026.
 
-Este sitio sirve como portafolio, carta de presentación y vitrina internacional para los actos de trapecio, vestuario, utilería y videos de la troupe. También permite el contacto con la compañía mediante distintos canales de comunicación globales.
+## Objetivo
 
----
+Servir como vitrina internacional de la compañía, con contenido localizado y galerías de imágenes y vídeos que se cargan desde un almacenamiento externo.
 
-## 🚀 Stack Tecnológico
+## Funcionalidades implementadas
 
-- **Astro.js** — Framework principal para contenido estático híbrido
-- **Tailwind CSS** — Utilizado para estilos responsivos y modernos
-- **JavaScript** — Para interactividad personalizada (canvas, loader, etc.)
-- **PhotoSwipe** — Para visualización avanzada de galerías
-- **AWS S3** — Imágenes y videos alojados en la nube
-- **i18n** — Internacionalización en 6 idiomas (`es`, `en`, `fr`, `de`, `zh`, `it`, `pt`, `ar`, `ca`, `tr`)
+Verificadas contra el código:
 
----
+- Sitio **estático** (`output: "static"`) con Astro.
+- **Internacionalización** con `astro-i18next`: 11 archivos de traducción en `src/i18n/locales` (`es`, `en_us`, `en_gb`, `fr`, `de`, `it`, `pt`, `ca`, `tr`, `zh`, `ar`) y rutas por idioma.
+- Páginas: inicio, equipo, vestuario, utilería, galería, vídeos y reservas (`src/pages`).
+- Galerías con **PhotoSwipe** y carrusel con **Swiper**.
+- Pantalla de carga animada y alternancia de tema claro/oscuro.
+- Lectura de imágenes y vídeos desde **AWS S3** en tiempo de compilación.
+- Sitemap y `robots.txt` (`@astrojs/sitemap`, `astro-robots-txt`).
+- Enlaces de contacto a redes y mensajería.
 
-## ✨ Características principales
+## Stack
 
-- 🎥 Galería de videos y fotos integrada desde AWS
-- 🌍 Sitio multilenguaje con rutas y textos localizados
-- 🎭 Vistas dedicadas a vestuario, utilería, equipo, historia del fundador
-- 🤸 Loader animado tipo trapecista para mejorar UX
-- 📱 Diseño responsive optimizado para móviles y escritorio
-- 🖼️ Scroll animations y diseño visual dinámico
-- 🔗 Enlaces directos a contacto por WhatsApp, Telegram, Instagram, Email, WeChat
+Astro 5 · React 18 · Tailwind CSS 3 · astro-i18next · AWS SDK para S3 · PhotoSwipe · Swiper
 
----
-
-## 🛠 Instalación local
+## Instalación y ejecución local
 
 ```bash
-git clone https://github.com/tuusuario/flying_caceres.git
-cd flying_caceres
+git clone https://github.com/toffycaluga/flying_caceres_.git
+cd flying_caceres_
 npm install
-npm run dev
+npm run dev      # http://localhost:4321
+npm run build
+npm run preview
 ```
-Abre http://localhost:4321 para ver el proyecto en desarrollo.
 
-## 📁 Estructura del proyecto
+### Variables de entorno
 
-src/
-├── components/          # Componentes Astro reutilizables
-├── layouts/             # Layout base del sitio
-├── pages/               # Vistas por idioma y ruta
-├── i18n/                # Archivos JSON de traducción
-├── utils/               # Funciones para carga de imágenes desde AWS, helpers
-public/                  # Imágenes, íconos y assets públicos
+Para cargar las galerías desde S3 se necesitan `AWS_ACCESS_KEY_ID` y `AWS_SECRET_ACCESS_KEY` (por ejemplo en un archivo `.env` **local, no versionado**). Sin ellas, el sitio compila y las galerías quedan vacías (el código lo registra como advertencia).
 
+## Testing y CI
 
-## 📸 Vista previa
-Puedes visitar el sitio online aquí:
-🔗 https://flying-caceres.com
+No hay pruebas automatizadas ni CI configurada en este repositorio.
 
+## Limitaciones conocidas
 
+- Las galerías dependen de un bucket externo y de credenciales para mostrarse al compilar.
+- Sin pruebas automatizadas.
+- El adaptador de Vercel está configurado pero comentado en `astro.config.mjs`.
 
-## ✍️ Autor
-Abraham Lillo (Toffy Caluga)
-Payaso y desarrollador fullstack
-📧 info@cirxoft.com
-🌐 toffycaluga-portfolio.cirxoft.app
+## Licencia y derechos
 
-## 📄 Licencia
-Este proyecto es de código privado para fines artísticos y comerciales de la troupe Flying Cáceres.
-© 2025 The Flying Marlon Cáceres. Todos los derechos reservados.
+Código y contenido para la compañía **The Flying Marlon Cáceres**. Todos los derechos reservados; no se concede licencia de reutilización.
 
+## Autor
 
-
+**Abraham Lillo** · [LinkedIn](https://www.linkedin.com/in/abraham-lillo-lillo/) · [Portafolio](https://toffycaluga-portfolio.cirxoft.app/)
